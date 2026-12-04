@@ -1,0 +1,33 @@
+# Referencias Visuales Verificadas — Corredor La Rebeca–Comfamiliar (Pereira)
+
+Registro de fuentes públicas verificables usadas para la reconstrucción rápida de fachadas reconocibles en el corredor **Parque La Rebeca – Clínica Comfamiliar – Calles Superiores (Calle 3, Calle 4, Carrera 13, Avenida Circunvalar)** en `pereira-ampliada`.
+
+> **Política de uso:** Ninguna imagen externa con derechos de autor se embebe como textura dentro del simulador ni en archivos `.glb`. Los materiales PBR usan la biblioteca compartida `Kind_RRGGBB` (`src/scene/materials/surfaceMaterials.ts`).
+
+---
+
+## 1. Catálogo de Referencias Fotográficas
+
+| ID | Archivo local / Fuente | URL verificada | Fecha / Autor | Elementos verificados | Confianza |
+| --- | --- | --- | --- | --- | --- |
+| **REF-01** | [ref-01-comfamiliar-ensenanza.jpg](referencias-reales/ref-01-comfamiliar-ensenanza.jpg) · Comfamiliar Risaralda oficial | `https://comfamiliar.com/wp-content/uploads/2025/10/IMG_5148.jpg` | Oct 2025 · Comfamiliar Risaralda | **Sede Antiguo Colegio La Enseñanza (`bld_osm_w1151968210`, Av. Circunvalar #1-57):** 2 niveles, **cenefa superior amarilla saliente**, **cuerpo azul institucional Comfamiliar** en zócalo y antepecho, **pilares verticales blancos**, **ala lateral oeste en concreto gris**, pórtico de acceso blanco remetido con baranda y ventanería horizontal oscura. | **Alta** |
+| **REF-02** | [ref-02-parque-la-rebeca-wikimedia.jpg](referencias-reales/ref-02-parque-la-rebeca-wikimedia.jpg) · Wikimedia Commons | `https://upload.wikimedia.org/wikipedia/commons/0/0b/Parque_La_Rebeca_Pereira_2018.jpg` | 2018 · Wikimedia Commons | **Entorno Parque La Rebeca (Carrera 13 × Calle 3 × Av. Circunvalar):** fachada moderna blanca de 2 pisos en esquina Carrera 13 (`w806206858` / sector cafés Arandela) con ventanería horizontal oscura, torre crema-amarilla y blanca de apartamentos al fondo (`w806206870`), y corredor blanco con franja azul sobre el costado sur de la Av. Circunvalar (`w1123365369` / entorno Comfamiliar). | **Alta** |
+| **REF-03** | [ref-03-smpereira-parques.jpg](referencias-reales/ref-03-smpereira-parques.jpg) · Sociedad de Mejoras de Pereira | `https://s3.pagegear.co/333/70/imagenes-editor/2023/06/0627_banner_parques_mluncd.jpg` | Jun 2023 · SMP Pereira | **Circuito de Parques Av. Circunvalar:** frentes comerciales contemporáneos de 2 pisos en tonos **carbón oscuro** con marquesina metálica (`w806207007` / locales gastronómicos), casas comerciales **blancas modernas** de 2 pisos, y **torres residenciales en altura** al fondo con losas blancas horizontales, balcones con baranda de vidrio y torre en **ladrillo terracota** (`w806206873` / `w806206888` / `w806206943`). | **Alta** |
+| **REF-04** | [ref-04-clinica-comfamiliar-circunvalar.png](referencias-reales/ref-04-clinica-comfamiliar-circunvalar.png) · Comfamiliar Risaralda | `https://comfamiliar.com/wp-content/uploads/2025/08/image-30.png` | Ago 2025 · Comfamiliar Risaralda | Contexto arquitectónico institucional de Comfamiliar Risaralda sobre Av. Circunvalar #3-01: lenguaje de ladrillo a la vista, marcos azules y pórticos bajos de acceso. | **Alta** |
+| **REF-05** | [ref-05-comfamiliar-entrada-circunvalar.png](referencias-reales/ref-05-comfamiliar-entrada-circunvalar.png) · Comfamiliar Risaralda | `https://comfamiliar.com/wp-content/uploads/2025/08/image-1-8.png` | Ago 2025 · Comfamiliar Risaralda | Relación de acceso peatonal, escalinata, rampa accesible y zócalo blanco/azul con andenes sobre la Av. Circunvalar. | **Alta** |
+
+---
+
+## 2. Clasificación Verificado vs. Aproximado
+
+| ID GIS / OSM | Edificación / Frente | Nivel | Datos verificados (`verified` / `derived`) | Detalles marcados como `aproximado` |
+| --- | --- | --- | --- | --- |
+| `bld_osm_w1151968210` | **Sede Comfamiliar Antiguo Colegio La Enseñanza** (Av. Circunvalar #1-57) | **A (GLB)** | Huella OSM (6 vértices, `34.71 × 39.43 m`), 2 pisos, colores amarillo/azul/blanco/gris, pórtico de entrada y ventanería horizontal (`REF-01`). | Distribución de fachadas trasera (sur) y lateral este sin visibilidad directa en `REF-01`. |
+| `bld_osm_w806206873` | **Torre Calle 4 × Av. Circunvalar** (13 pisos) | **B (FacadeSpec)** | Huella OSM (`25.6 × 23.0 m`), altura `39 m` (`levels=13`), lenguaje de torre moderna con losas horizontales y balcones de vidrio (`REF-03`). | Ritmo exacto de vanos en cara posterior oeste y remate de cubierta técnica. |
+| `bld_osm_w806206888` & `w806206943` | **Torres Residenciales Calle 4** (7 pisos c/u) | **B (FacadeSpec)** | Huellas OSM, altura `21 m` (`levels=7`), tipología residencial de ladrillo terracota y pañete claro con balcones del entorno (`REF-03`). | Asignación de ladrillo vs. pañete claro entre ambos volúmenes vecinos y barandas metálicas. |
+| `bld_osm_w806206870` | **Torre Residencial Calle 3 / Calle 4** (10 pisos) | **B (FacadeSpec)** | Huella OSM (`20.5 × 22.6 m`), altura `30 m` (`levels=10`), fachada crema-amarilla/blanca con ventanería en banda detrás de La Rebeca (`REF-02`). | Balconería en flanco occidental fuera de encuadre de `REF-02`. |
+| `bld_osm_w1123365369` | **Edificio Laura** (Av. Circunvalar #3-03/05) | **B (FacadeSpec)** | Huella OSM (`16.3 × 32.1 m`), ubicación frente a Comfamiliar, lenguaje blanco/franja azul y zócalo comercial sobre Circunvalar (`REF-02`). | Altura exacta (`9 m` por defecto OSM / 3 niveles aproximados) y detalle de vitrinas interiores. |
+| `bld_osm_w1151968209` & `w1151968207` | **Vecinos SW Clínica Comfamiliar** | **B (FacadeSpec)** | Huellas OSM y ubicación en frente Circunvalar / acceso urgencias. | Materialidad comercial-médica de 3 pisos (`Brick_a86446` y `Plaster_ebe9e4`) marcada como aproximada por falta de foto frontal dedicada. |
+| `bld_osm_w1151968208` | **Pabellón frente a acceso Comfamiliar** | **B (FacadeSpec)** | Huella OSM (`9.4 × 8.7 m`) frente al acceso de la clínica. | Reducido a pabellón bajo de 1 piso (`4.5 m`, blanco/azul institucional) coherente con `REF-04`/`REF-05`; altura OSM por defecto era `9 m` genéricos. |
+| `bld_osm_w1575019298` | **Manzana Sur Parque Popular Modelo** | **B (FacadeSpec)** | Huella OSM (`37.1 × 36.5 m`, 14 vértices), frente a Calle 3A / Popular Modelo. | Fenestración continua en 3 niveles (`9 m` OSM) y marquesina NE en reemplazo de muro ciego gris. |
+| `bld_osm_w806206858`, `w806206926`, `w806207007`, `w806206843`, `w806206844`, `w806206854` | **Frente Gastronómico Parque La Rebeca** (Carrera 13 × Calle 3) | **B (FacadeSpec)** | Huellas OSM, alturas `3–6 m` (`levels=1..2`), fachadas modernas blancas y carbón con pérgolas/marquesinas hacia el parque (`REF-02`, `REF-03`). | Asignación puntual de tonos de pañete y madera en locales individuales. |

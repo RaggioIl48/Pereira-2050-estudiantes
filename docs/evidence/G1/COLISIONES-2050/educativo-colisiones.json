@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-11-29T06:38:15.754Z",
+  "building": "bld_osm_w520792658",
+  "steps": [
+    {
+      "step": "inicial",
+      "building": "bld_osm_w520792658",
+      "solid": true,
+      "walkerStopsAt": {
+        "reachedX": -13.98,
+        "contacts": 142
+      }
+    },
+    {
+      "step": "mover 15 m al este",
+      "sync": {
+        "buildingsReplaced": 1,
+        "buildingsRemoved": 0,
+        "bridgesRebuilt": 0,
+        "ms": 4.599999964237213
+      },
+      "solidAtOld": true,
+      "solidAtNew": true,
+      "walkerAtNew": {
+        "reachedX": -13.98,
+        "contacts": 142
+      },
+      "walkerAtOld": {
+        "reachedX": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "step": "demoler",
+      "sync": {
+        "buildingsReplaced": 0,
+        "buildingsRemoved": 1,
+        "bridgesRebuilt": 0,
+        "ms": 18.099999964237213
+      },
+      "solid": false,
+      "walkerAtNew": {
+        "reachedX": -0.94,
+        "contacts": 12
+      }
+    },
+    {
+      "step": "deshacer la demolición",
+      "sync": {
+        "buildingsReplaced": 1,
+        "buildingsRemoved": 0,
+        "bridgesRebuilt": 0,
+        "ms": 15.900000035762787
+      },
+      "solid": true,
+      "solidAtNew": true,
+      "walkerAtNew": {
+        "reachedX": -13.98,
+        "contacts": 142
+      }
+    },
+    {
+      "step": "cambiar fachada",
+      "sync": {
+        "buildingsReplaced": 1,
+        "buildingsRemoved": 0,
+        "bridgesRebuilt": 0,
+        "ms": 3.800000011920929
+      },
+      "solid": true,
+      "walkerAtNew": {
+        "reachedX": -13.98,
+        "contacts": 142
+      }
+    },
+    {
+      "step": "exportar e importar",
+      "ok": true,
+      "bytes": 23284588,
+      "schemaVersion": 3,
+      "sync": {
+        "buildingsReplaced": 40055,
+        "buildingsRemoved": 0,
+        "bridgesRebuilt": 178,
+        "ms": 216.79999995231628
+      },
+      "obstaclesBefore": 43530,
+      "obstaclesAfter": 43530,
+      "positionKept": true,
+      "appearanceKept": true,
+      "solidAtNew": true,
+      "walkerAtNew": {
+        "reachedX": -13.98,
+        "contacts": 142
+      }
+    },
+    {
+      "step": "sectores de render desactivados y activados",
+      "off": {
+        "obstacles": 43530,
+        "sources": 40087,
+        "drawnTriangles": 2366727
+      },
+      "on": {
+        "obstacles": 43530,
+        "sources": 40087,
+        "drawnTriangles": 2366727
+      },
+      "sameSolids": true
+    }
+  ]
+}

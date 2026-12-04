@@ -1,0 +1,146 @@
+{
+  "label": "A-publicado",
+  "zone": "plaza-bolivar",
+  "query": "",
+  "capturedAt": "2026-11-20T17:51:39.689Z",
+  "server": "vite dev server (same protocol as tests/e2e/plaza-bolivar.spec.ts)",
+  "browser": "Chromium 130.0.6723.31",
+  "glArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu-rasterization",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync"
+  ],
+  "gpu": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "glb": "public (unchanged)",
+  "ownMaterials": false,
+  "served": {
+    "glbRequests": 0,
+    "glbBytes": null,
+    "roadsLayerPatched": false
+  },
+  "monument": {
+    "glbGroups": 1,
+    "proceduralMeshes": 0,
+    "triangles": 16252,
+    "meshes": [
+      {
+        "name": "Pedestal",
+        "triangles": 8,
+        "materials": [
+          {
+            "name": "Stone_67645e",
+            "map": true,
+            "normalMap": true,
+            "vertexColors": false
+          }
+        ]
+      },
+      {
+        "name": "Pedestal_1",
+        "triangles": 12,
+        "materials": [
+          {
+            "name": "Stone_bcb8ae",
+            "map": true,
+            "normalMap": true,
+            "vertexColors": false
+          }
+        ]
+      },
+      {
+        "name": "Pedestal_2",
+        "triangles": 11576,
+        "materials": [
+          {
+            "name": "Bronze_6e6046",
+            "map": false,
+            "normalMap": false,
+            "vertexColors": false
+          }
+        ]
+      },
+      {
+        "name": "Pedestal_3",
+        "triangles": 4656,
+        "materials": [
+          {
+            "name": "Bronze_8a7556",
+            "map": false,
+            "normalMap": false,
+            "vertexColors": false
+          }
+        ]
+      }
+    ]
+  },
+  "views": {
+    "p1-peatonal-perfil": {
+      "position": [
+        0.35,
+        6.65,
+        -11.8
+      ],
+      "target": [
+        -1.24,
+        8.4,
+        1.11
+      ],
+      "fov": 50
+    },
+    "p2-peatonal-tres-cuartos": {
+      "position": [
+        -12.3,
+        6.65,
+        9.7
+      ],
+      "target": [
+        -1.24,
+        8.4,
+        1.11
+      ],
+      "fov": 50
+    },
+    "07-plaza-oblicua-benchmark": {
+      "position": [
+        55,
+        95,
+        115
+      ],
+      "target": [
+        -8,
+        -2.5,
+        -5
+      ],
+      "fov": 45
+    }
+  },
+  "benchmark": {
+    "warmupSeconds": 10,
+    "runSeconds": 5,
+    "runs": [
+      {
+        "frames": 201,
+        "medianFrameMs": 25,
+        "p95FrameMs": 38.9
+      }
+    ],
+    "summary": {
+      "medianFrameMs": 25,
+      "p95FrameMs": 38.9,
+      "drawCalls": 946,
+      "triangles": 8864768,
+      "programs": 30,
+      "geometries": 316,
+      "textures": 32
+    },
+    "transferredMB": 47.27
+  },
+  "pageErrors": []
+}

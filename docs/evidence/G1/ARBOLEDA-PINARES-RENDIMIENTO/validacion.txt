@@ -1,0 +1,26 @@
+Validación de Arboleda–Pinares sobre 2b010c6
+
+npm run typecheck — salida 0
+npm run lint — salida 0
+npm run build -- --sourcemap — salida 0 en 1213dca y 2b010c6
+node --check y ESLint sobre scripts/evidence/arboleda-pinares-ab.mjs — salida 0
+
+Vitest · npm test -- --maxWorkers 4 --minWorkers 2
+FATAL ERROR: Zone Allocation failed - process out of memory
+ Test Files  110 passed (111)
+      Tests  745 passed (748)
+     Errors  1 error
+
+Vitest · npm test -- --maxWorkers 1 --minWorkers 1 tests/unit/gis/circunvalarContinuation.test.ts
+ Ô£ô tests/unit/gis/circunvalarContinuation.test.ts  (3 tests) 28872ms
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+
+Playwright · Chrome 158, Radeon 760M (ANGLE D3D11), fixture local de producción
+  ok 1 arboleda-pinares.spec.cjs:7:31 ÔÇ║ Pinares frontage stays grounded, drivable and editable in a v3 round trip (2.9m)
+  ok 2 camera-clipping.spec.cjs:49:31 ÔÇ║ orbit keeps the camera outside Arboleda and Comfamiliar during drag and zoom (43.9s)
+  ok 3 camera-clipping.spec.cjs:90:31 ÔÇ║ switches views, keeps the pedestrian eye height and selects a building in edit mode (42.1s)
+  ok 4 collision-pilots.spec.cjs:4:31 ÔÇ║ solids survive hidden layers and sectors; the deck railing keeps a car on Complejo 1 (58.6s)
+  ok 5 parque-arboleda.spec.cjs:40:33 ÔÇ║ Parque Arboleda y Av. Circunvalar ÔÇ║ landmarks, entorno, navegador de sectores, edici├│n/demolici├│n reversible y persistencia v3 (1.2m)
+  ok 6 parque-arboleda.spec.cjs:165:33 ÔÇ║ Parque Arboleda y Av. Circunvalar ÔÇ║ conducci├│n por Av. Circunvalar y recorrido peatonal por plazoleta sin bloqueos (36.5s)
+  6 passed (7.3m)

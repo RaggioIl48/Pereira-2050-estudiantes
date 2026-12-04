@@ -1,0 +1,50 @@
+[
+  {
+    "view": "zonas0-antes-02-frente-occidental-catedral.png",
+    "pixels": 2073600,
+    "changed": 350369,
+    "deltaAbove8": 14447,
+    "meanMaxChannelDelta": 0.3925434027777778,
+    "max": 86
+  },
+  {
+    "view": "zonas0-antes-03-frente-norte-carrera7.png",
+    "pixels": 2073600,
+    "changed": 291367,
+    "deltaAbove8": 8654,
+    "meanMaxChannelDelta": 0.2894169560185185,
+    "max": 97
+  },
+  {
+    "view": "zonas0-antes-04-frente-oriental-calle19.png",
+    "pixels": 2073600,
+    "changed": 349677,
+    "deltaAbove8": 7952,
+    "meanMaxChannelDelta": 0.32940007716049385,
+    "max": 120
+  },
+  {
+    "view": "zonas0-antes-05-frente-sur-carrera8.png",
+    "pixels": 2073600,
+    "changed": 292520,
+    "deltaAbove8": 7767,
+    "meanMaxChannelDelta": 0.28489052854938274,
+    "max": 90
+  },
+  {
+    "view": "zonas0-antes-06-monumento-y-catedral.png",
+    "pixels": 2073600,
+    "changed": 238542,
+    "deltaAbove8": 7738,
+    "meanMaxChannelDelta": 0.2471209490740741,
+    "max": 104
+  },
+  {
+    "view": "zonas0-antes-07-plaza-oblicua-benchmark.png",
+    "pixels": 2073600,
+    "changed": 553547,
+    "deltaAbove8": 16896,
+    "meanMaxChannelDelta": 0.5773678626543209,
+    "max": 98
+  }
+]

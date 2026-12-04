@@ -1,0 +1,266 @@
+{
+  "generatedAt": "2026-11-29T06:35:16.450Z",
+  "results": [
+    {
+      "scene": "calle17-bajo-megabus",
+      "x": 164.318,
+      "y": -22.53,
+      "z": 589.128,
+      "startY": -21.855,
+      "minY": -22.6,
+      "maxY": -21.013,
+      "station": 49.028,
+      "routeM": 55.025,
+      "travelled": 66.825,
+      "maxOffset": 10.381,
+      "maxFrameRise": 0.083,
+      "maxRiseAt": {
+        "x": 172.9,
+        "z": 538.2,
+        "station": 0
+      },
+      "contactFrames": 36,
+      "penetratingFrames": 0,
+      "touched": [
+        "structure:structure:puente-av30-calle17-estructura"
+      ],
+      "supports": [
+        "street",
+        "terrain"
+      ],
+      "elapsed": 9.606,
+      "completed": true,
+      "legend": "Obstáculos: 43530 · consultas: 1300 · subpasos/fotograma: 1 · apoyo: Calzada · última sincronización: 2.8 ms · sectores dibujados 176, ocultos 0 (no afectan a las colisiones)"
+    },
+    {
+      "scene": "tablero-74583321-baranda",
+      "x": 167.629,
+      "y": -16.426,
+      "z": 621.573,
+      "startY": -16.365,
+      "minY": -16.426,
+      "maxY": -16.365,
+      "station": 6.08,
+      "routeM": 6.08,
+      "travelled": 17.987,
+      "maxOffset": 11.49,
+      "maxFrameRise": 0.035,
+      "maxRiseAt": {
+        "x": 160.3,
+        "z": 633.9,
+        "station": 3.1
+      },
+      "contactFrames": 32,
+      "penetratingFrames": 0,
+      "touched": [
+        "structure:structure:puente-av30-calle17-estructura"
+      ],
+      "supports": [
+        "street",
+        "deck:road_osm_74583321"
+      ],
+      "elapsed": 4.015,
+      "completed": true,
+      "legend": "Obstáculos: 43530 · consultas: 1972 · subpasos/fotograma: 1 · apoyo: Calzada · última sincronización: 2.8 ms · sectores dibujados 176, ocultos 0 (no afectan a las colisiones)"
+    },
+    {
+      "scene": "tablero-74583321-baranda-22ms",
+      "x": 172.152,
+      "y": -16.457,
+      "z": 614.596,
+      "startY": -16.365,
+      "minY": -16.457,
+      "maxY": -16.365,
+      "station": 6.08,
+      "routeM": 6.08,
+      "travelled": 26.371,
+      "maxOffset": 19.788,
+      "maxFrameRise": 0.035,
+      "maxRiseAt": {
+        "x": 160.3,
+        "z": 633.9,
+        "station": 3.1
+      },
+      "contactFrames": 62,
+      "penetratingFrames": 0,
+      "touched": [
+        "structure:structure:puente-av30-calle17-estructura"
+      ],
+      "supports": [
+        "street",
+        "deck:road_osm_74583321"
+      ],
+      "elapsed": 5.032,
+      "completed": true,
+      "legend": "Obstáculos: 43530 · consultas: 2815 · subpasos/fotograma: 1 · apoyo: Calzada · última sincronización: 2.8 ms · sectores dibujados 176, ocultos 0 (no afectan a las colisiones)"
+    },
+    {
+      "scene": "belalcazar-bajo-gemelos",
+      "x": 174.489,
+      "y": -36.458,
+      "z": 830.029,
+      "startY": -37.546,
+      "minY": -38.899,
+      "maxY": -36.293,
+      "station": 156.73,
+      "routeM": 162.723,
+      "travelled": 156.451,
+      "maxOffset": 0.49,
+      "maxFrameRise": 0.165,
+      "maxRiseAt": {
+        "x": 66.9,
+        "z": 857.2,
+        "station": 40.8
+      },
+      "contactFrames": 0,
+      "penetratingFrames": 0,
+      "touched": [],
+      "supports": [
+        "street"
+      ],
+      "elapsed": 18.028,
+      "completed": true,
+      "legend": "Obstáculos: 43530 · consultas: 5020 · subpasos/fotograma: 1 · apoyo: Calzada · última sincronización: 2.8 ms · sectores dibujados 176, ocultos 0 (no afectan a las colisiones)"
+    },
+    {
+      "scene": "tablero-gemelos-78604350",
+      "x": 142.77,
+      "y": -32.462,
+      "z": 805.212,
+      "startY": -32.94,
+      "minY": -32.94,
+      "maxY": -32.462,
+      "station": 44.817,
+      "routeM": 50.602,
+      "travelled": 44.817,
+      "maxOffset": 0,
+      "maxFrameRise": 0.037,
+      "maxRiseAt": {
+        "x": 138.9,
+        "z": 841.2,
+        "station": 8.6
+      },
+      "contactFrames": 0,
+      "penetratingFrames": 0,
+      "touched": [],
+      "supports": [
+        "deck:road_osm_78604350",
+        "street"
+      ],
+      "elapsed": 6.289,
+      "completed": true,
+      "legend": "Obstáculos: 43530 · consultas: 5949 · subpasos/fotograma: 1 · apoyo: Calzada · última sincronización: 2.8 ms · sectores dibujados 176, ocultos 0 (no afectan a las colisiones)"
+    },
+    {
+      "scene": "calle18-escalon",
+      "x": 57.431,
+      "y": -26.966,
+      "z": 727.837,
+      "startY": -16.02,
+      "minY": -26.966,
+      "maxY": -15.97,
+      "station": 82.838,
+      "routeM": 83.109,
+      "travelled": 74.082,
+      "maxOffset": 0.221,
+      "maxFrameRise": 0.547,
+      "maxRiseAt": {
+        "x": 64.6,
+        "z": 661.8,
+        "station": 7.6
+      },
+      "contactFrames": 0,
+      "penetratingFrames": 0,
+      "touched": [],
+      "supports": [
+        "street"
+      ],
+      "elapsed": 10.964,
+      "completed": true,
+      "legend": "Obstáculos: 43530 · consultas: 7421 · subpasos/fotograma: 1 · apoyo: Calzada · última sincronización: 2.8 ms · sectores dibujados 176, ocultos 0 (no afectan a las colisiones)"
+    },
+    {
+      "scene": "circunvalar-obstaculo-lateral",
+      "x": 639.171,
+      "y": 7.366,
+      "z": 663.621,
+      "startY": 7.816,
+      "minY": 7.332,
+      "maxY": 7.816,
+      "station": 5.757,
+      "routeM": 90.724,
+      "travelled": 61.897,
+      "maxOffset": 8.439,
+      "maxFrameRise": 0.302,
+      "maxRiseAt": {
+        "x": 639,
+        "z": 664.2,
+        "station": 5.6
+      },
+      "contactFrames": 0,
+      "penetratingFrames": 0,
+      "touched": [],
+      "supports": [
+        "street",
+        "terrain"
+      ],
+      "elapsed": 7.017,
+      "completed": true,
+      "legend": "Obstáculos: 43530 · consultas: 8457 · subpasos/fotograma: 1 · apoyo: Terreno · última sincronización: 2.8 ms · sectores dibujados 176, ocultos 0 (no afectan a las colisiones)"
+    },
+    {
+      "scene": "circunvalar",
+      "x": 993.765,
+      "y": 23.339,
+      "z": 797.127,
+      "startY": -0.306,
+      "minY": -0.306,
+      "maxY": 24.461,
+      "station": 503.9,
+      "routeM": 509.873,
+      "travelled": 503.681,
+      "maxOffset": 0.631,
+      "maxFrameRise": 0.062,
+      "maxRiseAt": {
+        "x": 732.6,
+        "z": 662,
+        "station": 196.8
+      },
+      "contactFrames": 0,
+      "penetratingFrames": 0,
+      "touched": [],
+      "supports": [
+        "street"
+      ],
+      "elapsed": 70.075,
+      "completed": true,
+      "legend": "Obstáculos: 43530 · consultas: 16418 · subpasos/fotograma: 1 · apoyo: Calzada · última sincronización: 2.8 ms · sectores dibujados 176, ocultos 0 (no afectan a las colisiones)"
+    },
+    {
+      "scene": "frontal-edificio-circunvalar",
+      "building": "building:bld_osm_w1569000432",
+      "centre": {
+        "x": 642.9484615384615,
+        "z": 681.4869230769232
+      },
+      "start": {
+        "x": 637.94,
+        "z": 658.79
+      },
+      "maxSpeedKmh": 40,
+      "contacts": 17,
+      "penetratingFrames": 0,
+      "stoppedAgainstIt": true
+    },
+    {
+      "scene": "trafico-gobernacion",
+      "vehicles": 40,
+      "simulatedSeconds": 19.82290000003572,
+      "frames": 781,
+      "samples": 31240,
+      "maxLevelJumpM": 0.137,
+      "onDeckSamples": 617,
+      "inTrenchSamples": 11932
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "data": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D\\public\\data\\pereira-ampliada",
+  "levelled": true,
+  "gradeMs": 39,
+  "surfaceMs": 390,
+  "meshMs": 701,
+  "deckShift": {
+    "max": 3.921,
+    "mainViaductMax": 0
+  },
+  "centreFill": {
+    "p50": 0.604,
+    "p95": 1.578,
+    "p99": 2.477,
+    "max": 6.293
+  },
+  "roads": {
+    "ordinary": 9249,
+    "graded": 10,
+    "triangles": 1067092,
+    "buriedTriangles": 0,
+    "buriedShare": 0,
+    "buriedP95": 0,
+    "buriedMax": 0,
+    "floatingTriangles": 385385,
+    "floatingP95": 2.151,
+    "floatingMax": 9.926,
+    "junctions": 9672,
+    "junctionStepP95": 0,
+    "junctionStepMax": 1.18,
+    "junctionStepsOver10cm": 46,
+    "worst": []
+  },
+  "buildings": {
+    "count": 38180,
+    "byKind": {
+      "stepped": 10796,
+      "flush": 8906,
+      "plinth": 17923,
+      "piles": 555
+    },
+    "dropP50": 1.266,
+    "dropP90": 3.327,
+    "dropP99": 7.271,
+    "dropMax": 25.564,
+    "over1m": 23486,
+    "over3m": 4776,
+    "over6m": 720,
+    "models": 0,
+    "modelFloatBeforeM": 0
+  }
+}

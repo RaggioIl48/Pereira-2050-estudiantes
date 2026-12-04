@@ -1,0 +1,171 @@
+{
+  "label": "integrado",
+  "zone": "plaza-bolivar",
+  "query": "",
+  "capturedAt": "2026-11-20T19:47:30.957Z",
+  "server": "vite dev server (same protocol as tests/e2e/plaza-bolivar.spec.ts)",
+  "browser": "Chromium 130.0.6723.31",
+  "glArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu-rasterization",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync"
+  ],
+  "gpu": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "glb": "public (unchanged)",
+  "ownMaterials": false,
+  "served": {
+    "glbRequests": 0,
+    "glbBytes": null,
+    "roadsLayerPatched": false
+  },
+  "monument": {
+    "glbGroups": 1,
+    "proceduralMeshes": 0,
+    "triangles": 24516,
+    "meshes": [
+      {
+        "name": "Antorcha_Llama",
+        "triangles": 2600,
+        "materials": [
+          {
+            "name": "Bronze_6e6046",
+            "map": false,
+            "normalMap": false,
+            "vertexColors": false
+          }
+        ]
+      },
+      {
+        "name": "Banderas_Escultoricas",
+        "triangles": 7400,
+        "materials": [
+          {
+            "name": "Bronze_6e6046",
+            "map": false,
+            "normalMap": false,
+            "vertexColors": false
+          }
+        ]
+      },
+      {
+        "name": "Bolivar_Desnudo",
+        "triangles": 6800,
+        "materials": [
+          {
+            "name": "Bronze_6e6046",
+            "map": false,
+            "normalMap": false,
+            "vertexColors": false
+          }
+        ]
+      },
+      {
+        "name": "Caballo",
+        "triangles": 7200,
+        "materials": [
+          {
+            "name": "Bronze_6e6046",
+            "map": false,
+            "normalMap": false,
+            "vertexColors": false
+          }
+        ]
+      },
+      {
+        "name": "Pedestal",
+        "triangles": 516,
+        "materials": [
+          {
+            "name": "Stone_b5b7bb",
+            "map": true,
+            "normalMap": true,
+            "vertexColors": false
+          }
+        ]
+      }
+    ]
+  },
+  "views": {
+    "peatonal-perfil": {
+      "position": [
+        0.35,
+        6.65,
+        -11.8
+      ],
+      "target": [
+        -1.24,
+        8.4,
+        1.11
+      ],
+      "fov": 50
+    },
+    "peatonal-tres-cuartos": {
+      "position": [
+        -12.3,
+        6.65,
+        9.7
+      ],
+      "target": [
+        -1.24,
+        8.4,
+        1.11
+      ],
+      "fov": 50
+    },
+    "aerea-monumento": {
+      "position": [
+        -3.5,
+        48,
+        4.5
+      ],
+      "target": [
+        -1.24,
+        5,
+        1.11
+      ],
+      "fov": 45
+    },
+    "07-plaza-oblicua-benchmark": {
+      "position": [
+        55,
+        95,
+        115
+      ],
+      "target": [
+        -8,
+        -2.5,
+        -5
+      ],
+      "fov": 45
+    }
+  },
+  "benchmark": {
+    "warmupSeconds": 10,
+    "runSeconds": 5,
+    "runs": [
+      {
+        "frames": 185,
+        "medianFrameMs": 5.3,
+        "p95FrameMs": 11.6
+      }
+    ],
+    "summary": {
+      "medianFrameMs": 5.3,
+      "p95FrameMs": 11.6,
+      "drawCalls": 950,
+      "triangles": 8897824,
+      "programs": 30,
+      "geometries": 317,
+      "textures": 32
+    },
+    "transferredMB": 47.24
+  },
+  "pageErrors": []
+}

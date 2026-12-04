@@ -1,0 +1,1262 @@
+{
+  "schemaVersion": "1.0",
+  "zoneId": "la-rebeca-comfamiliar",
+  "label": "Parque La Rebeca, Parque Popular Modelo, Clínica Comfamiliar y Av. Circunvalar Oriental (Pereira 2050)",
+  "coordinateContract": {
+    "units": "m",
+    "upAxis": "+Y",
+    "frontAxis": "+Z",
+    "landmarksPivot": "centered X/Z at 0.000 m, min.y = 0.000 m (for loadBundledBuildingModel + swapFootprintAxes=true)",
+    "environmentPivot": "fixed world anchor (anchor.x, 0, anchor.z); exact world Y elevations calibrated to terrain.bin",
+    "materialConvention": "Kind_RRGGBB (compatible with src/scene/materials/surfaceMaterials.ts)",
+    "gltfExtensionsRequired": []
+  },
+  "totalTriangles": 10578,
+  "sharedMaterialsUsed": [
+    "Awning_244c3c",
+    "Brick_7d3c28",
+    "Brick_9e4f36",
+    "Cobble_9a948a",
+    "Concrete_6f6c66",
+    "Concrete_d8d4cc",
+    "Concrete_e4dfd5",
+    "Curb_b8b2a8",
+    "Emissive_fff2d6",
+    "Flower_c96a5b",
+    "GlassLit_d8ecff",
+    "GlassLit_f4dc9e",
+    "GlassRail_9db3ba",
+    "Glass_263a4a",
+    "Glass_4c7b92",
+    "Grass_4e7538",
+    "Marking_e8b41c",
+    "Metal_1d4e89",
+    "Metal_3b4249",
+    "Paint_1b5ca8",
+    "Paint_c82828",
+    "Paving_b8aea0",
+    "Paving_c47b63",
+    "Plaster_efeae0",
+    "Roof_6e7278",
+    "Sidewalk_cfc9be",
+    "Stone_8b857b",
+    "Stone_c6bfb2",
+    "Wood_8b5e3c"
+  ],
+  "landmarks": [
+    {
+      "id": "clinica-comfamiliar",
+      "displayName": "Clínica Comfamiliar Risaralda",
+      "buildingId": "bld_osm_w184332174",
+      "glbPath": "models/zones/la-rebeca/clinica-comfamiliar.glb",
+      "blendPath": "art/zones/la-rebeca/blend/clinica-comfamiliar.blend",
+      "worldPosition": {
+        "x": 1540.155,
+        "z": 862.46
+      },
+      "referenceDimensions": {
+        "width": 85.29,
+        "height": 30.8,
+        "depth": 89.6
+      },
+      "landmarkModelSpec": {
+        "referenceWidth": 85.29,
+        "referenceDepth": 89.6,
+        "referenceHeight": 12.0,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "dimensionsGltf": {
+        "width": 85.29,
+        "height": 30.8,
+        "depth": 89.6
+      },
+      "triangleCount": 2064,
+      "vertexCount": 1248,
+      "sha256": "f5dac0b61f88dad2a0482e334aabdc8bc21bafeb760af509b2b226b77102007c",
+      "sizeBytes": 145500,
+      "nodes": [
+        "ClinicaComfamiliar"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_6f6c66",
+        "Concrete_d8d4cc",
+        "Brick_7d3c28",
+        "Metal_3b4249",
+        "Glass_263a4a",
+        "GlassLit_d8ecff",
+        "Brick_9e4f36",
+        "Paint_1b5ca8",
+        "Metal_1d4e89",
+        "GlassRail_9db3ba",
+        "Roof_6e7278"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "urgencias-comfamiliar",
+      "displayName": "Urgencias Clínica Comfamiliar (24h)",
+      "buildingId": "bld_osm_w1321968722",
+      "glbPath": "models/zones/la-rebeca/urgencias-comfamiliar.glb",
+      "blendPath": "art/zones/la-rebeca/blend/urgencias-comfamiliar.blend",
+      "worldPosition": {
+        "x": 1501.025,
+        "z": 878.21
+      },
+      "referenceDimensions": {
+        "width": 15.39,
+        "height": 11.2,
+        "depth": 16.5
+      },
+      "landmarkModelSpec": {
+        "referenceWidth": 15.39,
+        "referenceDepth": 16.5,
+        "referenceHeight": 12.0,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "dimensionsGltf": {
+        "width": 15.39,
+        "height": 11.2,
+        "depth": 16.5
+      },
+      "triangleCount": 332,
+      "vertexCount": 216,
+      "sha256": "f0cd9a92e5a7f79bc020deecc16517f6387a376b576b33facb2f90d480777f44",
+      "sizeBytes": 31112,
+      "nodes": [
+        "UrgenciasClinicaComfamiliar"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_6f6c66",
+        "Stone_8b857b",
+        "GlassLit_d8ecff",
+        "Brick_9e4f36",
+        "Metal_1d4e89",
+        "Paint_1b5ca8",
+        "Emissive_fff2d6",
+        "Paint_c82828",
+        "Roof_6e7278"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "la-rebeca-mall-plaza",
+      "displayName": "La Rebeca Mall Plaza (Av. Circunvalar)",
+      "buildingId": "bld_osm_w1125209970",
+      "glbPath": "models/zones/la-rebeca/la-rebeca-mall-plaza.glb",
+      "blendPath": "art/zones/la-rebeca/blend/la-rebeca-mall-plaza.blend",
+      "worldPosition": {
+        "x": 1706.06,
+        "z": 652.13
+      },
+      "referenceDimensions": {
+        "width": 25.54,
+        "height": 19.0,
+        "depth": 27.76
+      },
+      "landmarkModelSpec": {
+        "referenceWidth": 25.54,
+        "referenceDepth": 27.76,
+        "referenceHeight": 18.0,
+        "rotationDeg": 180.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "dimensionsGltf": {
+        "width": 25.54,
+        "height": 19.0,
+        "depth": 27.76
+      },
+      "triangleCount": 1232,
+      "vertexCount": 816,
+      "sha256": "e217d9dd168ddf0d300b9123a67580868b6734f3e2e4e0d0b31be958ed58f28e",
+      "sizeBytes": 96228,
+      "nodes": [
+        "LaRebecaMallPlaza"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_8b857b",
+        "GlassLit_f4dc9e",
+        "Concrete_e4dfd5",
+        "Metal_3b4249",
+        "Awning_244c3c",
+        "Wood_8b5e3c",
+        "Glass_263a4a",
+        "Plaster_efeae0",
+        "GlassRail_9db3ba",
+        "Brick_9e4f36",
+        "Roof_6e7278"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ],
+  "environmentAssets": [
+    {
+      "id": "parque-la-rebeca",
+      "displayName": "Parque La Rebeca y Escultura Monumento a La Rebeca",
+      "areaIds": [
+        "area_osm_r7747943"
+      ],
+      "glbPath": "models/zones/la-rebeca/parque-la-rebeca.glb",
+      "blendPath": "art/zones/la-rebeca/blend/parque-la-rebeca.blend",
+      "anchor": {
+        "x": 1526.88,
+        "y": 0.0,
+        "z": 689.39
+      },
+      "dimensionsGltf": {
+        "width": 49.465,
+        "height": 9.23,
+        "depth": 43.203
+      },
+      "triangleCount": 2890,
+      "vertexCount": 2070,
+      "sha256": "ad8ae941afbaa467ab31a0de5d50262f7a3c7119375707ec5b2236ee54bd8682",
+      "sizeBytes": 187324,
+      "nodes": [
+        "ParqueLaRebeca"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_8b857b",
+        "Sidewalk_cfc9be",
+        "Curb_b8b2a8",
+        "Paving_b8aea0",
+        "Cobble_9a948a",
+        "Paving_c47b63",
+        "Stone_c6bfb2",
+        "Metal_3b4249",
+        "Marking_e8b41c",
+        "Grass_4e7538",
+        "Flower_c96a5b",
+        "Concrete_e4dfd5",
+        "Wood_8b5e3c",
+        "Glass_4c7b92",
+        "GlassRail_9db3ba"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "parque-popular-modelo",
+      "displayName": "Parque Popular Modelo",
+      "areaIds": [
+        "area_osm_r7747935"
+      ],
+      "glbPath": "models/zones/la-rebeca/parque-popular-modelo.glb",
+      "blendPath": "art/zones/la-rebeca/blend/parque-popular-modelo.blend",
+      "anchor": {
+        "x": 1454.33,
+        "y": 0.0,
+        "z": 614.93
+      },
+      "dimensionsGltf": {
+        "width": 41.057,
+        "height": 5.741,
+        "depth": 39.725
+      },
+      "triangleCount": 1652,
+      "vertexCount": 1040,
+      "sha256": "42a7cb267b99a65bf02d4e43b60ea7c60e30371d78705dfcc9d74407e4d88a5d",
+      "sizeBytes": 112620,
+      "nodes": [
+        "ParquePopularModelo"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_8b857b",
+        "Sidewalk_cfc9be",
+        "Curb_b8b2a8",
+        "Paving_b8aea0",
+        "Cobble_9a948a",
+        "Stone_c6bfb2",
+        "Grass_4e7538",
+        "Flower_c96a5b",
+        "Paving_c47b63",
+        "Metal_3b4249",
+        "Marking_e8b41c",
+        "Concrete_d8d4cc",
+        "Wood_8b5e3c"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "comfamiliar-corredor-accesos",
+      "displayName": "Corredor Peatonal La Rebeca – Clínica Comfamiliar y Accesos",
+      "areaIds": [],
+      "glbPath": "models/zones/la-rebeca/comfamiliar-corredor-accesos.glb",
+      "blendPath": "art/zones/la-rebeca/blend/comfamiliar-corredor-accesos.blend",
+      "anchor": {
+        "x": 1520.0,
+        "y": 0.0,
+        "z": 840.0
+      },
+      "dimensionsGltf": {
+        "width": 226.6,
+        "height": 10.26,
+        "depth": 156.25
+      },
+      "triangleCount": 2408,
+      "vertexCount": 1304,
+      "sha256": "26a133de5abea5b613c23a3055a312c734c761f9759889668a1c25d2219ec8fc",
+      "sizeBytes": 127756,
+      "nodes": [
+        "ComfamiliarCorredorAccesos"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_6f6c66",
+        "Sidewalk_cfc9be",
+        "Curb_b8b2a8",
+        "Paving_c47b63",
+        "Stone_c6bfb2",
+        "Grass_4e7538",
+        "Flower_c96a5b",
+        "Concrete_d8d4cc",
+        "Wood_8b5e3c",
+        "Marking_e8b41c",
+        "Paving_b8aea0",
+        "Metal_3b4249"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ],
+  "reusedUrbanElements": [
+    {
+      "id": "rebeca-guayacan-1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1506.0,
+        "z": 684.5
+      },
+      "rotationDeg": 18.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 5.95,
+      "worldY": 43.6
+    },
+    {
+      "id": "rebeca-guayacan-2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 1508.5,
+        "z": 697.5
+      },
+      "rotationDeg": 84.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 5.16,
+      "worldY": 43.6
+    },
+    {
+      "id": "rebeca-guayacan-3",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1520.5,
+        "z": 682.0
+      },
+      "rotationDeg": 145.0,
+      "scale": 1.35,
+      "vehicularClearanceM": 3.67,
+      "worldY": 45.7
+    },
+    {
+      "id": "rebeca-guayacan-4",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1533.0,
+        "z": 682.5
+      },
+      "rotationDeg": 220.0,
+      "scale": 1.35,
+      "vehicularClearanceM": 3.68,
+      "worldY": 45.7
+    },
+    {
+      "id": "rebeca-guayacan-5",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1520.0,
+        "z": 703.5
+      },
+      "rotationDeg": 42.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 5.21,
+      "worldY": 45.7
+    },
+    {
+      "id": "rebeca-guayacan-6",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 1543.0,
+        "z": 684.5
+      },
+      "rotationDeg": 305.0,
+      "scale": 0.96,
+      "vehicularClearanceM": 3.39,
+      "worldY": 47.5
+    },
+    {
+      "id": "rebeca-reciclaje-1",
+      "role": "recycling_station",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "worldPosition": {
+        "x": 1510.0,
+        "z": 682.5
+      },
+      "rotationDeg": -12.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.05,
+      "worldY": 43.6
+    },
+    {
+      "id": "rebeca-lamp-1",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1505.5,
+        "z": 691.5
+      },
+      "rotationDeg": 90.0,
+      "scale": 0.9,
+      "vehicularClearanceM": 4.17,
+      "worldY": 43.6
+    },
+    {
+      "id": "rebeca-lamp-2",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1526.8,
+        "z": 681.8
+      },
+      "rotationDeg": 180.0,
+      "scale": 0.9,
+      "vehicularClearanceM": 3.38,
+      "worldY": 45.7
+    },
+    {
+      "id": "rebeca-lamp-3",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1541.5,
+        "z": 687.5
+      },
+      "rotationDeg": -135.0,
+      "scale": 0.9,
+      "vehicularClearanceM": 1.72,
+      "worldY": 47.5
+    },
+    {
+      "id": "modelo-guayacan-1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1446.5,
+        "z": 606.5
+      },
+      "rotationDeg": 25.0,
+      "scale": 0.98,
+      "vehicularClearanceM": 2.91,
+      "worldY": 41.2
+    },
+    {
+      "id": "modelo-guayacan-2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 1459.0,
+        "z": 607.5
+      },
+      "rotationDeg": 110.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 6.45,
+      "worldY": 42.8
+    },
+    {
+      "id": "modelo-guayacan-3",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1470.0,
+        "z": 607.0
+      },
+      "rotationDeg": 195.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 4.95,
+      "worldY": 42.8
+    },
+    {
+      "id": "modelo-guayacan-4",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 1468.5,
+        "z": 624.5
+      },
+      "rotationDeg": 275.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 6.96,
+      "worldY": 42.8
+    },
+    {
+      "id": "modelo-reciclaje-1",
+      "role": "recycling_station",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "worldPosition": {
+        "x": 1451.5,
+        "z": 605.5
+      },
+      "rotationDeg": 5.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 5.14,
+      "worldY": 41.2
+    },
+    {
+      "id": "modelo-jardinera-1",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 1461.0,
+        "z": 621.0
+      },
+      "rotationDeg": -35.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.25,
+      "worldY": 42.8
+    },
+    {
+      "id": "modelo-jardinera-2",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 1465.5,
+        "z": 610.5
+      },
+      "rotationDeg": 10.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 8.85,
+      "worldY": 42.8
+    },
+    {
+      "id": "circ-lamp-doble-1",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 1580.0,
+        "z": 673.0
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 2.22,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-lamp-doble-2",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 1608.0,
+        "z": 673.5
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 2.47,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-lamp-doble-3",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 1636.0,
+        "z": 674.0
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 2.72,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-lamp-doble-4",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 1684.0,
+        "z": 674.5
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.56,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-lamp-simple-1",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1574.0,
+        "z": 690.0
+      },
+      "rotationDeg": 180.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.43,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-lamp-simple-2",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1602.0,
+        "z": 690.5
+      },
+      "rotationDeg": 180.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.18,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-lamp-simple-3",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1630.0,
+        "z": 691.0
+      },
+      "rotationDeg": 180.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.93,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-lamp-simple-4",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1546.0,
+        "z": 744.0
+      },
+      "rotationDeg": -55.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 16.08,
+      "localLiftM": 0.26
+    },
+    {
+      "id": "circ-alcorque-1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1594.0,
+        "z": 672.5
+      },
+      "rotationDeg": 15.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 3.1,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-alcorque-2",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1622.0,
+        "z": 673.0
+      },
+      "rotationDeg": 72.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 3.35,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-alcorque-3",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1588.0,
+        "z": 690.5
+      },
+      "rotationDeg": 130.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 4.56,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-alcorque-4",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1616.0,
+        "z": 691.5
+      },
+      "rotationDeg": 200.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 4.8,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-paradero-1",
+      "role": "transit_shelter",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "worldPosition": {
+        "x": 1645.0,
+        "z": 673.0
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.97,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-semaforo-peat-1",
+      "role": "pedestrian_signal",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "worldPosition": {
+        "x": 1554.5,
+        "z": 673.5
+      },
+      "rotationDeg": 180.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 1.0,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-semaforo-peat-2",
+      "role": "pedestrian_signal",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "worldPosition": {
+        "x": 1570.0,
+        "z": 688.5
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.04,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-semaforo-peat-3",
+      "role": "pedestrian_signal",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "worldPosition": {
+        "x": 1538.0,
+        "z": 738.0
+      },
+      "rotationDeg": -55.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 6.09,
+      "localLiftM": 0.26
+    },
+    {
+      "id": "circ-jardinera-1",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 1578.0,
+        "z": 689.5
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.83,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-jardinera-2",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 1612.0,
+        "z": 690.5
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.91,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "mall-acceso-1",
+      "role": "commercial_entrance",
+      "glbPath": "models/urban-elements/acceso-comercial-toldo.glb",
+      "worldPosition": {
+        "x": 1700.0,
+        "z": 667.2
+      },
+      "rotationDeg": 5.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 11.39,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "mall-acceso-2",
+      "role": "commercial_entrance",
+      "glbPath": "models/urban-elements/acceso-comercial-toldo.glb",
+      "worldPosition": {
+        "x": 1711.0,
+        "z": 668.0
+      },
+      "rotationDeg": 5.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 10.97,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "mall-vitrina-1",
+      "role": "commercial_showcase",
+      "glbPath": "models/urban-elements/vitrina-comercial-modular.glb",
+      "worldPosition": {
+        "x": 1695.5,
+        "z": 666.8
+      },
+      "rotationDeg": 5.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 11.64,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "mall-vitrina-2",
+      "role": "commercial_showcase",
+      "glbPath": "models/urban-elements/vitrina-comercial-modular.glb",
+      "worldPosition": {
+        "x": 1705.5,
+        "z": 667.6
+      },
+      "rotationDeg": 5.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 11.18,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "mall-ciclo-1",
+      "role": "bike_rack",
+      "glbPath": "models/urban-elements/cicloparqueadero-modular.glb",
+      "worldPosition": {
+        "x": 1696.0,
+        "z": 673.0
+      },
+      "rotationDeg": 5.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 5.46,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "mall-ciclo-2",
+      "role": "bike_rack",
+      "glbPath": "models/urban-elements/cicloparqueadero-modular.glb",
+      "worldPosition": {
+        "x": 1714.0,
+        "z": 674.2
+      },
+      "rotationDeg": 5.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.87,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "mall-jardinera-1",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 1702.0,
+        "z": 673.5
+      },
+      "rotationDeg": 5.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 5.16,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "mall-jardinera-2",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 1708.5,
+        "z": 674.0
+      },
+      "rotationDeg": 5.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.89,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "mall-alcorque-1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1690.0,
+        "z": 671.5
+      },
+      "rotationDeg": 25.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 6.76,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "mall-alcorque-2",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1720.0,
+        "z": 674.0
+      },
+      "rotationDeg": 145.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 5.28,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "comf-paradero-1",
+      "role": "transit_shelter",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "worldPosition": {
+        "x": 1474.5,
+        "z": 766.5
+      },
+      "rotationDeg": -54.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.59,
+      "localLiftM": 0.22
+    },
+    {
+      "id": "comf-baranda-1",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 1534.5,
+        "z": 744.0
+      },
+      "rotationDeg": -54.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 6.73,
+      "localLiftM": 0.26
+    },
+    {
+      "id": "comf-baranda-2",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 1533.0,
+        "z": 754.0
+      },
+      "rotationDeg": -54.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 11.32,
+      "localLiftM": 0.26
+    },
+    {
+      "id": "comf-baranda-3",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 1492.0,
+        "z": 787.0
+      },
+      "rotationDeg": -35.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 2.47,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "comf-baranda-4",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 1538.0,
+        "z": 813.0
+      },
+      "rotationDeg": 145.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.39,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "comf-lamp-1",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1480.0,
+        "z": 762.0
+      },
+      "rotationDeg": -54.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 2.92,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "comf-lamp-2",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1538.0,
+        "z": 822.0
+      },
+      "rotationDeg": 125.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 5.33,
+      "localLiftM": 0.3
+    },
+    {
+      "id": "comf-lamp-3",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1535.0,
+        "z": 782.0
+      },
+      "rotationDeg": 125.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 17.68,
+      "localLiftM": 0.26
+    },
+    {
+      "id": "comf-guayacan-1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1545.0,
+        "z": 754.0
+      },
+      "rotationDeg": 40.0,
+      "scale": 1.02,
+      "vehicularClearanceM": 21.08,
+      "localLiftM": 0.26
+    },
+    {
+      "id": "comf-guayacan-2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 1538.0,
+        "z": 772.0
+      },
+      "rotationDeg": 165.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 25.85,
+      "localLiftM": 0.26
+    },
+    {
+      "id": "comf-guayacan-3",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1542.0,
+        "z": 790.0
+      },
+      "rotationDeg": 78.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 13.28,
+      "localLiftM": 0.22
+    },
+    {
+      "id": "comf-reciclaje-1",
+      "role": "recycling_station",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "worldPosition": {
+        "x": 1537.0,
+        "z": 764.0
+      },
+      "rotationDeg": -54.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 20.39,
+      "localLiftM": 0.26
+    },
+    {
+      "id": "comf-semaforo-peat-1",
+      "role": "pedestrian_signal",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "worldPosition": {
+        "x": 1478.0,
+        "z": 763.5
+      },
+      "rotationDeg": 125.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.61,
+      "localLiftM": 0.22
+    },
+    {
+      "id": "nw-alcorque-1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1496.0,
+        "z": 738.0
+      },
+      "rotationDeg": 20.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 4.66,
+      "worldY": 47.764
+    },
+    {
+      "id": "nw-alcorque-2",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1486.0,
+        "z": 753.0
+      },
+      "rotationDeg": 95.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 3.57,
+      "worldY": 47.764
+    },
+    {
+      "id": "nw-alcorque-3",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1479.8,
+        "z": 759.6
+      },
+      "rotationDeg": 175.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 4.53,
+      "worldY": 47.764
+    },
+    {
+      "id": "nw-guayacan-1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1454.5,
+        "z": 796.5
+      },
+      "rotationDeg": 45.0,
+      "scale": 0.9,
+      "vehicularClearanceM": 2.9,
+      "worldY": 44.776
+    },
+    {
+      "id": "nw-alcorque-4",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1437.7,
+        "z": 815.9
+      },
+      "rotationDeg": 240.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 3.31,
+      "worldY": 43.075
+    },
+    {
+      "id": "nw-jardinera-1",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 1491.0,
+        "z": 746.0
+      },
+      "rotationDeg": -52.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.82,
+      "worldY": 47.764
+    },
+    {
+      "id": "nw-jardinera-2",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 1445.8,
+        "z": 806.6
+      },
+      "rotationDeg": -50.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.3,
+      "worldY": 44.776
+    },
+    {
+      "id": "circ-east-alcorque-5",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1574.0,
+        "z": 672.0
+      },
+      "rotationDeg": 50.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 3.06,
+      "worldY": 48.69
+    },
+    {
+      "id": "circ-east-alcorque-6",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1634.0,
+        "z": 672.5
+      },
+      "rotationDeg": 160.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 4.17,
+      "worldY": 44.737
+    },
+    {
+      "id": "circ-east-guayacan-1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 1679.0,
+        "z": 672.0
+      },
+      "rotationDeg": 85.0,
+      "scale": 0.92,
+      "vehicularClearanceM": 5.88,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "circ-east-alcorque-7",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1649.0,
+        "z": 691.5
+      },
+      "rotationDeg": 290.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 3.92,
+      "worldY": 43.883
+    },
+    {
+      "id": "circ-east-jardinera-3",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 1604.0,
+        "z": 672.0
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.87,
+      "worldY": 46.943
+    }
+  ]
+}

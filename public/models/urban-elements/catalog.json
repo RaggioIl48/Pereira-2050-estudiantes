@@ -1,0 +1,1061 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "Pereira 2050 — Biblioteca de Elementos Urbanos Reutilizables",
+  "authoringEnvironment": {
+    "tool": "Blender 5.2.2 LTS",
+    "mode": "headless bpy pipeline (Blender MCP server was not active in session)"
+  },
+  "conventions": {
+    "units": "meters",
+    "forwardAxis": "+Z",
+    "upAxis": "+Y",
+    "materialContract": "Kind_RRGGBB (compatible with surfaceMaterials.ts and standalone GLTFLoader)",
+    "compression": "none (no Draco, Meshopt, or KTX2)",
+    "orientationNote": "Static elements face +Z (matching modular-buildings and vehicles). Legacy public/models/props/street-props.glb faces +X (apply rotation.y = heading - Math.PI / 2 if mixing).",
+    "pivots": {
+      "ground_center": "Centered in X/Z at ground plane min.y = 0.000m",
+      "ground_pole_base": "Pole axis centered at (0, 0, 0) with min.y = 0.000m; arm projects along -X (mensula) or +Z (luminaires)",
+      "ground_rear_center": "Centered in X, ground min.y = 0.000m, wall mounting rear plane at min.z = 0.000m projecting +Z",
+      "wall_mount_center": "Centered in X, bottom min.y = 0.000m, wall mounting rear plane at min.z = 0.000m projecting +Z"
+    }
+  },
+  "existingInventoryDoNotDuplicate": {
+    "streetPropsGlb": {
+      "path": "public/models/props/street-props.glb",
+      "forwardAxis": "+X",
+      "coveredNodes": [
+        "prop:tree:0..3 (arbol verde generico)",
+        "prop:tree_lite:0..2",
+        "prop:palm:0..2",
+        "prop:planter:0..1 (jardinera 4.8x4.8m plaza)",
+        "prop:bench:0..1 (madera/hierro y concreto plaza)",
+        "prop:bin:0 (caneca individual simple)",
+        "prop:bollard:0 (bolardo cilíndrico simple)",
+        "prop:lamp:0..1 (farol colonial y luminaria plato plaza)",
+        "prop:street_lamp:0 (farol colonial 6.0m)",
+        "prop:shoeshine:0, prop:flagpole:0, prop:cart:0..3",
+        "prop:person:0..9, prop:person_standing:0..5, prop:car:0..7, prop:bus:0..1"
+      ]
+    },
+    "modularBuildingsComponentsKit": {
+      "path": "public/models/modular-buildings/components-kit.glb",
+      "notes": "Modulos arquitectonicos embebidos en muro completo (no adosables independientes)."
+    },
+    "ciudadVictoriaStation": {
+      "path": "public/models/zones/ciudad-victoria/estacion-victoria.glb",
+      "notes": "Estacion troncal Megabus especifica (24m), no paradero reutilizable de calle."
+    },
+    "approvedLandmarksUntouched": [
+      "public/models/plaza-bolivar/bolivar-desnudo.glb",
+      "public/models/plaza-bolivar/cathedral.glb"
+    ]
+  },
+  "textures": [
+    "art/urban-elements/textures/aviso_bandera_generico.png",
+    "art/urban-elements/textures/aviso_fachada_generico.png",
+    "art/urban-elements/textures/paradero_bus_sign.png",
+    "art/urban-elements/textures/paradero_mapa_ruta.png",
+    "art/urban-elements/textures/reciclaje_header.png",
+    "art/urban-elements/textures/semaforo_peaton_stop.png",
+    "art/urban-elements/textures/semaforo_peaton_walk.png",
+    "art/urban-elements/textures/senal_pare.png",
+    "art/urban-elements/textures/senal_preventiva_cruce.png",
+    "art/urban-elements/textures/senal_velocidad_30.png"
+  ],
+  "materialsLibrary": "models/urban-elements/materials-library.json",
+  "showcaseBlend": "art/urban-elements/blend/pereira_urban_elements_showcase.blend",
+  "showcaseRender": "docs/evidence/G1/URBAN-ELEMENTS-1/lineup-general-escala.png",
+  "elementCount": 23,
+  "totalTriangles": 11968,
+  "elements": [
+    {
+      "id": "paradero-avenida-cubierto",
+      "displayName": "Paradero Cubierto de Avenida",
+      "packageId": "paraderos",
+      "category": "paraderos",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "blendPath": "art/urban-elements/blend/paradero-avenida-cubierto.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo en suelo Y=0.000m; acceso abierto hacia +Z."
+      },
+      "dimensionsM": {
+        "width": 4.18,
+        "height": 2.7201,
+        "depth": 1.6373
+      },
+      "triangleCount": 480,
+      "vertexCount": 320,
+      "sizeBytes": 49432,
+      "sha256": "e338ca1cfa4ec522179a90a3fd5a3f1e9379f0bf1b588b60bf13aceda447e425",
+      "nodeCount": 1,
+      "nodes": [
+        "paradero-avenida-cubierto"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Metal_4a5259",
+        "Metal_2a2f35",
+        "Paint_1b7f4b",
+        "Paint_e8a81c",
+        "Emissive_fff2d6",
+        "GlassRail_9db3ba",
+        "Wood_784a2b",
+        "Concrete_9ea3a8",
+        "Emissive_ebf0f5",
+        "Paint_1b5a9e"
+      ],
+      "embeddedImages": 2,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-01-paraderos.png",
+      "notes": "Incluye respaldo en vidrio templado translúcido, banca en madera/acero, espacio PMR y tótem iluminado."
+    },
+    {
+      "id": "paradero-barrial-poste",
+      "displayName": "Paradero Barrial en Poste",
+      "packageId": "paraderos",
+      "category": "paraderos",
+      "glbPath": "models/urban-elements/paradero-barrial-poste.glb",
+      "blendPath": "art/urban-elements/blend/paradero-barrial-poste.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo en suelo Y=0.000m y frente principal en +Z."
+      },
+      "dimensionsM": {
+        "width": 0.56,
+        "height": 2.8,
+        "depth": 0.34
+      },
+      "triangleCount": 158,
+      "vertexCount": 108,
+      "sizeBytes": 24376,
+      "sha256": "61e11b85b27b4a0c236acad7a6f7ab940938d43e56ac81d3f7fbf284d259e881",
+      "nodeCount": 1,
+      "nodes": [
+        "paradero-barrial-poste"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Concrete_9ea3a8",
+        "Metal_2a2f35",
+        "Metal_4a5259",
+        "Paint_1b5a9e",
+        "Paint_1b7f4b",
+        "Paint_e8a81c",
+        "Emissive_ebf0f5"
+      ],
+      "embeddedImages": 2,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-01-paraderos.png",
+      "notes": "Señalización doble cara de bus + esquema genérico de rutas sin marcas comerciales."
+    },
+    {
+      "id": "semaforo-avenida-mensula",
+      "displayName": "Semáforo de Avenida en Ménsula",
+      "packageId": "semaforos",
+      "category": "semaforos",
+      "glbPath": "models/urban-elements/semaforo-avenida-mensula.glb",
+      "blendPath": "art/urban-elements/blend/semaforo-avenida-mensula.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_pole_base",
+        "minY": 0.0,
+        "description": "Base del poste centrada en (0, 0, 0) con Y=0.000m; brazo volado hacia -X sobre la calzada y ópticas mirando hacia +Z."
+      },
+      "dimensionsM": {
+        "width": 4.87,
+        "height": 6.15,
+        "depth": 0.82
+      },
+      "triangleCount": 1472,
+      "vertexCount": 1256,
+      "sizeBytes": 91740,
+      "sha256": "2d02c5a1b9834ae398f1f81d9852af6ef4bb8bdcf41cb525780a2f47fcfbf0d2",
+      "nodeCount": 5,
+      "nodes": [
+        "light_amber",
+        "light_green",
+        "light_red",
+        "pole_structure",
+        "semaforo-avenida-mensula"
+      ],
+      "animatableNodes": [
+        "light_red",
+        "light_amber",
+        "light_green"
+      ],
+      "materials": [
+        "Emissive_f5a618",
+        "Emissive_1fd15a",
+        "Emissive_e62424",
+        "Metal_4a5259",
+        "Metal_2a2f35",
+        "Metal_9aa2aa",
+        "Paint_f0b414",
+        "Paint_24272c"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-02-semaforos-senales.png",
+      "notes": "Poste en andén derecho, brazo libre >5.0 m sobre calzada y nodos independientes light_red/light_amber/light_green."
+    },
+    {
+      "id": "semaforo-peatonal-cruce",
+      "displayName": "Semáforo Peatonal de Cruce",
+      "packageId": "semaforos",
+      "category": "semaforos",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "blendPath": "art/urban-elements/blend/semaforo-peatonal-cruce.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo Y=0.000m; aspectos peatonales hacia +Z."
+      },
+      "dimensionsM": {
+        "width": 0.28,
+        "height": 2.95,
+        "depth": 0.515
+      },
+      "triangleCount": 336,
+      "vertexCount": 264,
+      "sizeBytes": 30884,
+      "sha256": "b5843f41cf75c65ccb00ca09ca2775608c90881e435dcd61d6c77c51a4532967",
+      "nodeCount": 4,
+      "nodes": [
+        "light_ped_stop",
+        "light_ped_walk",
+        "pole_structure",
+        "semaforo-peatonal-cruce"
+      ],
+      "animatableNodes": [
+        "light_ped_stop",
+        "light_ped_walk"
+      ],
+      "materials": [
+        "Emissive_ff362e",
+        "Emissive_26e062",
+        "Concrete_9ea3a8",
+        "Metal_2a2f35",
+        "Metal_4a5259",
+        "Paint_e8a81c",
+        "Metal_c6cdd4",
+        "Paint_24272c"
+      ],
+      "embeddedImages": 2,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-02-semaforos-senales.png",
+      "notes": "Incluye pulsador accesible a 1.15m y nodos light_ped_stop / light_ped_walk."
+    },
+    {
+      "id": "semaforo-vehicular-poste",
+      "displayName": "Semáforo Vehicular en Poste",
+      "packageId": "semaforos",
+      "category": "semaforos",
+      "glbPath": "models/urban-elements/semaforo-vehicular-poste.glb",
+      "blendPath": "art/urban-elements/blend/semaforo-vehicular-poste.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo Y=0.000m; ópticas mirando hacia +Z."
+      },
+      "dimensionsM": {
+        "width": 0.42,
+        "height": 3.78,
+        "depth": 0.69
+      },
+      "triangleCount": 572,
+      "vertexCount": 472,
+      "sizeBytes": 42488,
+      "sha256": "ef851ef2e6edefe0350d891ec777845149d040c200f4a9f13fbc4b0061c3cff2",
+      "nodeCount": 5,
+      "nodes": [
+        "light_amber",
+        "light_green",
+        "light_red",
+        "pole_structure",
+        "semaforo-vehicular-poste"
+      ],
+      "animatableNodes": [
+        "light_red",
+        "light_amber",
+        "light_green"
+      ],
+      "materials": [
+        "Emissive_f5a618",
+        "Emissive_1fd15a",
+        "Emissive_e62424",
+        "Concrete_9ea3a8",
+        "Metal_2a2f35",
+        "Metal_9aa2aa",
+        "Metal_4a5259",
+        "Paint_f0b414",
+        "Paint_24272c"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-02-semaforos-senales.png",
+      "notes": "Nodos independientes light_red, light_amber y light_green para control de fases."
+    },
+    {
+      "id": "senal-pare-octagonal",
+      "displayName": "Señal Reglamentaria PARE",
+      "packageId": "semaforos",
+      "category": "senales",
+      "glbPath": "models/urban-elements/senal-pare-octagonal.glb",
+      "blendPath": "art/urban-elements/blend/senal-pare-octagonal.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo Y=0.000m; cara gráfica orientada a +Z."
+      },
+      "dimensionsM": {
+        "width": 0.76,
+        "height": 2.66,
+        "depth": 0.2
+      },
+      "triangleCount": 168,
+      "vertexCount": 152,
+      "sizeBytes": 17024,
+      "sha256": "ec980cdf6dcde8eac58a965315003b424367592ec4a938ddd80e16661e867ed0",
+      "nodeCount": 1,
+      "nodes": [
+        "senal-pare-octagonal"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Concrete_9ea3a8",
+        "Metal_9aa2aa",
+        "Metal_4a5259",
+        "Paint_c41e22"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-02-semaforos-senales.png",
+      "notes": "Señal SR-01 octagonal 0.76 m con texto PARE sin espejado y gálibo peatonal ~1.90 m."
+    },
+    {
+      "id": "senal-preventiva-cruce",
+      "displayName": "Señal Preventiva Cruce Peatonal",
+      "packageId": "semaforos",
+      "category": "senales",
+      "glbPath": "models/urban-elements/senal-preventiva-cruce.glb",
+      "blendPath": "art/urban-elements/blend/senal-preventiva-cruce.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo Y=0.000m; cara gráfica orientada a +Z."
+      },
+      "dimensionsM": {
+        "width": 0.84,
+        "height": 2.74,
+        "depth": 0.2
+      },
+      "triangleCount": 152,
+      "vertexCount": 136,
+      "sizeBytes": 16416,
+      "sha256": "46a0424245d3dac158d9283cf60eb0f5916ef4d16257b7d4ea9037de9509e81e",
+      "nodeCount": 1,
+      "nodes": [
+        "senal-preventiva-cruce"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Concrete_9ea3a8",
+        "Metal_9aa2aa",
+        "Metal_4a5259",
+        "Paint_f0b415"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-02-semaforos-senales.png",
+      "notes": "Señal preventiva romboidal amarilla con pictograma peatonal sobre cebra."
+    },
+    {
+      "id": "senal-reglamentaria-velocidad",
+      "displayName": "Señal Reglamentaria Límite 30",
+      "packageId": "semaforos",
+      "category": "senales",
+      "glbPath": "models/urban-elements/senal-reglamentaria-velocidad.glb",
+      "blendPath": "art/urban-elements/blend/senal-reglamentaria-velocidad.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo Y=0.000m; cara gráfica orientada a +Z."
+      },
+      "dimensionsM": {
+        "width": 0.7,
+        "height": 2.6,
+        "depth": 0.2
+      },
+      "triangleCount": 232,
+      "vertexCount": 216,
+      "sizeBytes": 20844,
+      "sha256": "c67ee0b70fc21af7aa85919e4866df46a6c30c1d7cde24648a63cb5c7c627f04",
+      "nodeCount": 1,
+      "nodes": [
+        "senal-reglamentaria-velocidad"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Concrete_9ea3a8",
+        "Metal_9aa2aa",
+        "Metal_4a5259",
+        "Paint_f4f6f8"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-02-semaforos-senales.png",
+      "notes": "Señal circular reglamentaria de velocidad máxima 30 km/h."
+    },
+    {
+      "id": "arbol-guayacan-amarillo",
+      "displayName": "Guayacán Amarillo (Pereira)",
+      "packageId": "arboles",
+      "category": "arboles",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "blendPath": "art/urban-elements/blend/arbol-guayacan-amarillo.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base del tronco centrada en X/Z con apoyo en suelo Y=0.000m y gálibo peatonal >=2.4m."
+      },
+      "dimensionsM": {
+        "width": 6.5628,
+        "height": 6.0184,
+        "depth": 6.1878
+      },
+      "triangleCount": 1326,
+      "vertexCount": 912,
+      "sizeBytes": 131608,
+      "sha256": "bb54ea519b84d1bcab7a468374fca44f811b65938fcaab3c24813808986f6c37",
+      "nodeCount": 1,
+      "nodes": [
+        "arbol-guayacan-amarillo"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Bark_5c4b3c",
+        "Flower_f0bc1c",
+        "Flower_fad14b",
+        "Leaf_3c5e31",
+        "Leaf_2f552b",
+        "Flower_e0a412"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-03-arboles-pereira.png",
+      "notes": "Especie emblemática pereirana (Handroanthus chrysanthus) con copa floral dorada y brotes verdes."
+    },
+    {
+      "id": "arbol-guayacan-rosado",
+      "displayName": "Guayacán Rosado / Ocobo (Pereira)",
+      "packageId": "arboles",
+      "category": "arboles",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "blendPath": "art/urban-elements/blend/arbol-guayacan-rosado.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base del tronco centrada en X/Z con apoyo en suelo Y=0.000m y gálibo peatonal >=2.4m."
+      },
+      "dimensionsM": {
+        "width": 6.3308,
+        "height": 6.4953,
+        "depth": 6.6618
+      },
+      "triangleCount": 1326,
+      "vertexCount": 912,
+      "sizeBytes": 131724,
+      "sha256": "2c435d09b50b0b34314d687f0696f2270e6a587c75e6247c5d261c9099f0d331",
+      "nodeCount": 1,
+      "nodes": [
+        "arbol-guayacan-rosado"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Bark_5c4b3c",
+        "Flower_de7c97",
+        "Flower_f0a3b8",
+        "Leaf_4e7d40",
+        "Leaf_3c5e31",
+        "Flower_c9617f"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-03-arboles-pereira.png",
+      "notes": "Ocobo / Guayacán rosado (Tabebuia rosea) de porte alto para avenidas y parques de Pereira."
+    },
+    {
+      "id": "arbol-urbano-alcorque",
+      "displayName": "Árbol Urbano de Andén con Alcorque",
+      "packageId": "arboles",
+      "category": "arboles",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "blendPath": "art/urban-elements/blend/arbol-urbano-alcorque.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Alcorque rasante centrado en X/Z con Y=0.000m y copa compacta a partir de 2.45m."
+      },
+      "dimensionsM": {
+        "width": 3.4982,
+        "height": 5.0852,
+        "depth": 3.3703
+      },
+      "triangleCount": 954,
+      "vertexCount": 642,
+      "sizeBytes": 95620,
+      "sha256": "0f6de2df45de7d9e37b6526f17ad00cbdbf65f8f871fdb68a0aba074b4ec906e",
+      "nodeCount": 1,
+      "nodes": [
+        "arbol-urbano-alcorque"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Concrete_9ea3a8",
+        "Bark_5c4b3c",
+        "Metal_2a2f35",
+        "Bark_6e6354",
+        "Leaf_4e7d40",
+        "Leaf_3c5e31",
+        "Leaf_2f552b"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-03-arboles-pereira.png",
+      "notes": "Árbol de andén estrecho con alcorque de concreto y rejilla metálica antideslizante."
+    },
+    {
+      "id": "luminaria-avenida-doble",
+      "displayName": "Luminaria de Avenida Doble Separador",
+      "packageId": "luminarias",
+      "category": "luminarias",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "blendPath": "art/urban-elements/blend/luminaria-avenida-doble.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_pole_base",
+        "minY": 0.0,
+        "description": "Fuste centrado en (0, 0, 0) con Y=0.000m; doble brazo simétrico en +Z y -Z."
+      },
+      "dimensionsM": {
+        "width": 0.46,
+        "height": 10.4049,
+        "depth": 4.5844
+      },
+      "triangleCount": 576,
+      "vertexCount": 492,
+      "sizeBytes": 36668,
+      "sha256": "84d5823d66183f6ddad7f7bd3889067f9f50e255e565506c1fb20f70fcd713ea",
+      "nodeCount": 1,
+      "nodes": [
+        "luminaria-avenida-doble"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Concrete_9ea3a8",
+        "Metal_4a5259",
+        "Metal_2a2f35",
+        "Metal_9aa2aa",
+        "Emissive_f5f7fa"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-04-luminarias.png",
+      "notes": "Poste de separador central de 10.5 m con doble brazo curvo para iluminación bidireccional."
+    },
+    {
+      "id": "luminaria-avenida-simple",
+      "displayName": "Luminaria de Avenida Brazo Simple",
+      "packageId": "luminarias",
+      "category": "luminarias",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "blendPath": "art/urban-elements/blend/luminaria-avenida-simple.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_pole_base",
+        "minY": 0.0,
+        "description": "Fuste centrado en (0, 0, 0) con Y=0.000m; brazo y cabezal LED proyectados hacia +Z."
+      },
+      "dimensionsM": {
+        "width": 0.4,
+        "height": 9.4855,
+        "depth": 2.7722
+      },
+      "triangleCount": 432,
+      "vertexCount": 366,
+      "sizeBytes": 28724,
+      "sha256": "77c722c3769fc0aee1568d9398aeab789410ed300eb29214442887516797fd6f",
+      "nodeCount": 1,
+      "nodes": [
+        "luminaria-avenida-simple"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Metal_4a5259",
+        "Metal_2a2f35",
+        "Metal_9aa2aa",
+        "Emissive_f5f7fa"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-04-luminarias.png",
+      "notes": "Poste de avenida de 9.5 m con tirante estructural y óptica LED blanca neutra."
+    },
+    {
+      "id": "luminaria-residencial-brazo",
+      "displayName": "Luminaria Residencial de Brazo LED",
+      "packageId": "luminarias",
+      "category": "luminarias",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "blendPath": "art/urban-elements/blend/luminaria-residencial-brazo.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_pole_base",
+        "minY": 0.0,
+        "description": "Fuste centrado en (0, 0, 0) con Y=0.000m; brazo curvo proyectado hacia +Z."
+      },
+      "dimensionsM": {
+        "width": 0.32,
+        "height": 7.465,
+        "depth": 2.0119
+      },
+      "triangleCount": 400,
+      "vertexCount": 358,
+      "sizeBytes": 25352,
+      "sha256": "04127d0b4594aa99af6a27d71cbe086bb41eb8ef189a0273a842707aa0a6780b",
+      "nodeCount": 1,
+      "nodes": [
+        "luminaria-residencial-brazo"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Concrete_9ea3a8",
+        "Metal_4a5259",
+        "Metal_2a2f35",
+        "Metal_9aa2aa",
+        "Emissive_fff2d6"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-04-luminarias.png",
+      "notes": "Poste de 7.5 m con brazo curvo y cabezal LED cálido para calles residenciales."
+    },
+    {
+      "id": "baranda-peatonal-avenida",
+      "displayName": "Baranda Peatonal Modular de Avenida",
+      "packageId": "mobiliario",
+      "category": "mobiliario",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "blendPath": "art/urban-elements/blend/baranda-peatonal-avenida.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo Y=0.000m; tramo modular de 2.00m en eje X."
+      },
+      "dimensionsM": {
+        "width": 2.02,
+        "height": 1.0225,
+        "depth": 0.14
+      },
+      "triangleCount": 272,
+      "vertexCount": 176,
+      "sizeBytes": 22972,
+      "sha256": "8da50e29ee6cf5683d4fd09ff7284536a7e44f657b213076d373e86307808e9b",
+      "nodeCount": 1,
+      "nodes": [
+        "baranda-peatonal-avenida"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Metal_4a5259",
+        "Metal_2a2f35",
+        "Paint_f0b414",
+        "Metal_9aa2aa"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-05-mobiliario-publico.png",
+      "notes": "Tramo encadenable de 2.0 m para separación calzada/andén en vías arteriales."
+    },
+    {
+      "id": "cicloparqueadero-modular",
+      "displayName": "Cicloparqueadero Modular (4 Arcos)",
+      "packageId": "mobiliario",
+      "category": "mobiliario",
+      "glbPath": "models/urban-elements/cicloparqueadero-modular.glb",
+      "blendPath": "art/urban-elements/blend/cicloparqueadero-modular.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo Y=0.000m; rieles longitudinales en eje X."
+      },
+      "dimensionsM": {
+        "width": 2.38,
+        "height": 0.8445,
+        "depth": 0.82
+      },
+      "triangleCount": 888,
+      "vertexCount": 720,
+      "sizeBytes": 42136,
+      "sha256": "79009bcb91e81480d0a0ff0b3a6986254df5e4d5eba96279667192b7e6f89cea",
+      "nodeCount": 1,
+      "nodes": [
+        "cicloparqueadero-modular"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Metal_2a2f35",
+        "Metal_4a5259",
+        "Metal_9aa2aa",
+        "Paint_f0b414"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-05-mobiliario-publico.png",
+      "notes": "Cuatro arcos en U invertida galvanizados sobre rieles empernados con franjas reflectivas."
+    },
+    {
+      "id": "hidrante-urbano",
+      "displayName": "Hidrante Urbano Contra Incendios",
+      "packageId": "mobiliario",
+      "category": "mobiliario",
+      "glbPath": "models/urban-elements/hidrante-urbano.glb",
+      "blendPath": "art/urban-elements/blend/hidrante-urbano.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo Y=0.000m; boca principal orientada a +Z."
+      },
+      "dimensionsM": {
+        "width": 0.42,
+        "height": 0.78,
+        "depth": 0.425
+      },
+      "triangleCount": 428,
+      "vertexCount": 534,
+      "sizeBytes": 25984,
+      "sha256": "19cc59f087895cfacf3bb2e5560484cb0f256a1ab6e79fd833cd25b486ed2df8",
+      "nodeCount": 1,
+      "nodes": [
+        "hidrante-urbano"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Concrete_9ea3a8",
+        "Metal_4a5259",
+        "Paint_c42622",
+        "Metal_c6cdd4"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-05-mobiliario-publico.png",
+      "notes": "Hidrante rojo tráfico estándar colombiano con boca frontal y dos salidas laterales."
+    },
+    {
+      "id": "jardinera-anden-compacta",
+      "displayName": "Jardinera Compacta de Andén",
+      "packageId": "mobiliario",
+      "category": "mobiliario",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "blendPath": "art/urban-elements/blend/jardinera-anden-compacta.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo Y=0.000m; eje largo en X."
+      },
+      "dimensionsM": {
+        "width": 1.62,
+        "height": 1.0,
+        "depth": 0.7
+      },
+      "triangleCount": 324,
+      "vertexCount": 330,
+      "sizeBytes": 33060,
+      "sha256": "f701619b2b14c4237c0bd9e53f3fb6895f6c92353e39292c8c61c5787421c50f",
+      "nodeCount": 1,
+      "nodes": [
+        "jardinera-anden-compacta"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Stone_8f887b",
+        "Concrete_c4bfb6",
+        "Concrete_9ea3a8",
+        "Grass_4a7337",
+        "Leaf_3c5e31",
+        "Leaf_4e7d40",
+        "Leaf_2f552b",
+        "Flower_d95b38"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-05-mobiliario-publico.png",
+      "notes": "Módulo lineal de andén (1.62×0.72 m) en concreto prefabricado con flora ornamental."
+    },
+    {
+      "id": "punto-ecologico-reciclaje",
+      "displayName": "Punto Ecológico de Reciclaje (3 Canecas)",
+      "packageId": "mobiliario",
+      "category": "mobiliario",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "blendPath": "art/urban-elements/blend/punto-ecologico-reciclaje.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Base centrada en X/Z con apoyo Y=0.000m; frente gráfico hacia +Z."
+      },
+      "dimensionsM": {
+        "width": 1.6,
+        "height": 1.3822,
+        "depth": 0.5406
+      },
+      "triangleCount": 622,
+      "vertexCount": 524,
+      "sizeBytes": 44664,
+      "sha256": "0e242936f05fc45691d36d203eba444633e7fb0150be805532b1962906a44023",
+      "nodeCount": 1,
+      "nodes": [
+        "punto-ecologico-reciclaje"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Metal_2a2f35",
+        "Metal_4a5259",
+        "Paint_2c333b",
+        "Paint_e6e9ec",
+        "Paint_2e7d47",
+        "Paint_24272c"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-05-mobiliario-publico.png",
+      "notes": "Estación tripartita código colombiano blanco/verde/negro con cubierta metálica."
+    },
+    {
+      "id": "acceso-comercial-toldo",
+      "displayName": "Acceso Comercial con Puerta Doble y Toldo",
+      "packageId": "comercial",
+      "category": "comercial",
+      "glbPath": "models/urban-elements/acceso-comercial-toldo.glb",
+      "blendPath": "art/urban-elements/blend/acceso-comercial-toldo.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_rear_center",
+        "minY": 0.0,
+        "description": "Plano trasero de acople a fachada en Z=0.000m y base en suelo Y=0.000m; proyecta hacia +Z."
+      },
+      "dimensionsM": {
+        "width": 2.42,
+        "height": 3.2307,
+        "depth": 1.2925
+      },
+      "triangleCount": 384,
+      "vertexCount": 368,
+      "sizeBytes": 34420,
+      "sha256": "f211fcdd9295991e00463e9a5a3780623832e01c037a6516233811761f371302",
+      "nodeCount": 1,
+      "nodes": [
+        "acceso-comercial-toldo"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Stone_8f887b",
+        "Metal_2a2f35",
+        "Metal_4a5259",
+        "Glass_263542",
+        "Metal_c6cdd4",
+        "GlassLit_f2d99b",
+        "Awning_9e2b2b",
+        "Paint_f2ece0",
+        "Emissive_ffefc4"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-06-elementos-comerciales.png",
+      "notes": "Pórtico de acceso con peldaño pétreo, puertas acristaladas, toldo inclinado y plafón cálido."
+    },
+    {
+      "id": "aviso-bandera-comercial",
+      "displayName": "Aviso Comercial Tipo Bandera Doble Cara",
+      "packageId": "comercial",
+      "category": "comercial",
+      "glbPath": "models/urban-elements/aviso-bandera-comercial.glb",
+      "blendPath": "art/urban-elements/blend/aviso-bandera-comercial.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "wall_mount_center",
+        "minY": 0.0,
+        "description": "Placa de anclaje a muro en Z=0.000m, borde inferior Y=0.000m; proyecta perpendicular en +Z."
+      },
+      "dimensionsM": {
+        "width": 0.16,
+        "height": 0.72,
+        "depth": 0.86
+      },
+      "triangleCount": 112,
+      "vertexCount": 104,
+      "sizeBytes": 13136,
+      "sha256": "d50a58b2cd1a2ea50969265cbd076bd7abe920cd330ca235b88b94b577110f79",
+      "nodeCount": 1,
+      "nodes": [
+        "aviso-bandera-comercial"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Metal_2a2f35",
+        "Metal_4a5259",
+        "Emissive_f4ede0"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-06-elementos-comerciales.png",
+      "notes": "Pendón metálico doble cara con pictograma comercial genérico libre de marcas."
+    },
+    {
+      "id": "aviso-fachada-caja-luz",
+      "displayName": "Aviso Comercial Caja de Luz en Fachada",
+      "packageId": "comercial",
+      "category": "comercial",
+      "glbPath": "models/urban-elements/aviso-fachada-caja-luz.glb",
+      "blendPath": "art/urban-elements/blend/aviso-fachada-caja-luz.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "wall_mount_center",
+        "minY": 0.0,
+        "description": "Plano trasero de anclaje a muro en Z=0.000m, borde inferior Y=0.000m; proyecta hacia +Z."
+      },
+      "dimensionsM": {
+        "width": 2.8,
+        "height": 0.68,
+        "depth": 0.242
+      },
+      "triangleCount": 82,
+      "vertexCount": 52,
+      "sizeBytes": 10924,
+      "sha256": "cc91e0c99c411305af6e581cb5e0531bff78b3b1c413b631385a40fb3404d0d9",
+      "nodeCount": 1,
+      "nodes": [
+        "aviso-fachada-caja-luz"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Metal_4a5259",
+        "Metal_2a2f35",
+        "Emissive_f5eee0"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-06-elementos-comerciales.png",
+      "notes": "Caja de luz genérica sin marcas comerciales para montar sobre dinteles o fachadas."
+    },
+    {
+      "id": "vitrina-comercial-modular",
+      "displayName": "Vitrina Comercial Modular",
+      "packageId": "comercial",
+      "category": "comercial",
+      "glbPath": "models/urban-elements/vitrina-comercial-modular.glb",
+      "blendPath": "art/urban-elements/blend/vitrina-comercial-modular.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_rear_center",
+        "minY": 0.0,
+        "description": "Plano trasero de acople a fachada en Z=0.000m y base en suelo Y=0.000m; proyecta hacia +Z."
+      },
+      "dimensionsM": {
+        "width": 3.24,
+        "height": 2.88,
+        "depth": 0.44
+      },
+      "triangleCount": 272,
+      "vertexCount": 176,
+      "sizeBytes": 28436,
+      "sha256": "bde39775a2bf8cf344d154de42b7c65d1f196de1b4de5dbfc5f9ef26dd54053d",
+      "nodeCount": 1,
+      "nodes": [
+        "vitrina-comercial-modular"
+      ],
+      "animatableNodes": [],
+      "materials": [
+        "Stone_8f887b",
+        "Concrete_c4bfb6",
+        "Metal_2a2f35",
+        "Metal_4a5259",
+        "GlassLit_f2d99b",
+        "Emissive_ffefc4",
+        "Wood_784a2b",
+        "Paint_f2ece0",
+        "Paint_9e2b2b",
+        "Metal_c6cdd4",
+        "GlassRail_9db3ba"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/URBAN-ELEMENTS-1/pkg-06-elementos-comerciales.png",
+      "notes": "Vitrina adosable con zócalo en piedra, vidrio translúcido, fondo iluminado y exhibidores abstractos."
+    }
+  ]
+}

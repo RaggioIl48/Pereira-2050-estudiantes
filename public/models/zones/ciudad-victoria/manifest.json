@@ -1,0 +1,1306 @@
+{
+  "schemaVersion": "2.0",
+  "zoneId": "ciudad-victoria",
+  "label": "Ciudad Victoria (Pereira)",
+  "baseCommit": "a624352",
+  "coordinateContract": {
+    "units": "m",
+    "upAxis": "+Y",
+    "frontAxis": "+Z",
+    "pivot": "centered X/Z at 0.000 m, min.y = 0.000 m",
+    "materialConvention": "Kind_RRGGBB (compatible with src/scene/materials/surfaceMaterials.ts)",
+    "gltfExtensionsRequired": []
+  },
+  "landmarks": [
+    {
+      "id": "lucy-tejada",
+      "displayName": "Centro Cultural Lucy Tejada",
+      "buildingId": "bld_osm_w483566195",
+      "status": "upgraded",
+      "glbPath": "models/zones/ciudad-victoria/lucy-tejada.glb",
+      "blendPath": "art/zones/ciudad-victoria/blend/lucy-tejada.blend",
+      "worldPosition": {
+        "x": 258.31,
+        "z": 232.87
+      },
+      "rotationDeg": -7,
+      "landmarkModelSpec": {
+        "referenceWidth": 70.97,
+        "referenceDepth": 55.84,
+        "referenceHeight": 9,
+        "rotationDeg": -7,
+        "offset": {
+          "x": 0,
+          "z": 0
+        }
+      },
+      "verifiedTraits": [
+        "Altura real ~24 m",
+        "Marco portal blanco-crema con vano profundo y escalinata occidental en Calle 17",
+        "Volumen blanco en voladizo sobre el vano de acceso",
+        "Muro cortina oscuro reflectivo con franja mural cromatica libre de IP",
+        "Fachada norte con voladizo inclinado y Exporampa visible tras el vidrio",
+        "Cubierta metalica acanalada terracota y lucernario longitudinal"
+      ],
+      "dimensionsGltf": {
+        "width": 68.78,
+        "height": 24.0,
+        "depth": 48.34
+      },
+      "triangleCount": 1672,
+      "vertexCount": 1112,
+      "sha256": "9952235c5474baf1b6c6aed842136058666e36cdbd5e36dddc824c72edc9a574",
+      "sizeBytes": 128736,
+      "nodes": [
+        "CentroCulturalLucyTejada"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_8b857b",
+        "Concrete_b5b0a6",
+        "Plaster_efeae0",
+        "Concrete_e4dfd5",
+        "Glass_2c3e4c",
+        "Metal_aeb6bd",
+        "GlassLit_f4dc9e",
+        "Metal_6b737b",
+        "Paint_e3a622",
+        "Paint_d95632",
+        "Paint_2e6ea6",
+        "Paint_4d8b55",
+        "RoofTile_963e34",
+        "Glass_4c7b92"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "torre-central",
+      "displayName": "Edificio Torre Central P.H.",
+      "buildingId": "bld_osm_w483566203",
+      "status": "new",
+      "glbPath": "models/zones/ciudad-victoria/torre-central.glb",
+      "blendPath": "art/zones/ciudad-victoria/blend/torre-central.blend",
+      "worldPosition": {
+        "x": 146.97,
+        "z": 281.37
+      },
+      "rotationDeg": -7,
+      "landmarkModelSpec": {
+        "referenceWidth": 70.17,
+        "referenceDepth": 46.3,
+        "referenceHeight": 9,
+        "rotationDeg": -7,
+        "offset": {
+          "x": 0,
+          "z": 0
+        }
+      },
+      "verifiedTraits": [
+        "10 pisos (36.5 m con remate tecnico y antenas) en Carrera 10 # 17-55",
+        "Basamento comercial en L de 3 pisos con cornisa azul sobre Carrera 10",
+        "Torre oriental mirando a Plaza Civica por encima del inmueble esquinero",
+        "Marco exterior terracota-ladrillo, marco interior blanco y 3 crujias de vidrio azul-petroleo"
+      ],
+      "dimensionsGltf": {
+        "width": 64.8,
+        "height": 36.5,
+        "depth": 39.63
+      },
+      "triangleCount": 1260,
+      "vertexCount": 880,
+      "sha256": "cfb4883a07ebd29dd697166dc76d672a8b562814ebe3c8b3e826f1b3ab0df351",
+      "sizeBytes": 97136,
+      "nodes": [
+        "TorreCentralPH"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_8b857b",
+        "Plaster_eceae4",
+        "Paint_23579e",
+        "Roof_7a7e82",
+        "Glass_235260",
+        "GlassLit_f4dc9e",
+        "Concrete_d8d4cc",
+        "Brick_8e4e34",
+        "Metal_6b737b",
+        "Metal_aeb6bd",
+        "Glass_4c7b92"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "centro-comercial-victoria",
+      "displayName": "Victoria Centro Comercial",
+      "buildingId": "bld_osm_w511379937",
+      "status": "upgraded",
+      "glbPath": "models/zones/ciudad-victoria/centro-comercial-victoria.glb",
+      "blendPath": "art/zones/ciudad-victoria/blend/centro-comercial-victoria.blend",
+      "worldPosition": {
+        "x": 150.16,
+        "z": 354.44
+      },
+      "rotationDeg": 83,
+      "landmarkModelSpec": {
+        "referenceWidth": 76.7,
+        "referenceDepth": 71.05,
+        "referenceHeight": 9,
+        "rotationDeg": 83,
+        "offset": {
+          "x": 0,
+          "z": 0
+        }
+      },
+      "verifiedTraits": [
+        "5 niveles comerciales contemporaneos en blanco luminoso sobre Calle 17",
+        "Boveda central curva acristalada con costillas metalicas en cubierta",
+        "Aleros curvos azul cobalto, marquesina de acceso y panel arquitectonico rojo (sin marcas)"
+      ],
+      "dimensionsGltf": {
+        "width": 69.12,
+        "height": 22.91,
+        "depth": 68.5
+      },
+      "triangleCount": 1744,
+      "vertexCount": 1524,
+      "sha256": "97967afc17c27ee2baba8b916d83c7fc21da812a2f1858adc3efe9bf425bad05",
+      "sizeBytes": 108772,
+      "nodes": [
+        "CentroComercialVictoriaPlaza"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_8b857b",
+        "Concrete_e4dfd5",
+        "Glass_2f4654",
+        "GlassLit_f4dc9e",
+        "Paint_1d5fb8",
+        "Metal_aeb6bd",
+        "Plaster_f0efe9",
+        "Paint_c4262c",
+        "Roof_7a7e82",
+        "Metal_6b737b",
+        "Glass_4c7b92"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "estacion-victoria",
+      "displayName": "Estacion Megabus Victoria",
+      "buildingId": "bld_osm_r7428557",
+      "status": "upgraded",
+      "glbPath": "models/zones/ciudad-victoria/estacion-victoria.glb",
+      "blendPath": "art/zones/ciudad-victoria/blend/estacion-victoria.blend",
+      "worldPosition": {
+        "x": 261.0,
+        "z": 265.95
+      },
+      "rotationDeg": -7,
+      "landmarkModelSpec": {
+        "referenceWidth": 24.55,
+        "referenceDepth": 7.57,
+        "referenceHeight": 12,
+        "rotationDeg": -7,
+        "offset": {
+          "x": 0,
+          "z": 0
+        }
+      },
+      "verifiedTraits": [
+        "Plataforma BRT elevada con franja tactil amarilla y puertas deslizantes",
+        "Cubierta metalica plateada acanalada levemente abovedada",
+        "Rampa peatonal accesible con barandas tubulares y porticos con verde institucional"
+      ],
+      "dimensionsGltf": {
+        "width": 24.8,
+        "height": 4.64,
+        "depth": 5.8
+      },
+      "triangleCount": 2192,
+      "vertexCount": 1828,
+      "sha256": "32a6837028203dc274bd7785d908c2a83049da93da761917041388b7c5a7c272",
+      "sizeBytes": 142552,
+      "nodes": [
+        "EstacionMegabusVictoria"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_8b867d",
+        "Concrete_d8d4cc",
+        "Marking_e8b41c",
+        "Metal_3a424a",
+        "Metal_6b737b",
+        "Paint_1d8a46",
+        "Glass_4c7b92",
+        "Emissive_fff2d6",
+        "Metal_aeb6bd"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "exito-victoria",
+      "displayName": "Almacen Exito Victoria (preservado)",
+      "buildingId": "bld_osm_w132158834",
+      "status": "preserved",
+      "glbPath": "models/zones/ciudad-victoria/exito-victoria.glb",
+      "blendPath": null,
+      "worldPosition": {
+        "x": 362.13,
+        "z": 349.54
+      },
+      "rotationDeg": -97,
+      "sizeBytes": 112760,
+      "sha256": "8382cda6b1e055faf8281d8b42ca64eadc8c6567603cadfafe5a37d139dd2d7d",
+      "nodes": [
+        "ExitoVictoria"
+      ],
+      "materials": [
+        "Stone_6f6d68",
+        "Stone_bab2a4",
+        "Glass_7c98a8",
+        "GlassLit_f4d898",
+        "Concrete_d6d0c5",
+        "Metal_444b52",
+        "Metal_7d848b",
+        "Plaster_e4ddd2",
+        "Roof_787c80"
+      ],
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "iglesia-san-jose",
+      "displayName": "Iglesia San Jose (preservada)",
+      "buildingId": "bld_osm_w806202994",
+      "status": "preserved",
+      "glbPath": "models/zones/ciudad-victoria/iglesia-san-jose.glb",
+      "blendPath": null,
+      "worldPosition": {
+        "x": 323.87,
+        "z": 544.61
+      },
+      "rotationDeg": -97,
+      "sizeBytes": 61668,
+      "sha256": "02d17cc999bea06b1174f5189c10a1dd671849061a5e5828e99505e17f2b9518",
+      "nodes": [
+        "IglesiaSanJose"
+      ],
+      "materials": [
+        "Stone_c8bea8",
+        "Plaster_e6decb",
+        "RoofTile_8c4a38",
+        "GlassStained_5e82a8",
+        "Concrete_d6cebc",
+        "Wood_5a3924",
+        "Metal_4a4845"
+      ],
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ],
+  "publicSpace": {
+    "id": "plaza-civica-ciudad-victoria",
+    "displayName": "Plaza Civica Ciudad Victoria",
+    "areaId": "area_osm_r6038771",
+    "status": "new",
+    "glbPath": "models/zones/ciudad-victoria/plaza-civica-ciudad-victoria.glb",
+    "blendPath": "art/zones/ciudad-victoria/blend/plaza-civica-ciudad-victoria.blend",
+    "worldPosition": {
+      "x": 243.6,
+      "z": 335.8
+    },
+    "rotationDeg": -7.0,
+    "terrainElevationRangeM": {
+      "min": -18.1,
+      "max": -9.8
+    },
+    "integrationGuidance": "Anclar en (243.60, groundBase, 335.80) con rotation.y = -7 deg; el zocalo inferior de 2.48 m absorbe la pendiente SRTM hacia Calle 17 sin flotar y conserva >= 1.5 m de retiro respecto a las calzadas perimetrales de Carrera 10, Calle 16 y Calle 17.",
+    "subNodes": [
+      "plaza_base_retaining_plinth",
+      "plaza_paving_upper_terrace",
+      "plaza_paving_lower_esplanade",
+      "plaza_gradas_anfiteatro",
+      "plaza_espejo_agua",
+      "plaza_jardineras_talud",
+      "plaza_astas_banderas",
+      "plaza_torres_iluminacion"
+    ],
+    "dimensionsGltf": {
+      "width": 77.72,
+      "height": 16.3,
+      "depth": 122.0
+    },
+    "triangleCount": 2488,
+    "vertexCount": 2460,
+    "sha256": "5db210a365826ec3b8c224b66f065d18e1373d88e14fe9dca852283a8b9e2697",
+    "sizeBytes": 191300,
+    "nodes": [
+      "plaza_astas_banderas",
+      "plaza_base_retaining_plinth",
+      "plaza_espejo_agua",
+      "plaza_gradas_anfiteatro",
+      "plaza_jardineras_talud",
+      "plaza_paving_lower_esplanade",
+      "plaza_paving_upper_terrace",
+      "plaza_torres_iluminacion",
+      "plaza-civica-ciudad-victoria"
+    ],
+    "nodeCount": 9,
+    "materials": [
+      "Stone_c6bfb2",
+      "Metal_6b737b",
+      "Flag_f2c61f",
+      "Flag_184ca3",
+      "Flag_c62828",
+      "Flag_1c7a43",
+      "Concrete_b5b0a6",
+      "Concrete_8b867d",
+      "Concrete_3a3d42",
+      "Concrete_d8d4cc",
+      "Curb_c8c2b8",
+      "Stone_4a6270",
+      "Glass_3b789c",
+      "Metal_3a424a",
+      "Grass_4e7538",
+      "Brick_a65d3f",
+      "Paving_a8988d",
+      "Sidewalk_b7b0a4",
+      "Paving_b8927d",
+      "Emissive_fff2d6"
+    ],
+    "embeddedImages": 0,
+    "extensionsUsed": [],
+    "extensionsRequired": []
+  },
+  "reusedUrbanElements": [
+    {
+      "instanceId": "palm_cra10_1",
+      "elementId": "prop:palm:0",
+      "sourceCatalog": "street-props",
+      "glbPath": "models/props/street-props.glb",
+      "zonePart": "paseo_norte_carrera10",
+      "localPlazaOffsetM": {
+        "x": -25.0,
+        "y": 4.48,
+        "z": -54.5
+      },
+      "worldPositionXZ": {
+        "x": 225.428,
+        "z": 278.66
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.12
+    },
+    {
+      "instanceId": "palm_cra10_2",
+      "elementId": "prop:palm:1",
+      "sourceCatalog": "street-props",
+      "glbPath": "models/props/street-props.glb",
+      "zonePart": "paseo_norte_carrera10",
+      "localPlazaOffsetM": {
+        "x": -15.0,
+        "y": 4.48,
+        "z": -54.5
+      },
+      "worldPositionXZ": {
+        "x": 235.354,
+        "z": 279.878
+      },
+      "rotationDeg": 40.0,
+      "scale": 1.12
+    },
+    {
+      "instanceId": "palm_cra10_3",
+      "elementId": "prop:palm:2",
+      "sourceCatalog": "street-props",
+      "glbPath": "models/props/street-props.glb",
+      "zonePart": "paseo_norte_carrera10",
+      "localPlazaOffsetM": {
+        "x": -5.0,
+        "y": 4.48,
+        "z": -54.5
+      },
+      "worldPositionXZ": {
+        "x": 245.279,
+        "z": 281.097
+      },
+      "rotationDeg": 87.0,
+      "scale": 1.12
+    },
+    {
+      "instanceId": "palm_cra10_4",
+      "elementId": "prop:palm:0",
+      "sourceCatalog": "street-props",
+      "glbPath": "models/props/street-props.glb",
+      "zonePart": "paseo_norte_carrera10",
+      "localPlazaOffsetM": {
+        "x": 5.0,
+        "y": 4.48,
+        "z": -54.5
+      },
+      "worldPositionXZ": {
+        "x": 255.205,
+        "z": 282.316
+      },
+      "rotationDeg": 134.0,
+      "scale": 1.12
+    },
+    {
+      "instanceId": "palm_cra10_5",
+      "elementId": "prop:palm:1",
+      "sourceCatalog": "street-props",
+      "glbPath": "models/props/street-props.glb",
+      "zonePart": "paseo_norte_carrera10",
+      "localPlazaOffsetM": {
+        "x": 15.0,
+        "y": 4.48,
+        "z": -54.5
+      },
+      "worldPositionXZ": {
+        "x": 265.13,
+        "z": 283.534
+      },
+      "rotationDeg": 181.0,
+      "scale": 1.12
+    },
+    {
+      "instanceId": "palm_cra10_6",
+      "elementId": "prop:palm:2",
+      "sourceCatalog": "street-props",
+      "glbPath": "models/props/street-props.glb",
+      "zonePart": "paseo_norte_carrera10",
+      "localPlazaOffsetM": {
+        "x": 25.0,
+        "y": 4.48,
+        "z": -54.5
+      },
+      "worldPositionXZ": {
+        "x": 275.056,
+        "z": 284.753
+      },
+      "rotationDeg": 228.0,
+      "scale": 1.12
+    },
+    {
+      "instanceId": "guayacan_terraza_nw",
+      "elementId": "arbol-guayacan-amarillo",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "zonePart": "arbolado_plaza",
+      "localPlazaOffsetM": {
+        "x": -35.0,
+        "y": 4.97,
+        "z": -42.0
+      },
+      "worldPositionXZ": {
+        "x": 213.979,
+        "z": 289.848
+      },
+      "rotationDeg": 8.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "guayacan_terraza_w",
+      "elementId": "arbol-guayacan-rosado",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "zonePart": "arbolado_plaza",
+      "localPlazaOffsetM": {
+        "x": -35.0,
+        "y": 4.97,
+        "z": -24.0
+      },
+      "worldPositionXZ": {
+        "x": 211.786,
+        "z": 307.713
+      },
+      "rotationDeg": 68.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "guayacan_calle16_n",
+      "elementId": "arbol-guayacan-amarillo",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "zonePart": "arbolado_plaza",
+      "localPlazaOffsetM": {
+        "x": 34.5,
+        "y": 4.25,
+        "z": -45.0
+      },
+      "worldPositionXZ": {
+        "x": 283.327,
+        "z": 295.34
+      },
+      "rotationDeg": -32.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "guayacan_calle16_m",
+      "elementId": "arbol-guayacan-rosado",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "zonePart": "arbolado_plaza",
+      "localPlazaOffsetM": {
+        "x": 34.5,
+        "y": 4.25,
+        "z": -18.0
+      },
+      "worldPositionXZ": {
+        "x": 280.036,
+        "z": 322.139
+      },
+      "rotationDeg": 33.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "guayacan_esplanada_nw",
+      "elementId": "arbol-guayacan-amarillo",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "zonePart": "arbolado_plaza",
+      "localPlazaOffsetM": {
+        "x": -31.0,
+        "y": 2.82,
+        "z": 14.0
+      },
+      "worldPositionXZ": {
+        "x": 211.125,
+        "z": 345.918
+      },
+      "rotationDeg": 23.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "guayacan_esplanada_ne",
+      "elementId": "arbol-guayacan-rosado",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "zonePart": "arbolado_plaza",
+      "localPlazaOffsetM": {
+        "x": 31.0,
+        "y": 2.82,
+        "z": 14.0
+      },
+      "worldPositionXZ": {
+        "x": 272.663,
+        "z": 353.474
+      },
+      "rotationDeg": -67.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "guayacan_esplanada_sw",
+      "elementId": "arbol-guayacan-rosado",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "zonePart": "arbolado_plaza",
+      "localPlazaOffsetM": {
+        "x": -31.0,
+        "y": 2.82,
+        "z": 48.0
+      },
+      "worldPositionXZ": {
+        "x": 206.981,
+        "z": 379.664
+      },
+      "rotationDeg": 103.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "guayacan_esplanada_se",
+      "elementId": "arbol-guayacan-amarillo",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "zonePart": "arbolado_plaza",
+      "localPlazaOffsetM": {
+        "x": 31.0,
+        "y": 2.82,
+        "z": 48.0
+      },
+      "worldPositionXZ": {
+        "x": 268.519,
+        "z": 387.22
+      },
+      "rotationDeg": -22.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "alcorque_perimetro_1",
+      "elementId": "arbol-urbano-alcorque",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "zonePart": "arborizacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": -36.2,
+        "y": 4.25,
+        "z": -32.0
+      },
+      "worldPositionXZ": {
+        "x": 211.57,
+        "z": 299.627
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "alcorque_perimetro_2",
+      "elementId": "arbol-urbano-alcorque",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "zonePart": "arborizacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": -36.2,
+        "y": 2.48,
+        "z": 4.0
+      },
+      "worldPositionXZ": {
+        "x": 207.182,
+        "z": 335.359
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "alcorque_perimetro_3",
+      "elementId": "arbol-urbano-alcorque",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "zonePart": "arborizacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": 35.5,
+        "y": 2.48,
+        "z": 28.0
+      },
+      "worldPositionXZ": {
+        "x": 275.423,
+        "z": 367.918
+      },
+      "rotationDeg": 173.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "alcorque_perimetro_4",
+      "elementId": "arbol-urbano-alcorque",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "zonePart": "arborizacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": 35.5,
+        "y": 4.25,
+        "z": -30.0
+      },
+      "worldPositionXZ": {
+        "x": 282.491,
+        "z": 310.35
+      },
+      "rotationDeg": 263.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_cra10_doble_1",
+      "elementId": "luminaria-avenida-doble",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "zonePart": "corredor_carrera10",
+      "localPlazaOffsetM": {
+        "x": -29.0,
+        "y": 4.25,
+        "z": -59.5
+      },
+      "worldPositionXZ": {
+        "x": 222.067,
+        "z": 273.209
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_cra10_doble_2",
+      "elementId": "luminaria-avenida-doble",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "zonePart": "corredor_carrera10",
+      "localPlazaOffsetM": {
+        "x": 0.0,
+        "y": 4.25,
+        "z": -59.5
+      },
+      "worldPositionXZ": {
+        "x": 250.851,
+        "z": 276.744
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_cra10_doble_3",
+      "elementId": "luminaria-avenida-doble",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "zonePart": "corredor_carrera10",
+      "localPlazaOffsetM": {
+        "x": 29.0,
+        "y": 4.25,
+        "z": -59.5
+      },
+      "worldPositionXZ": {
+        "x": 279.635,
+        "z": 280.278
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_perimetro_1",
+      "elementId": "luminaria-avenida-simple",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "zonePart": "iluminacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": -36.5,
+        "y": 4.25,
+        "z": -46.0
+      },
+      "worldPositionXZ": {
+        "x": 212.978,
+        "z": 285.695
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_perimetro_2",
+      "elementId": "luminaria-avenida-simple",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "zonePart": "iluminacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": -36.5,
+        "y": 4.25,
+        "z": -14.0
+      },
+      "worldPositionXZ": {
+        "x": 209.078,
+        "z": 317.456
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_perimetro_3",
+      "elementId": "luminaria-avenida-simple",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "zonePart": "iluminacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": -36.5,
+        "y": 2.48,
+        "z": 22.0
+      },
+      "worldPositionXZ": {
+        "x": 204.691,
+        "z": 353.188
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_perimetro_4",
+      "elementId": "luminaria-avenida-simple",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "zonePart": "iluminacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": -36.5,
+        "y": 2.48,
+        "z": 52.0
+      },
+      "worldPositionXZ": {
+        "x": 201.035,
+        "z": 382.964
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_perimetro_5",
+      "elementId": "luminaria-avenida-simple",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "zonePart": "iluminacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": 36.5,
+        "y": 4.25,
+        "z": -46.0
+      },
+      "worldPositionXZ": {
+        "x": 285.434,
+        "z": 294.591
+      },
+      "rotationDeg": -97.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_perimetro_6",
+      "elementId": "luminaria-avenida-simple",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "zonePart": "iluminacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": 36.5,
+        "y": 4.25,
+        "z": -14.0
+      },
+      "worldPositionXZ": {
+        "x": 281.534,
+        "z": 326.353
+      },
+      "rotationDeg": -97.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_perimetro_7",
+      "elementId": "luminaria-avenida-simple",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "zonePart": "iluminacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": 36.5,
+        "y": 2.48,
+        "z": 22.0
+      },
+      "worldPositionXZ": {
+        "x": 277.147,
+        "z": 362.084
+      },
+      "rotationDeg": -97.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_perimetro_8",
+      "elementId": "luminaria-avenida-simple",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "zonePart": "iluminacion_perimetral",
+      "localPlazaOffsetM": {
+        "x": 36.5,
+        "y": 2.48,
+        "z": 52.0
+      },
+      "worldPositionXZ": {
+        "x": 273.491,
+        "z": 391.861
+      },
+      "rotationDeg": -97.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_interior_1",
+      "elementId": "luminaria-residencial-brazo",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "zonePart": "iluminacion_interior",
+      "localPlazaOffsetM": {
+        "x": -20.0,
+        "y": 4.25,
+        "z": -24.0
+      },
+      "worldPositionXZ": {
+        "x": 226.674,
+        "z": 309.542
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_interior_2",
+      "elementId": "luminaria-residencial-brazo",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "zonePart": "iluminacion_interior",
+      "localPlazaOffsetM": {
+        "x": 8.0,
+        "y": 4.25,
+        "z": -24.0
+      },
+      "worldPositionXZ": {
+        "x": 254.465,
+        "z": 312.954
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_interior_3",
+      "elementId": "luminaria-residencial-brazo",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "zonePart": "iluminacion_interior",
+      "localPlazaOffsetM": {
+        "x": -20.0,
+        "y": 2.48,
+        "z": 26.0
+      },
+      "worldPositionXZ": {
+        "x": 220.58,
+        "z": 359.169
+      },
+      "rotationDeg": 173.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "lum_interior_4",
+      "elementId": "luminaria-residencial-brazo",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "zonePart": "iluminacion_interior",
+      "localPlazaOffsetM": {
+        "x": 20.0,
+        "y": 2.48,
+        "z": 26.0
+      },
+      "worldPositionXZ": {
+        "x": 260.282,
+        "z": 364.044
+      },
+      "rotationDeg": 173.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "baranda_calle17_1",
+      "elementId": "baranda-peatonal-avenida",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "zonePart": "borde_calle17",
+      "localPlazaOffsetM": {
+        "x": -38.1,
+        "y": 4.25,
+        "z": -46.0
+      },
+      "worldPositionXZ": {
+        "x": 211.39,
+        "z": 285.5
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "baranda_calle17_2",
+      "elementId": "baranda-peatonal-avenida",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "zonePart": "borde_calle17",
+      "localPlazaOffsetM": {
+        "x": -38.1,
+        "y": 4.25,
+        "z": -43.8
+      },
+      "worldPositionXZ": {
+        "x": 211.122,
+        "z": 287.683
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "baranda_calle17_3",
+      "elementId": "baranda-peatonal-avenida",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "zonePart": "borde_calle17",
+      "localPlazaOffsetM": {
+        "x": -38.1,
+        "y": 4.25,
+        "z": -41.6
+      },
+      "worldPositionXZ": {
+        "x": 210.854,
+        "z": 289.867
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "baranda_calle17_4",
+      "elementId": "baranda-peatonal-avenida",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "zonePart": "borde_calle17",
+      "localPlazaOffsetM": {
+        "x": -38.1,
+        "y": 4.25,
+        "z": -39.4
+      },
+      "worldPositionXZ": {
+        "x": 210.586,
+        "z": 292.05
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "baranda_calle17_5",
+      "elementId": "baranda-peatonal-avenida",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "zonePart": "borde_calle17",
+      "localPlazaOffsetM": {
+        "x": -38.1,
+        "y": 4.25,
+        "z": -37.2
+      },
+      "worldPositionXZ": {
+        "x": 210.318,
+        "z": 294.234
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "baranda_calle17_6",
+      "elementId": "baranda-peatonal-avenida",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "zonePart": "borde_calle17",
+      "localPlazaOffsetM": {
+        "x": -38.1,
+        "y": 4.25,
+        "z": -35.0
+      },
+      "worldPositionXZ": {
+        "x": 210.049,
+        "z": 296.418
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "jardinera_1",
+      "elementId": "jardinera-anden-compacta",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "zonePart": "mobiliario_plaza",
+      "localPlazaOffsetM": {
+        "x": -10.0,
+        "y": 4.25,
+        "z": -45.5
+      },
+      "worldPositionXZ": {
+        "x": 239.22,
+        "z": 289.42
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "jardinera_2",
+      "elementId": "jardinera-anden-compacta",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "zonePart": "mobiliario_plaza",
+      "localPlazaOffsetM": {
+        "x": 0.0,
+        "y": 4.25,
+        "z": -45.5
+      },
+      "worldPositionXZ": {
+        "x": 249.145,
+        "z": 290.639
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "jardinera_3",
+      "elementId": "jardinera-anden-compacta",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "zonePart": "mobiliario_plaza",
+      "localPlazaOffsetM": {
+        "x": 10.0,
+        "y": 4.25,
+        "z": -45.5
+      },
+      "worldPositionXZ": {
+        "x": 259.071,
+        "z": 291.858
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "jardinera_4",
+      "elementId": "jardinera-anden-compacta",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "zonePart": "mobiliario_plaza",
+      "localPlazaOffsetM": {
+        "x": -18.0,
+        "y": 2.48,
+        "z": 56.0
+      },
+      "worldPositionXZ": {
+        "x": 218.909,
+        "z": 389.189
+      },
+      "rotationDeg": 173.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "jardinera_5",
+      "elementId": "jardinera-anden-compacta",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "zonePart": "mobiliario_plaza",
+      "localPlazaOffsetM": {
+        "x": 18.0,
+        "y": 2.48,
+        "z": 56.0
+      },
+      "worldPositionXZ": {
+        "x": 254.641,
+        "z": 393.576
+      },
+      "rotationDeg": 173.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "cicloparqueadero_norte",
+      "elementId": "cicloparqueadero-modular",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/cicloparqueadero-modular.glb",
+      "zonePart": "mobiliario_plaza",
+      "localPlazaOffsetM": {
+        "x": 31.5,
+        "y": 4.25,
+        "z": -49.0
+      },
+      "worldPositionXZ": {
+        "x": 280.837,
+        "z": 291.004
+      },
+      "rotationDeg": -97.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "punto_ecologico_norte",
+      "elementId": "punto-ecologico-reciclaje",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "zonePart": "mobiliario_plaza",
+      "localPlazaOffsetM": {
+        "x": 31.5,
+        "y": 4.25,
+        "z": -44.0
+      },
+      "worldPositionXZ": {
+        "x": 280.227,
+        "z": 295.967
+      },
+      "rotationDeg": -97.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "paradero_calle16",
+      "elementId": "paradero-avenida-cubierto",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "zonePart": "borde_calle16",
+      "localPlazaOffsetM": {
+        "x": 37.6,
+        "y": 2.48,
+        "z": 28.0
+      },
+      "worldPositionXZ": {
+        "x": 277.507,
+        "z": 368.174
+      },
+      "rotationDeg": 83.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "semaforo_mensula_cra10_c17",
+      "elementId": "semaforo-avenida-mensula",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/semaforo-avenida-mensula.glb",
+      "zonePart": "cruces_viales",
+      "localPlazaOffsetM": {
+        "x": -37.6,
+        "y": 4.25,
+        "z": -59.0
+      },
+      "worldPositionXZ": {
+        "x": 213.471,
+        "z": 272.657
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "semaforo_peaton_cra10_c17",
+      "elementId": "semaforo-peatonal-cruce",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "zonePart": "cruces_viales",
+      "localPlazaOffsetM": {
+        "x": -35.8,
+        "y": 4.25,
+        "z": -59.6
+      },
+      "worldPositionXZ": {
+        "x": 215.33,
+        "z": 272.281
+      },
+      "rotationDeg": 173.0,
+      "scale": 1.0
+    },
+    {
+      "instanceId": "semaforo_peaton_cra10_c16",
+      "elementId": "semaforo-peatonal-cruce",
+      "sourceCatalog": "urban-elements",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "zonePart": "cruces_viales",
+      "localPlazaOffsetM": {
+        "x": 35.8,
+        "y": 4.25,
+        "z": -59.6
+      },
+      "worldPositionXZ": {
+        "x": 286.397,
+        "z": 281.007
+      },
+      "rotationDeg": 173.0,
+      "scale": 1.0
+    }
+  ],
+  "surroundingRecommendations": {
+    "suppressWhenVictoriaPlazaLoaded": [
+      "bld_osm_w511379939",
+      "bld_osm_w511379938"
+    ],
+    "buildingSpecOverrides": [
+      {
+        "id": "bld_osm_w483566202",
+        "archetype": "republican_arcade",
+        "observedFloors": 2,
+        "referenceHeight": 8.5,
+        "heightEvidence": "observed",
+        "reason": "Edificio esquinero republicano de 2 pisos en Carrera 10 x Calle 17 delante de Torre Central"
+      },
+      {
+        "id": "bld_osm_w483566203",
+        "role": "landmark",
+        "note": "Registrar torre-central.glb en CIUDAD_VICTORIA_ZONE.landmarks"
+      }
+    ]
+  }
+}

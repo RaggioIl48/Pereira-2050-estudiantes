@@ -1,0 +1,6 @@
+# Reproducible with tools/optimize_ag.py; the integrated variant is public/models/plaza-bolivar/bolivar-desnudo.glb.
+glb/*.glb
+# Only the published (A), as-is (B) and integrated (D) comparisons are kept in Git.
+capturas/C-*
+capturas/E-*
+capturas/F-*

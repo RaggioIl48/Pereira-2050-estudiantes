@@ -1,0 +1,285 @@
+{
+  "zoneId": "pinares-alamos",
+  "reusedUrbanElements": [
+    {
+      "id": "pa_guayacan_1",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 878,
+        "z": 984
+      },
+      "rotationDeg": 15,
+      "scale": 1.05
+    },
+    {
+      "id": "pa_guayacan_2",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 912,
+        "z": 988
+      },
+      "rotationDeg": 85,
+      "scale": 1.1
+    },
+    {
+      "id": "pa_guayacan_3",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 932,
+        "z": 1004
+      },
+      "rotationDeg": 140,
+      "scale": 1
+    },
+    {
+      "id": "pa_guayacan_4",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 874,
+        "z": 1020
+      },
+      "rotationDeg": 210,
+      "scale": 1.05
+    },
+    {
+      "id": "pa_guayacan_5",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 906,
+        "z": 1024
+      },
+      "rotationDeg": 45,
+      "scale": 1.1
+    },
+    {
+      "id": "pa_guayacan_6",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 882,
+        "z": 1068
+      },
+      "rotationDeg": 120,
+      "scale": 1
+    },
+    {
+      "id": "pa_guayacan_7",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 880,
+        "z": 1090
+      },
+      "rotationDeg": 260,
+      "scale": 1.05
+    },
+    {
+      "id": "pa_urb_tree_1",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 866,
+        "z": 1105
+      },
+      "rotationDeg": 10,
+      "scale": 0.95
+    },
+    {
+      "id": "pa_urb_tree_2",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 916,
+        "z": 1110
+      },
+      "rotationDeg": 70,
+      "scale": 0.95
+    },
+    {
+      "id": "pa_urb_tree_3",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 952,
+        "z": 1116
+      },
+      "rotationDeg": 130,
+      "scale": 0.95
+    },
+    {
+      "id": "pa_urb_tree_4",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 988,
+        "z": 1122
+      },
+      "rotationDeg": 190,
+      "scale": 0.95
+    },
+    {
+      "id": "pa_con_tree_1",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 856,
+        "z": 1456
+      },
+      "rotationDeg": 35,
+      "scale": 1
+    },
+    {
+      "id": "pa_con_tree_2",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 815,
+        "z": 1515
+      },
+      "rotationDeg": 110,
+      "scale": 1
+    },
+    {
+      "id": "pa_con_tree_3",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 745,
+        "z": 1545
+      },
+      "rotationDeg": 200,
+      "scale": 1
+    },
+    {
+      "id": "pa_con_tree_4",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 660,
+        "z": 1580
+      },
+      "rotationDeg": 45,
+      "scale": 0.95
+    },
+    {
+      "id": "pa_ala_tree_1",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 632,
+        "z": 1692
+      },
+      "rotationDeg": 90,
+      "scale": 1
+    },
+    {
+      "id": "pa_ala_tree_2",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 565,
+        "z": 1795
+      },
+      "rotationDeg": 160,
+      "scale": 0.95
+    },
+    {
+      "id": "pa_lamp_1",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 856,
+        "z": 1103
+      },
+      "rotationDeg": 9,
+      "scale": 1
+    },
+    {
+      "id": "pa_lamp_2",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 906,
+        "z": 1108
+      },
+      "rotationDeg": 9,
+      "scale": 1
+    },
+    {
+      "id": "pa_lamp_3",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 966,
+        "z": 1118
+      },
+      "rotationDeg": 9,
+      "scale": 1
+    },
+    {
+      "id": "pa_lamp_4",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 874,
+        "z": 1054
+      },
+      "rotationDeg": 90,
+      "scale": 1
+    },
+    {
+      "id": "pa_lamp_5",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 896,
+        "z": 1086
+      },
+      "rotationDeg": 270,
+      "scale": 1
+    },
+    {
+      "id": "pa_lamp_6",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 775,
+        "z": 1534
+      },
+      "rotationDeg": 332,
+      "scale": 1
+    },
+    {
+      "id": "pa_lamp_7",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 655,
+        "z": 1584
+      },
+      "rotationDeg": 350,
+      "scale": 1
+    },
+    {
+      "id": "pa_lamp_8",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 534,
+        "z": 1898
+      },
+      "rotationDeg": 35,
+      "scale": 1
+    },
+    {
+      "id": "pa_stop_1",
+      "glbPath": "models/urban-elements/paradero-barrial-poste.glb",
+      "worldPosition": {
+        "x": 892,
+        "z": 1140
+      },
+      "rotationDeg": 9,
+      "scale": 1
+    },
+    {
+      "id": "pa_planter_1",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 872,
+        "z": 1104
+      },
+      "rotationDeg": 9,
+      "scale": 1
+    },
+    {
+      "id": "pa_planter_2",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 890,
+        "z": 1107
+      },
+      "rotationDeg": 9,
+      "scale": 1
+    }
+  ]
+}

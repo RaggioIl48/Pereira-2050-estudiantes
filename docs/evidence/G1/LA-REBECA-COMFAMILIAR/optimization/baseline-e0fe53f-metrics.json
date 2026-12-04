@@ -1,0 +1,320 @@
+{
+  "capturedAt": "2026-11-29T16:01:48.513Z",
+  "mode": "baseline",
+  "singleFrameGlInfo": true,
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "rounds": 1,
+  "warmupMs": 3000,
+  "windowMs": 5000,
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timerQuery": true,
+    "devicePixelRatio": 1.5,
+    "drawingBuffer": [
+      1920,
+      1020
+    ]
+  },
+  "candidate": {
+    "root": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D\\.worktrees\\antigravity-la-rebeca-comfamiliar",
+    "load": {
+      "worldReadyMs": 34449,
+      "cityCompleteMs": 35611
+    },
+    "sectorCensus": {
+      "environmentAssets": {
+        "meshes": 41,
+        "instancedMeshes": 0,
+        "shadowCasters": 41,
+        "tris": 7672,
+        "uniqueMaterials": 17
+      },
+      "urbanElements": {
+        "meshes": 362,
+        "instancedMeshes": 0,
+        "shadowCasters": 362,
+        "tris": 39876,
+        "uniqueMaterials": 41
+      },
+      "clinica": {
+        "meshes": 11,
+        "instancedMeshes": 0,
+        "shadowCasters": 11,
+        "tris": 2064,
+        "uniqueMaterials": 11
+      },
+      "urgencias": {
+        "meshes": 9,
+        "instancedMeshes": 0,
+        "shadowCasters": 9,
+        "tris": 332,
+        "uniqueMaterials": 9
+      },
+      "mallPlaza": {
+        "meshes": 11,
+        "instancedMeshes": 0,
+        "shadowCasters": 11,
+        "tris": 1232,
+        "uniqueMaterials": 11
+      }
+    },
+    "views": {
+      "01-aerea-sector": {
+        "rounds": 1,
+        "fps": 33.3,
+        "frameMedianMs": 28.4,
+        "frameP95Ms": 41.3,
+        "cpuMedianMs": 26.8,
+        "cpuP95Ms": 39.7,
+        "gpuMedianMs": 24.99,
+        "gpuP95Ms": 37.01,
+        "drawCalls": 1614,
+        "triangles": 3326475,
+        "geometries": 710,
+        "textures": 52,
+        "usedHeapMB": 1155.3,
+        "rawRounds": [
+          {
+            "frames": 167,
+            "fps": 33.3,
+            "frameMs": {
+              "n": 167,
+              "mean": 30.01,
+              "median": 28.4,
+              "p95": 41.3
+            },
+            "cpuMs": {
+              "n": 167,
+              "mean": 28.49,
+              "median": 26.8,
+              "p95": 39.7
+            },
+            "gpuMs": {
+              "n": 167,
+              "mean": 27.21,
+              "median": 24.99,
+              "p95": 37.01
+            },
+            "glInfo": {
+              "drawCalls": 1614,
+              "triangles": 3326475,
+              "geometries": 710,
+              "textures": 52,
+              "programs": 44
+            },
+            "memory": {
+              "usedHeapMB": 1155.3,
+              "totalHeapMB": 1175.7
+            }
+          }
+        ]
+      },
+      "05-vista-parque-la-rebeca": {
+        "rounds": 1,
+        "fps": 34.3,
+        "frameMedianMs": 28.8,
+        "frameP95Ms": 37.3,
+        "cpuMedianMs": 27.6,
+        "cpuP95Ms": 36.3,
+        "gpuMedianMs": 25.84,
+        "gpuP95Ms": 33.36,
+        "drawCalls": 1132,
+        "triangles": 3749987,
+        "geometries": 721,
+        "textures": 52,
+        "usedHeapMB": 1158.2,
+        "rawRounds": [
+          {
+            "frames": 172,
+            "fps": 34.3,
+            "frameMs": {
+              "n": 172,
+              "mean": 29.19,
+              "median": 28.8,
+              "p95": 37.3
+            },
+            "cpuMs": {
+              "n": 172,
+              "mean": 27.75,
+              "median": 27.6,
+              "p95": 36.3
+            },
+            "gpuMs": {
+              "n": 171,
+              "mean": 26.58,
+              "median": 25.84,
+              "p95": 33.36
+            },
+            "glInfo": {
+              "drawCalls": 1132,
+              "triangles": 3749987,
+              "geometries": 721,
+              "textures": 52,
+              "programs": 44
+            },
+            "memory": {
+              "usedHeapMB": 1158.2,
+              "totalHeapMB": 1176
+            }
+          }
+        ]
+      },
+      "07-comfamiliar-frente-accesos": {
+        "rounds": 1,
+        "fps": 54.8,
+        "frameMedianMs": 17.6,
+        "frameP95Ms": 25.6,
+        "cpuMedianMs": 16.5,
+        "cpuP95Ms": 23.9,
+        "gpuMedianMs": 20.83,
+        "gpuP95Ms": 54.62,
+        "drawCalls": 333,
+        "triangles": 2626722,
+        "geometries": 748,
+        "textures": 52,
+        "usedHeapMB": 1155.9,
+        "rawRounds": [
+          {
+            "frames": 274,
+            "fps": 54.8,
+            "frameMs": {
+              "n": 274,
+              "mean": 18.25,
+              "median": 17.6,
+              "p95": 25.6
+            },
+            "cpuMs": {
+              "n": 274,
+              "mean": 16.97,
+              "median": 16.5,
+              "p95": 23.9
+            },
+            "gpuMs": {
+              "n": 16,
+              "mean": 23.39,
+              "median": 20.83,
+              "p95": 54.62
+            },
+            "glInfo": {
+              "drawCalls": 333,
+              "triangles": 2626722,
+              "geometries": 748,
+              "textures": 52,
+              "programs": 44
+            },
+            "memory": {
+              "usedHeapMB": 1155.9,
+              "totalHeapMB": 1176.2
+            }
+          }
+        ]
+      },
+      "02-circunvalar-aproximacion-so": {
+        "rounds": 1,
+        "fps": 28.8,
+        "frameMedianMs": 31.5,
+        "frameP95Ms": 62.5,
+        "cpuMedianMs": 29.8,
+        "cpuP95Ms": 61.6,
+        "gpuMedianMs": 28.34,
+        "gpuP95Ms": 59.12,
+        "drawCalls": 1619,
+        "triangles": 4003636,
+        "geometries": 752,
+        "textures": 52,
+        "usedHeapMB": 1159,
+        "rawRounds": [
+          {
+            "frames": 144,
+            "fps": 28.8,
+            "frameMs": {
+              "n": 144,
+              "mean": 34.75,
+              "median": 31.5,
+              "p95": 62.5
+            },
+            "cpuMs": {
+              "n": 144,
+              "mean": 33.28,
+              "median": 29.8,
+              "p95": 61.6
+            },
+            "gpuMs": {
+              "n": 74,
+              "mean": 32.63,
+              "median": 28.34,
+              "p95": 59.12
+            },
+            "glInfo": {
+              "drawCalls": 1619,
+              "triangles": 4003636,
+              "geometries": 752,
+              "textures": 52,
+              "programs": 44
+            },
+            "memory": {
+              "usedHeapMB": 1159,
+              "totalHeapMB": 1176.2
+            }
+          }
+        ]
+      },
+      "04-peatonal-la-rebeca": {
+        "rounds": 1,
+        "fps": 28.8,
+        "frameMedianMs": 30.6,
+        "frameP95Ms": 62.3,
+        "cpuMedianMs": 29.1,
+        "cpuP95Ms": 59.5,
+        "gpuMedianMs": 34.11,
+        "gpuP95Ms": 84.15,
+        "drawCalls": 775,
+        "triangles": 3397004,
+        "geometries": 753,
+        "textures": 52,
+        "usedHeapMB": 1157.4,
+        "rawRounds": [
+          {
+            "frames": 147,
+            "fps": 28.8,
+            "frameMs": {
+              "n": 147,
+              "mean": 34.67,
+              "median": 30.6,
+              "p95": 62.3
+            },
+            "cpuMs": {
+              "n": 147,
+              "mean": 32.5,
+              "median": 29.1,
+              "p95": 59.5
+            },
+            "gpuMs": {
+              "n": 40,
+              "mean": 38.78,
+              "median": 34.11,
+              "p95": 84.15
+            },
+            "glInfo": {
+              "drawCalls": 775,
+              "triangles": 3397004,
+              "geometries": 753,
+              "textures": 52,
+              "programs": 44
+            },
+            "memory": {
+              "usedHeapMB": 1157.4,
+              "totalHeapMB": 1176.5
+            }
+          }
+        ]
+      }
+    },
+    "pageErrors": [],
+    "consoleErrors": []
+  }
+}

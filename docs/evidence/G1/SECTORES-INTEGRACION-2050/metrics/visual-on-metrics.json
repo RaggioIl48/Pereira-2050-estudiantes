@@ -1,0 +1,3725 @@
+{
+  "label": "visual-on",
+  "query": "?quality=high&sectors=1",
+  "capturedAt": "2026-11-26T02:14:59.878Z",
+  "server": "vite preview (production build, dist)",
+  "browser": "Chromium 130.0.6723.31",
+  "glArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu-rasterization",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows"
+  ],
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timerQuery": true,
+    "devicePixelRatio": 1.2499999701976776,
+    "drawingBuffer": [
+      1599,
+      849
+    ]
+  },
+  "centres": {
+    "datasetId": "pereira-ampliada",
+    "circunvalar": {
+      "x": 554.395,
+      "z": 663.1600000000001
+    },
+    "plaza": {
+      "x": 5.767000000000001,
+      "z": -13.087
+    }
+  },
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.25,
+  "load": {
+    "worldReadyMs": 39449,
+    "cityCompleteMs": 40418
+  },
+  "protocol": {
+    "warmupSeconds": 3,
+    "runSeconds": 2,
+    "samples": 1,
+    "scenes": [
+      "aerial",
+      "aerial-zoom",
+      "distant",
+      "moving-traffic"
+    ]
+  },
+  "scenes": {
+    "aerial": {
+      "pose": {
+        "target": [
+          0,
+          -13.47,
+          450
+        ],
+        "position": [
+          0,
+          2486.53,
+          450
+        ],
+        "topZoom": 0.16
+      },
+      "runs": [
+        {
+          "frames": 45,
+          "meanFrameMs": 45.18,
+          "medianFrameMs": 44.7,
+          "p95FrameMs": 50.4,
+          "p99FrameMs": 74,
+          "maxFrameMs": 74,
+          "longTasks": 4,
+          "longestTaskMs": 74,
+          "cpu": {
+            "n": 45,
+            "mean": 42.25,
+            "median": 41.8,
+            "p95": 49
+          },
+          "gpu": {
+            "n": 45,
+            "mean": 39.13,
+            "median": 39.52,
+            "p95": 43.07
+          }
+        }
+      ],
+      "sectors": {
+        "roads": {
+          "cells": 176,
+          "cellSize": 500,
+          "near": 176,
+          "far": 0,
+          "hidden": 0
+        }
+      },
+      "drawCalls": 6252,
+      "triangles": 13845288,
+      "lines": 144,
+      "points": 0,
+      "programs": 64,
+      "rendererGeometries": 1180,
+      "rendererTextures": 57,
+      "census": {
+        "objects": 2852,
+        "meshes": 2136,
+        "instancedMeshes": 225,
+        "points": 0,
+        "lines": 1,
+        "materials": 317,
+        "geometries": 1472
+      },
+      "byRoot": {
+        "terrain": {
+          "meshes": 1,
+          "triangles": 827204,
+          "drawParts": 1,
+          "inFrustumTriangles": 827204
+        },
+        "roads": {
+          "meshes": 176,
+          "triangles": 2369238,
+          "drawParts": 364,
+          "inFrustumTriangles": 1823738
+        },
+        "street-sidewalks": {
+          "meshes": 1,
+          "triangles": 6600,
+          "drawParts": 2,
+          "inFrustumTriangles": 6600
+        },
+        "junction-street-details": {
+          "meshes": 3,
+          "triangles": 2360,
+          "drawParts": 3,
+          "inFrustumTriangles": 2360
+        },
+        "circunvalar-street-details": {
+          "meshes": 6,
+          "triangles": 10873,
+          "drawParts": 6,
+          "inFrustumTriangles": 10873
+        },
+        "buildings-layer/buildings-layer": {
+          "meshes": 356,
+          "triangles": 482449,
+          "drawParts": 356,
+          "inFrustumTriangles": 466266
+        },
+        "buildings-layer/detailed-facades": {
+          "meshes": 94,
+          "triangles": 821383,
+          "drawParts": 935,
+          "inFrustumTriangles": 821383
+        },
+        "buildings-layer/building-foundations": {
+          "meshes": 355,
+          "triangles": 851089,
+          "drawParts": 355,
+          "inFrustumTriangles": 816049
+        },
+        "buildings-layer/Catedral_1": {
+          "meshes": 1,
+          "triangles": 688,
+          "drawParts": 1,
+          "inFrustumTriangles": 688
+        },
+        "buildings-layer/Catedral_2": {
+          "meshes": 1,
+          "triangles": 1484,
+          "drawParts": 1,
+          "inFrustumTriangles": 1484
+        },
+        "buildings-layer/Catedral_3": {
+          "meshes": 1,
+          "triangles": 7412,
+          "drawParts": 1,
+          "inFrustumTriangles": 7412
+        },
+        "buildings-layer/Catedral_4": {
+          "meshes": 1,
+          "triangles": 225,
+          "drawParts": 1,
+          "inFrustumTriangles": 225
+        },
+        "buildings-layer/Catedral_5": {
+          "meshes": 1,
+          "triangles": 228,
+          "drawParts": 1,
+          "inFrustumTriangles": 228
+        },
+        "buildings-layer/Catedral_6": {
+          "meshes": 1,
+          "triangles": 503,
+          "drawParts": 1,
+          "inFrustumTriangles": 503
+        },
+        "buildings-layer/Catedral_7": {
+          "meshes": 1,
+          "triangles": 204,
+          "drawParts": 1,
+          "inFrustumTriangles": 204
+        },
+        "buildings-layer/Catedral_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/Catedral_9": {
+          "meshes": 1,
+          "triangles": 677,
+          "drawParts": 1,
+          "inFrustumTriangles": 677
+        },
+        "buildings-layer/Catedral_10": {
+          "meshes": 1,
+          "triangles": 264,
+          "drawParts": 1,
+          "inFrustumTriangles": 264
+        },
+        "buildings-layer/Catedral_11": {
+          "meshes": 1,
+          "triangles": 1080,
+          "drawParts": 1,
+          "inFrustumTriangles": 1080
+        },
+        "buildings-layer/Catedral_12": {
+          "meshes": 1,
+          "triangles": 74,
+          "drawParts": 1,
+          "inFrustumTriangles": 74
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_1": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_2": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_3": {
+          "meshes": 1,
+          "triangles": 300,
+          "drawParts": 1,
+          "inFrustumTriangles": 300
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_4": {
+          "meshes": 1,
+          "triangles": 108,
+          "drawParts": 1,
+          "inFrustumTriangles": 108
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_5": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 84
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_6": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 120
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_7": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_9": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_10": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 60
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_11": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_12": {
+          "meshes": 1,
+          "triangles": 216,
+          "drawParts": 1,
+          "inFrustumTriangles": 216
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_13": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 72
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_14": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_15": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/TorreCentralPH_mesh": {
+          "meshes": 1,
+          "triangles": 20,
+          "drawParts": 1,
+          "inFrustumTriangles": 20
+        },
+        "buildings-layer/TorreCentralPH_mesh_1": {
+          "meshes": 1,
+          "triangles": 188,
+          "drawParts": 1,
+          "inFrustumTriangles": 188
+        },
+        "buildings-layer/TorreCentralPH_mesh_2": {
+          "meshes": 1,
+          "triangles": 32,
+          "drawParts": 1,
+          "inFrustumTriangles": 32
+        },
+        "buildings-layer/TorreCentralPH_mesh_3": {
+          "meshes": 1,
+          "triangles": 32,
+          "drawParts": 1,
+          "inFrustumTriangles": 32
+        },
+        "buildings-layer/TorreCentralPH_mesh_4": {
+          "meshes": 1,
+          "triangles": 684,
+          "drawParts": 1,
+          "inFrustumTriangles": 684
+        },
+        "buildings-layer/TorreCentralPH_mesh_5": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/TorreCentralPH_mesh_6": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/TorreCentralPH_mesh_7": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/TorreCentralPH_mesh_8": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/TorreCentralPH_mesh_9": {
+          "meshes": 1,
+          "triangles": 184,
+          "drawParts": 1,
+          "inFrustumTriangles": 184
+        },
+        "buildings-layer/TorreCentralPH_mesh_10": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_2": {
+          "meshes": 1,
+          "triangles": 216,
+          "drawParts": 1,
+          "inFrustumTriangles": 216
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_3": {
+          "meshes": 1,
+          "triangles": 412,
+          "drawParts": 1,
+          "inFrustumTriangles": 412
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_4": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 192
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_5": {
+          "meshes": 1,
+          "triangles": 324,
+          "drawParts": 1,
+          "inFrustumTriangles": 324
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_6": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 60
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_7": {
+          "meshes": 1,
+          "triangles": 132,
+          "drawParts": 1,
+          "inFrustumTriangles": 132
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_8": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_9": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_10": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_11": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_12": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 192
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_13": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/ExitoVictoria_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/ExitoVictoria_2": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/ExitoVictoria_3": {
+          "meshes": 1,
+          "triangles": 492,
+          "drawParts": 1,
+          "inFrustumTriangles": 492
+        },
+        "buildings-layer/ExitoVictoria_4": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/ExitoVictoria_5": {
+          "meshes": 1,
+          "triangles": 528,
+          "drawParts": 1,
+          "inFrustumTriangles": 528
+        },
+        "buildings-layer/ExitoVictoria_6": {
+          "meshes": 1,
+          "triangles": 294,
+          "drawParts": 1,
+          "inFrustumTriangles": 294
+        },
+        "buildings-layer/ExitoVictoria_7": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 84
+        },
+        "buildings-layer/ExitoVictoria_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/ExitoVictoria_9": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_2": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_3": {
+          "meshes": 1,
+          "triangles": 628,
+          "drawParts": 1,
+          "inFrustumTriangles": 628
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_4": {
+          "meshes": 1,
+          "triangles": 1144,
+          "drawParts": 1,
+          "inFrustumTriangles": 1144
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_5": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 72
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_6": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 120
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_7": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 60
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_8": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 84
+        },
+        "buildings-layer/IglesiaSanJose_1": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 240
+        },
+        "buildings-layer/IglesiaSanJose_2": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/IglesiaSanJose_3": {
+          "meshes": 1,
+          "triangles": 34,
+          "drawParts": 1,
+          "inFrustumTriangles": 34
+        },
+        "buildings-layer/IglesiaSanJose_4": {
+          "meshes": 1,
+          "triangles": 360,
+          "drawParts": 1,
+          "inFrustumTriangles": 360
+        },
+        "buildings-layer/IglesiaSanJose_5": {
+          "meshes": 1,
+          "triangles": 56,
+          "drawParts": 1,
+          "inFrustumTriangles": 56
+        },
+        "buildings-layer/IglesiaSanJose_6": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/IglesiaSanJose_7": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_1": {
+          "meshes": 1,
+          "triangles": 108,
+          "drawParts": 1,
+          "inFrustumTriangles": 108
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_2": {
+          "meshes": 1,
+          "triangles": 252,
+          "drawParts": 1,
+          "inFrustumTriangles": 252
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_3": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_4": {
+          "meshes": 1,
+          "triangles": 104,
+          "drawParts": 1,
+          "inFrustumTriangles": 104
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_5": {
+          "meshes": 1,
+          "triangles": 784,
+          "drawParts": 1,
+          "inFrustumTriangles": 784
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_6": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 240
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_7": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_9": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_10": {
+          "meshes": 1,
+          "triangles": 100,
+          "drawParts": 1,
+          "inFrustumTriangles": 100
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_1": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 72
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_2": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 120
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_3": {
+          "meshes": 1,
+          "triangles": 828,
+          "drawParts": 1,
+          "inFrustumTriangles": 828
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_4": {
+          "meshes": 1,
+          "triangles": 300,
+          "drawParts": 1,
+          "inFrustumTriangles": 300
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_5": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 44
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_1": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 44
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_2": {
+          "meshes": 1,
+          "triangles": 328,
+          "drawParts": 1,
+          "inFrustumTriangles": 328
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_3": {
+          "meshes": 1,
+          "triangles": 464,
+          "drawParts": 1,
+          "inFrustumTriangles": 464
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_4": {
+          "meshes": 1,
+          "triangles": 96,
+          "drawParts": 1,
+          "inFrustumTriangles": 96
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_5": {
+          "meshes": 1,
+          "triangles": 56,
+          "drawParts": 1,
+          "inFrustumTriangles": 56
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh": {
+          "meshes": 1,
+          "triangles": 264,
+          "drawParts": 1,
+          "inFrustumTriangles": 264
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_1": {
+          "meshes": 1,
+          "triangles": 144,
+          "drawParts": 1,
+          "inFrustumTriangles": 144
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_2": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_3": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 192
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_4": {
+          "meshes": 1,
+          "triangles": 92,
+          "drawParts": 1,
+          "inFrustumTriangles": 92
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_5": {
+          "meshes": 1,
+          "triangles": 128,
+          "drawParts": 1,
+          "inFrustumTriangles": 128
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_6": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh": {
+          "meshes": 1,
+          "triangles": 292,
+          "drawParts": 1,
+          "inFrustumTriangles": 292
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_1": {
+          "meshes": 1,
+          "triangles": 1072,
+          "drawParts": 1,
+          "inFrustumTriangles": 1072
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_2": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 44
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_3": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_4": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 240
+        },
+        "buildings-layer/dressed-lod0": {
+          "meshes": 72,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-lod1": {
+          "meshes": 66,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-lod2": {
+          "meshes": 63,
+          "triangles": 558568,
+          "drawParts": 63,
+          "inFrustumTriangles": 558568
+        },
+        "buildings-layer/dressed-shadow0": {
+          "meshes": 7,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-shadow1": {
+          "meshes": 7,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-pick": {
+          "meshes": 7,
+          "triangles": 16680,
+          "drawParts": 7,
+          "inFrustumTriangles": 16680
+        },
+        "trees": {
+          "meshes": 2,
+          "triangles": 179769,
+          "drawParts": 2,
+          "inFrustumTriangles": 179769
+        },
+        "bridge-structures": {
+          "meshes": 11,
+          "triangles": 1784,
+          "drawParts": 11,
+          "inFrustumTriangles": 1784
+        },
+        "plaza-bolivar-pilot": {
+          "meshes": 1,
+          "triangles": 776,
+          "drawParts": 1,
+          "inFrustumTriangles": 776
+        },
+        "ciudad-victoria-plaza": {
+          "meshes": 33,
+          "triangles": 2488,
+          "drawParts": 33,
+          "inFrustumTriangles": 2488
+        },
+        "circunvalar-identity": {
+          "meshes": 524,
+          "triangles": 68398,
+          "drawParts": 524,
+          "inFrustumTriangles": 68398
+        },
+        "gobernacion-sector": {
+          "meshes": 211,
+          "triangles": 36028,
+          "drawParts": 211,
+          "inFrustumTriangles": 36028
+        },
+        "street-life": {
+          "meshes": 22,
+          "triangles": 395592,
+          "drawParts": 22,
+          "inFrustumTriangles": 395592
+        },
+        "landmarks": {
+          "meshes": 5,
+          "triangles": 24516,
+          "drawParts": 5,
+          "inFrustumTriangles": 24516
+        }
+      },
+      "memory": {
+        "usedJSHeapMB": 855.7,
+        "totalJSHeapMB": 884.6
+      },
+      "summary": {
+        "frames": 45,
+        "fps": 22.1,
+        "meanFrameMs": 45.18,
+        "medianFrameMs": 44.7,
+        "p95FrameMs": 50.4,
+        "p99FrameMs": 74,
+        "maxFrameMs": 74,
+        "longTasks": 4,
+        "longestTaskMs": 74,
+        "cpuFrameMs": 42.25,
+        "cpuP95Ms": 49,
+        "gpuFrameMs": 39.13,
+        "gpuP95Ms": 43.07,
+        "drawCalls": 6252,
+        "triangles": 13845288,
+        "programs": 64,
+        "geometries": 1180,
+        "textures": 57,
+        "sceneObjects": 2852,
+        "sceneMeshes": 2136,
+        "instancedMeshes": 225,
+        "materials": 317,
+        "sceneGeometries": 1472,
+        "jsHeapMB": 855.7
+      },
+      "profile": null
+    },
+    "aerial-zoom": {
+      "pose": {
+        "target": [
+          554.395,
+          3,
+          663.1600000000001
+        ],
+        "position": [
+          554.39,
+          2503,
+          663.16
+        ],
+        "topZoom": 1.5
+      },
+      "runs": [
+        {
+          "frames": 76,
+          "meanFrameMs": 26.66,
+          "medianFrameMs": 25.2,
+          "p95FrameMs": 36.9,
+          "p99FrameMs": 38.8,
+          "maxFrameMs": 38.8,
+          "longTasks": 0,
+          "longestTaskMs": 0,
+          "cpu": {
+            "n": 76,
+            "mean": 25.12,
+            "median": 24,
+            "p95": 35.4
+          },
+          "gpu": {
+            "n": 65,
+            "mean": 27.5,
+            "median": 25.25,
+            "p95": 35.97
+          }
+        }
+      ],
+      "sectors": {
+        "roads": {
+          "cells": 176,
+          "cellSize": 500,
+          "near": 176,
+          "far": 0,
+          "hidden": 0
+        }
+      },
+      "drawCalls": 3066,
+      "triangles": 6590608,
+      "lines": 0,
+      "points": 0,
+      "programs": 64,
+      "rendererGeometries": 1180,
+      "rendererTextures": 57,
+      "census": {
+        "objects": 2852,
+        "meshes": 2136,
+        "instancedMeshes": 225,
+        "points": 0,
+        "lines": 1,
+        "materials": 317,
+        "geometries": 1472
+      },
+      "byRoot": {
+        "terrain": {
+          "meshes": 1,
+          "triangles": 827204,
+          "drawParts": 1,
+          "inFrustumTriangles": 827204
+        },
+        "roads": {
+          "meshes": 176,
+          "triangles": 2369238,
+          "drawParts": 364,
+          "inFrustumTriangles": 168395
+        },
+        "street-sidewalks": {
+          "meshes": 1,
+          "triangles": 6600,
+          "drawParts": 2,
+          "inFrustumTriangles": 6600
+        },
+        "junction-street-details": {
+          "meshes": 3,
+          "triangles": 2360,
+          "drawParts": 3,
+          "inFrustumTriangles": 2360
+        },
+        "circunvalar-street-details": {
+          "meshes": 6,
+          "triangles": 10873,
+          "drawParts": 6,
+          "inFrustumTriangles": 10873
+        },
+        "buildings-layer/buildings-layer": {
+          "meshes": 356,
+          "triangles": 482449,
+          "drawParts": 356,
+          "inFrustumTriangles": 35403
+        },
+        "buildings-layer/detailed-facades": {
+          "meshes": 94,
+          "triangles": 821383,
+          "drawParts": 935,
+          "inFrustumTriangles": 432556
+        },
+        "buildings-layer/building-foundations": {
+          "meshes": 355,
+          "triangles": 851089,
+          "drawParts": 355,
+          "inFrustumTriangles": 70202
+        },
+        "buildings-layer/Catedral_1": {
+          "meshes": 1,
+          "triangles": 688,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_2": {
+          "meshes": 1,
+          "triangles": 1484,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_3": {
+          "meshes": 1,
+          "triangles": 7412,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_4": {
+          "meshes": 1,
+          "triangles": 225,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_5": {
+          "meshes": 1,
+          "triangles": 228,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_6": {
+          "meshes": 1,
+          "triangles": 503,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_7": {
+          "meshes": 1,
+          "triangles": 204,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_9": {
+          "meshes": 1,
+          "triangles": 677,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_10": {
+          "meshes": 1,
+          "triangles": 264,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_11": {
+          "meshes": 1,
+          "triangles": 1080,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/Catedral_12": {
+          "meshes": 1,
+          "triangles": 74,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_1": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_2": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_3": {
+          "meshes": 1,
+          "triangles": 300,
+          "drawParts": 1,
+          "inFrustumTriangles": 300
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_4": {
+          "meshes": 1,
+          "triangles": 108,
+          "drawParts": 1,
+          "inFrustumTriangles": 108
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_5": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 84
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_6": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 120
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_7": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_9": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_10": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 60
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_11": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_12": {
+          "meshes": 1,
+          "triangles": 216,
+          "drawParts": 1,
+          "inFrustumTriangles": 216
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_13": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 72
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_14": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_15": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/TorreCentralPH_mesh": {
+          "meshes": 1,
+          "triangles": 20,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/TorreCentralPH_mesh_1": {
+          "meshes": 1,
+          "triangles": 188,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/TorreCentralPH_mesh_2": {
+          "meshes": 1,
+          "triangles": 32,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/TorreCentralPH_mesh_3": {
+          "meshes": 1,
+          "triangles": 32,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/TorreCentralPH_mesh_4": {
+          "meshes": 1,
+          "triangles": 684,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/TorreCentralPH_mesh_5": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/TorreCentralPH_mesh_6": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/TorreCentralPH_mesh_7": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/TorreCentralPH_mesh_8": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/TorreCentralPH_mesh_9": {
+          "meshes": 1,
+          "triangles": 184,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/TorreCentralPH_mesh_10": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_2": {
+          "meshes": 1,
+          "triangles": 216,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_3": {
+          "meshes": 1,
+          "triangles": 412,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_4": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_5": {
+          "meshes": 1,
+          "triangles": 324,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_6": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_7": {
+          "meshes": 1,
+          "triangles": 132,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_8": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_9": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_10": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_11": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_12": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_13": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/ExitoVictoria_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/ExitoVictoria_2": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/ExitoVictoria_3": {
+          "meshes": 1,
+          "triangles": 492,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/ExitoVictoria_4": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/ExitoVictoria_5": {
+          "meshes": 1,
+          "triangles": 528,
+          "drawParts": 1,
+          "inFrustumTriangles": 528
+        },
+        "buildings-layer/ExitoVictoria_6": {
+          "meshes": 1,
+          "triangles": 294,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/ExitoVictoria_7": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/ExitoVictoria_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/ExitoVictoria_9": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_2": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_3": {
+          "meshes": 1,
+          "triangles": 628,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_4": {
+          "meshes": 1,
+          "triangles": 1144,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_5": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_6": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_7": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_8": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/IglesiaSanJose_1": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 240
+        },
+        "buildings-layer/IglesiaSanJose_2": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/IglesiaSanJose_3": {
+          "meshes": 1,
+          "triangles": 34,
+          "drawParts": 1,
+          "inFrustumTriangles": 34
+        },
+        "buildings-layer/IglesiaSanJose_4": {
+          "meshes": 1,
+          "triangles": 360,
+          "drawParts": 1,
+          "inFrustumTriangles": 360
+        },
+        "buildings-layer/IglesiaSanJose_5": {
+          "meshes": 1,
+          "triangles": 56,
+          "drawParts": 1,
+          "inFrustumTriangles": 56
+        },
+        "buildings-layer/IglesiaSanJose_6": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/IglesiaSanJose_7": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_1": {
+          "meshes": 1,
+          "triangles": 108,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_2": {
+          "meshes": 1,
+          "triangles": 252,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_3": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_4": {
+          "meshes": 1,
+          "triangles": 104,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_5": {
+          "meshes": 1,
+          "triangles": 784,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_6": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_7": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_9": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_10": {
+          "meshes": 1,
+          "triangles": 100,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_1": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_2": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_3": {
+          "meshes": 1,
+          "triangles": 828,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_4": {
+          "meshes": 1,
+          "triangles": 300,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_5": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_1": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_2": {
+          "meshes": 1,
+          "triangles": 328,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_3": {
+          "meshes": 1,
+          "triangles": 464,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_4": {
+          "meshes": 1,
+          "triangles": 96,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_5": {
+          "meshes": 1,
+          "triangles": 56,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh": {
+          "meshes": 1,
+          "triangles": 264,
+          "drawParts": 1,
+          "inFrustumTriangles": 264
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_1": {
+          "meshes": 1,
+          "triangles": 144,
+          "drawParts": 1,
+          "inFrustumTriangles": 144
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_2": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_3": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_4": {
+          "meshes": 1,
+          "triangles": 92,
+          "drawParts": 1,
+          "inFrustumTriangles": 92
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_5": {
+          "meshes": 1,
+          "triangles": 128,
+          "drawParts": 1,
+          "inFrustumTriangles": 128
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_6": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh": {
+          "meshes": 1,
+          "triangles": 292,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_1": {
+          "meshes": 1,
+          "triangles": 1072,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_2": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_3": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_4": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-lod0": {
+          "meshes": 72,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-lod1": {
+          "meshes": 66,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-lod2": {
+          "meshes": 63,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-shadow0": {
+          "meshes": 7,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-shadow1": {
+          "meshes": 7,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-pick": {
+          "meshes": 7,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "trees": {
+          "meshes": 2,
+          "triangles": 179769,
+          "drawParts": 2,
+          "inFrustumTriangles": 179769
+        },
+        "bridge-structures": {
+          "meshes": 11,
+          "triangles": 1784,
+          "drawParts": 11,
+          "inFrustumTriangles": 1664
+        },
+        "plaza-bolivar-pilot": {
+          "meshes": 1,
+          "triangles": 776,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "ciudad-victoria-plaza": {
+          "meshes": 33,
+          "triangles": 2488,
+          "drawParts": 33,
+          "inFrustumTriangles": 0
+        },
+        "circunvalar-identity": {
+          "meshes": 524,
+          "triangles": 68398,
+          "drawParts": 524,
+          "inFrustumTriangles": 59924
+        },
+        "gobernacion-sector": {
+          "meshes": 211,
+          "triangles": 36028,
+          "drawParts": 211,
+          "inFrustumTriangles": 5632
+        },
+        "street-life": {
+          "meshes": 22,
+          "triangles": 395592,
+          "drawParts": 22,
+          "inFrustumTriangles": 376932
+        },
+        "landmarks": {
+          "meshes": 5,
+          "triangles": 24516,
+          "drawParts": 5,
+          "inFrustumTriangles": 0
+        }
+      },
+      "memory": {
+        "usedJSHeapMB": 856.7,
+        "totalJSHeapMB": 884.6
+      },
+      "summary": {
+        "frames": 76,
+        "fps": 37.5,
+        "meanFrameMs": 26.66,
+        "medianFrameMs": 25.2,
+        "p95FrameMs": 36.9,
+        "p99FrameMs": 38.8,
+        "maxFrameMs": 38.8,
+        "longTasks": 0,
+        "longestTaskMs": 0,
+        "cpuFrameMs": 25.12,
+        "cpuP95Ms": 35.4,
+        "gpuFrameMs": 27.5,
+        "gpuP95Ms": 35.97,
+        "drawCalls": 3066,
+        "triangles": 6590608,
+        "programs": 64,
+        "geometries": 1180,
+        "textures": 57,
+        "sceneObjects": 2852,
+        "sceneMeshes": 2136,
+        "instancedMeshes": 225,
+        "materials": 317,
+        "sceneGeometries": 1472,
+        "jsHeapMB": 856.7
+      },
+      "profile": null
+    },
+    "distant": {
+      "pose": {
+        "target": [
+          554.395,
+          3,
+          663.1600000000001
+        ],
+        "position": [
+          -801.88,
+          1892.1,
+          3278.84
+        ],
+        "fov": 48
+      },
+      "runs": [
+        {
+          "frames": 45,
+          "meanFrameMs": 45.24,
+          "medianFrameMs": 45.2,
+          "p95FrameMs": 52.2,
+          "p99FrameMs": 53.3,
+          "maxFrameMs": 53.3,
+          "longTasks": 5,
+          "longestTaskMs": 53,
+          "cpu": {
+            "n": 45,
+            "mean": 43.89,
+            "median": 44.1,
+            "p95": 51.2
+          },
+          "gpu": {
+            "n": 45,
+            "mean": 39.08,
+            "median": 38.99,
+            "p95": 45.4
+          }
+        }
+      ],
+      "sectors": {
+        "roads": {
+          "cells": 176,
+          "cellSize": 500,
+          "near": 0,
+          "far": 168,
+          "hidden": 8
+        }
+      },
+      "drawCalls": 5906,
+      "triangles": 12489004,
+      "lines": 144,
+      "points": 0,
+      "programs": 75,
+      "rendererGeometries": 1183,
+      "rendererTextures": 57,
+      "census": {
+        "objects": 2852,
+        "meshes": 2136,
+        "instancedMeshes": 225,
+        "points": 0,
+        "lines": 1,
+        "materials": 317,
+        "geometries": 1472
+      },
+      "byRoot": {
+        "terrain": {
+          "meshes": 1,
+          "triangles": 827204,
+          "drawParts": 1,
+          "inFrustumTriangles": 827204
+        },
+        "roads": {
+          "meshes": 176,
+          "triangles": 2369238,
+          "drawParts": 178,
+          "inFrustumTriangles": 1135248
+        },
+        "street-sidewalks": {
+          "meshes": 1,
+          "triangles": 6600,
+          "drawParts": 2,
+          "inFrustumTriangles": 6600
+        },
+        "junction-street-details": {
+          "meshes": 3,
+          "triangles": 2360,
+          "drawParts": 3,
+          "inFrustumTriangles": 2360
+        },
+        "circunvalar-street-details": {
+          "meshes": 6,
+          "triangles": 10873,
+          "drawParts": 6,
+          "inFrustumTriangles": 10873
+        },
+        "buildings-layer/buildings-layer": {
+          "meshes": 356,
+          "triangles": 482449,
+          "drawParts": 356,
+          "inFrustumTriangles": 457824
+        },
+        "buildings-layer/detailed-facades": {
+          "meshes": 94,
+          "triangles": 821383,
+          "drawParts": 935,
+          "inFrustumTriangles": 821383
+        },
+        "buildings-layer/building-foundations": {
+          "meshes": 355,
+          "triangles": 851089,
+          "drawParts": 355,
+          "inFrustumTriangles": 798043
+        },
+        "buildings-layer/Catedral_1": {
+          "meshes": 1,
+          "triangles": 688,
+          "drawParts": 1,
+          "inFrustumTriangles": 688
+        },
+        "buildings-layer/Catedral_2": {
+          "meshes": 1,
+          "triangles": 1484,
+          "drawParts": 1,
+          "inFrustumTriangles": 1484
+        },
+        "buildings-layer/Catedral_3": {
+          "meshes": 1,
+          "triangles": 7412,
+          "drawParts": 1,
+          "inFrustumTriangles": 7412
+        },
+        "buildings-layer/Catedral_4": {
+          "meshes": 1,
+          "triangles": 225,
+          "drawParts": 1,
+          "inFrustumTriangles": 225
+        },
+        "buildings-layer/Catedral_5": {
+          "meshes": 1,
+          "triangles": 228,
+          "drawParts": 1,
+          "inFrustumTriangles": 228
+        },
+        "buildings-layer/Catedral_6": {
+          "meshes": 1,
+          "triangles": 503,
+          "drawParts": 1,
+          "inFrustumTriangles": 503
+        },
+        "buildings-layer/Catedral_7": {
+          "meshes": 1,
+          "triangles": 204,
+          "drawParts": 1,
+          "inFrustumTriangles": 204
+        },
+        "buildings-layer/Catedral_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/Catedral_9": {
+          "meshes": 1,
+          "triangles": 677,
+          "drawParts": 1,
+          "inFrustumTriangles": 677
+        },
+        "buildings-layer/Catedral_10": {
+          "meshes": 1,
+          "triangles": 264,
+          "drawParts": 1,
+          "inFrustumTriangles": 264
+        },
+        "buildings-layer/Catedral_11": {
+          "meshes": 1,
+          "triangles": 1080,
+          "drawParts": 1,
+          "inFrustumTriangles": 1080
+        },
+        "buildings-layer/Catedral_12": {
+          "meshes": 1,
+          "triangles": 74,
+          "drawParts": 1,
+          "inFrustumTriangles": 74
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_1": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_2": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_3": {
+          "meshes": 1,
+          "triangles": 300,
+          "drawParts": 1,
+          "inFrustumTriangles": 300
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_4": {
+          "meshes": 1,
+          "triangles": 108,
+          "drawParts": 1,
+          "inFrustumTriangles": 108
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_5": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 84
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_6": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 120
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_7": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_9": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_10": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 60
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_11": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_12": {
+          "meshes": 1,
+          "triangles": 216,
+          "drawParts": 1,
+          "inFrustumTriangles": 216
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_13": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 72
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_14": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_15": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/TorreCentralPH_mesh": {
+          "meshes": 1,
+          "triangles": 20,
+          "drawParts": 1,
+          "inFrustumTriangles": 20
+        },
+        "buildings-layer/TorreCentralPH_mesh_1": {
+          "meshes": 1,
+          "triangles": 188,
+          "drawParts": 1,
+          "inFrustumTriangles": 188
+        },
+        "buildings-layer/TorreCentralPH_mesh_2": {
+          "meshes": 1,
+          "triangles": 32,
+          "drawParts": 1,
+          "inFrustumTriangles": 32
+        },
+        "buildings-layer/TorreCentralPH_mesh_3": {
+          "meshes": 1,
+          "triangles": 32,
+          "drawParts": 1,
+          "inFrustumTriangles": 32
+        },
+        "buildings-layer/TorreCentralPH_mesh_4": {
+          "meshes": 1,
+          "triangles": 684,
+          "drawParts": 1,
+          "inFrustumTriangles": 684
+        },
+        "buildings-layer/TorreCentralPH_mesh_5": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/TorreCentralPH_mesh_6": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/TorreCentralPH_mesh_7": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/TorreCentralPH_mesh_8": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/TorreCentralPH_mesh_9": {
+          "meshes": 1,
+          "triangles": 184,
+          "drawParts": 1,
+          "inFrustumTriangles": 184
+        },
+        "buildings-layer/TorreCentralPH_mesh_10": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_2": {
+          "meshes": 1,
+          "triangles": 216,
+          "drawParts": 1,
+          "inFrustumTriangles": 216
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_3": {
+          "meshes": 1,
+          "triangles": 412,
+          "drawParts": 1,
+          "inFrustumTriangles": 412
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_4": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 192
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_5": {
+          "meshes": 1,
+          "triangles": 324,
+          "drawParts": 1,
+          "inFrustumTriangles": 324
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_6": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 60
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_7": {
+          "meshes": 1,
+          "triangles": 132,
+          "drawParts": 1,
+          "inFrustumTriangles": 132
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_8": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_9": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_10": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_11": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_12": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 192
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_13": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/ExitoVictoria_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/ExitoVictoria_2": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/ExitoVictoria_3": {
+          "meshes": 1,
+          "triangles": 492,
+          "drawParts": 1,
+          "inFrustumTriangles": 492
+        },
+        "buildings-layer/ExitoVictoria_4": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/ExitoVictoria_5": {
+          "meshes": 1,
+          "triangles": 528,
+          "drawParts": 1,
+          "inFrustumTriangles": 528
+        },
+        "buildings-layer/ExitoVictoria_6": {
+          "meshes": 1,
+          "triangles": 294,
+          "drawParts": 1,
+          "inFrustumTriangles": 294
+        },
+        "buildings-layer/ExitoVictoria_7": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 84
+        },
+        "buildings-layer/ExitoVictoria_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/ExitoVictoria_9": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_2": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_3": {
+          "meshes": 1,
+          "triangles": 628,
+          "drawParts": 1,
+          "inFrustumTriangles": 628
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_4": {
+          "meshes": 1,
+          "triangles": 1144,
+          "drawParts": 1,
+          "inFrustumTriangles": 1144
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_5": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 72
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_6": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 120
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_7": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 60
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_8": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 84
+        },
+        "buildings-layer/IglesiaSanJose_1": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 240
+        },
+        "buildings-layer/IglesiaSanJose_2": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/IglesiaSanJose_3": {
+          "meshes": 1,
+          "triangles": 34,
+          "drawParts": 1,
+          "inFrustumTriangles": 34
+        },
+        "buildings-layer/IglesiaSanJose_4": {
+          "meshes": 1,
+          "triangles": 360,
+          "drawParts": 1,
+          "inFrustumTriangles": 360
+        },
+        "buildings-layer/IglesiaSanJose_5": {
+          "meshes": 1,
+          "triangles": 56,
+          "drawParts": 1,
+          "inFrustumTriangles": 56
+        },
+        "buildings-layer/IglesiaSanJose_6": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/IglesiaSanJose_7": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_1": {
+          "meshes": 1,
+          "triangles": 108,
+          "drawParts": 1,
+          "inFrustumTriangles": 108
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_2": {
+          "meshes": 1,
+          "triangles": 252,
+          "drawParts": 1,
+          "inFrustumTriangles": 252
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_3": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_4": {
+          "meshes": 1,
+          "triangles": 104,
+          "drawParts": 1,
+          "inFrustumTriangles": 104
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_5": {
+          "meshes": 1,
+          "triangles": 784,
+          "drawParts": 1,
+          "inFrustumTriangles": 784
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_6": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 240
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_7": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_9": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_10": {
+          "meshes": 1,
+          "triangles": 100,
+          "drawParts": 1,
+          "inFrustumTriangles": 100
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_1": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 72
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_2": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 120
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_3": {
+          "meshes": 1,
+          "triangles": 828,
+          "drawParts": 1,
+          "inFrustumTriangles": 828
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_4": {
+          "meshes": 1,
+          "triangles": 300,
+          "drawParts": 1,
+          "inFrustumTriangles": 300
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_5": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 44
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_1": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 44
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_2": {
+          "meshes": 1,
+          "triangles": 328,
+          "drawParts": 1,
+          "inFrustumTriangles": 328
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_3": {
+          "meshes": 1,
+          "triangles": 464,
+          "drawParts": 1,
+          "inFrustumTriangles": 464
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_4": {
+          "meshes": 1,
+          "triangles": 96,
+          "drawParts": 1,
+          "inFrustumTriangles": 96
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_5": {
+          "meshes": 1,
+          "triangles": 56,
+          "drawParts": 1,
+          "inFrustumTriangles": 56
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh": {
+          "meshes": 1,
+          "triangles": 264,
+          "drawParts": 1,
+          "inFrustumTriangles": 264
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_1": {
+          "meshes": 1,
+          "triangles": 144,
+          "drawParts": 1,
+          "inFrustumTriangles": 144
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_2": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_3": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 192
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_4": {
+          "meshes": 1,
+          "triangles": 92,
+          "drawParts": 1,
+          "inFrustumTriangles": 92
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_5": {
+          "meshes": 1,
+          "triangles": 128,
+          "drawParts": 1,
+          "inFrustumTriangles": 128
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_6": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh": {
+          "meshes": 1,
+          "triangles": 292,
+          "drawParts": 1,
+          "inFrustumTriangles": 292
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_1": {
+          "meshes": 1,
+          "triangles": 1072,
+          "drawParts": 1,
+          "inFrustumTriangles": 1072
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_2": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 44
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_3": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_4": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 240
+        },
+        "buildings-layer/dressed-lod0": {
+          "meshes": 72,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-lod1": {
+          "meshes": 66,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-lod2": {
+          "meshes": 63,
+          "triangles": 558568,
+          "drawParts": 63,
+          "inFrustumTriangles": 558568
+        },
+        "buildings-layer/dressed-shadow0": {
+          "meshes": 7,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-shadow1": {
+          "meshes": 7,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-pick": {
+          "meshes": 7,
+          "triangles": 16680,
+          "drawParts": 7,
+          "inFrustumTriangles": 16680
+        },
+        "trees": {
+          "meshes": 2,
+          "triangles": 179769,
+          "drawParts": 2,
+          "inFrustumTriangles": 179769
+        },
+        "bridge-structures": {
+          "meshes": 11,
+          "triangles": 1784,
+          "drawParts": 11,
+          "inFrustumTriangles": 1784
+        },
+        "plaza-bolivar-pilot": {
+          "meshes": 1,
+          "triangles": 776,
+          "drawParts": 1,
+          "inFrustumTriangles": 776
+        },
+        "ciudad-victoria-plaza": {
+          "meshes": 33,
+          "triangles": 2488,
+          "drawParts": 33,
+          "inFrustumTriangles": 2488
+        },
+        "circunvalar-identity": {
+          "meshes": 524,
+          "triangles": 68398,
+          "drawParts": 524,
+          "inFrustumTriangles": 68398
+        },
+        "gobernacion-sector": {
+          "meshes": 211,
+          "triangles": 36028,
+          "drawParts": 211,
+          "inFrustumTriangles": 36028
+        },
+        "street-life": {
+          "meshes": 22,
+          "triangles": 395592,
+          "drawParts": 22,
+          "inFrustumTriangles": 395592
+        },
+        "landmarks": {
+          "meshes": 5,
+          "triangles": 24516,
+          "drawParts": 5,
+          "inFrustumTriangles": 24516
+        }
+      },
+      "memory": {
+        "usedJSHeapMB": 862.7,
+        "totalJSHeapMB": 885.7
+      },
+      "summary": {
+        "frames": 45,
+        "fps": 22.1,
+        "meanFrameMs": 45.24,
+        "medianFrameMs": 45.2,
+        "p95FrameMs": 52.2,
+        "p99FrameMs": 53.3,
+        "maxFrameMs": 53.3,
+        "longTasks": 5,
+        "longestTaskMs": 53,
+        "cpuFrameMs": 43.89,
+        "cpuP95Ms": 51.2,
+        "gpuFrameMs": 39.08,
+        "gpuP95Ms": 45.4,
+        "drawCalls": 5906,
+        "triangles": 12489004,
+        "programs": 75,
+        "geometries": 1183,
+        "textures": 57,
+        "sceneObjects": 2852,
+        "sceneMeshes": 2136,
+        "instancedMeshes": 225,
+        "materials": 317,
+        "sceneGeometries": 1472,
+        "jsHeapMB": 862.7
+      },
+      "profile": null
+    },
+    "moving-traffic": {
+      "pose": {
+        "target": [
+          5.767000000000001,
+          4.95,
+          -13.087
+        ],
+        "position": [
+          -224.23,
+          204.95,
+          316.91
+        ],
+        "fov": 45
+      },
+      "runs": [
+        {
+          "frames": 44,
+          "meanFrameMs": 46.21,
+          "medianFrameMs": 47.7,
+          "p95FrameMs": 54.7,
+          "p99FrameMs": 56.8,
+          "maxFrameMs": 56.8,
+          "longTasks": 13,
+          "longestTaskMs": 56,
+          "cpu": {
+            "n": 44,
+            "mean": 44,
+            "median": 44.9,
+            "p95": 51.2
+          },
+          "gpu": {
+            "n": 44,
+            "mean": 40.55,
+            "median": 40.64,
+            "p95": 47.52
+          }
+        }
+      ],
+      "sectors": {
+        "roads": {
+          "cells": 176,
+          "cellSize": 500,
+          "near": 38,
+          "far": 138,
+          "hidden": 0
+        }
+      },
+      "drawCalls": 6414,
+      "triangles": 9251404,
+      "lines": 144,
+      "points": 0,
+      "programs": 77,
+      "rendererGeometries": 1274,
+      "rendererTextures": 73,
+      "census": {
+        "objects": 4153,
+        "meshes": 3014,
+        "instancedMeshes": 225,
+        "points": 0,
+        "lines": 1,
+        "materials": 367,
+        "geometries": 1563
+      },
+      "byRoot": {
+        "terrain": {
+          "meshes": 1,
+          "triangles": 827204,
+          "drawParts": 1,
+          "inFrustumTriangles": 827204
+        },
+        "roads": {
+          "meshes": 176,
+          "triangles": 2369238,
+          "drawParts": 226,
+          "inFrustumTriangles": 493346
+        },
+        "street-sidewalks": {
+          "meshes": 1,
+          "triangles": 6600,
+          "drawParts": 2,
+          "inFrustumTriangles": 6600
+        },
+        "junction-street-details": {
+          "meshes": 3,
+          "triangles": 2360,
+          "drawParts": 3,
+          "inFrustumTriangles": 2360
+        },
+        "circunvalar-street-details": {
+          "meshes": 6,
+          "triangles": 10873,
+          "drawParts": 6,
+          "inFrustumTriangles": 10873
+        },
+        "buildings-layer/buildings-layer": {
+          "meshes": 356,
+          "triangles": 482449,
+          "drawParts": 356,
+          "inFrustumTriangles": 202330
+        },
+        "buildings-layer/detailed-facades": {
+          "meshes": 94,
+          "triangles": 821383,
+          "drawParts": 935,
+          "inFrustumTriangles": 744897
+        },
+        "buildings-layer/building-foundations": {
+          "meshes": 355,
+          "triangles": 851089,
+          "drawParts": 355,
+          "inFrustumTriangles": 385466
+        },
+        "buildings-layer/Catedral_1": {
+          "meshes": 1,
+          "triangles": 688,
+          "drawParts": 1,
+          "inFrustumTriangles": 688
+        },
+        "buildings-layer/Catedral_2": {
+          "meshes": 1,
+          "triangles": 1484,
+          "drawParts": 1,
+          "inFrustumTriangles": 1484
+        },
+        "buildings-layer/Catedral_3": {
+          "meshes": 1,
+          "triangles": 7412,
+          "drawParts": 1,
+          "inFrustumTriangles": 7412
+        },
+        "buildings-layer/Catedral_4": {
+          "meshes": 1,
+          "triangles": 225,
+          "drawParts": 1,
+          "inFrustumTriangles": 225
+        },
+        "buildings-layer/Catedral_5": {
+          "meshes": 1,
+          "triangles": 228,
+          "drawParts": 1,
+          "inFrustumTriangles": 228
+        },
+        "buildings-layer/Catedral_6": {
+          "meshes": 1,
+          "triangles": 503,
+          "drawParts": 1,
+          "inFrustumTriangles": 503
+        },
+        "buildings-layer/Catedral_7": {
+          "meshes": 1,
+          "triangles": 204,
+          "drawParts": 1,
+          "inFrustumTriangles": 204
+        },
+        "buildings-layer/Catedral_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/Catedral_9": {
+          "meshes": 1,
+          "triangles": 677,
+          "drawParts": 1,
+          "inFrustumTriangles": 677
+        },
+        "buildings-layer/Catedral_10": {
+          "meshes": 1,
+          "triangles": 264,
+          "drawParts": 1,
+          "inFrustumTriangles": 264
+        },
+        "buildings-layer/Catedral_11": {
+          "meshes": 1,
+          "triangles": 1080,
+          "drawParts": 1,
+          "inFrustumTriangles": 1080
+        },
+        "buildings-layer/Catedral_12": {
+          "meshes": 1,
+          "triangles": 74,
+          "drawParts": 1,
+          "inFrustumTriangles": 74
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_1": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_2": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_3": {
+          "meshes": 1,
+          "triangles": 300,
+          "drawParts": 1,
+          "inFrustumTriangles": 300
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_4": {
+          "meshes": 1,
+          "triangles": 108,
+          "drawParts": 1,
+          "inFrustumTriangles": 108
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_5": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 84
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_6": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 120
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_7": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_9": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_10": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 60
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_11": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_12": {
+          "meshes": 1,
+          "triangles": 216,
+          "drawParts": 1,
+          "inFrustumTriangles": 216
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_13": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 72
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_14": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EdificioCapitolCircunvalar_mesh_15": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/TorreCentralPH_mesh": {
+          "meshes": 1,
+          "triangles": 20,
+          "drawParts": 1,
+          "inFrustumTriangles": 20
+        },
+        "buildings-layer/TorreCentralPH_mesh_1": {
+          "meshes": 1,
+          "triangles": 188,
+          "drawParts": 1,
+          "inFrustumTriangles": 188
+        },
+        "buildings-layer/TorreCentralPH_mesh_2": {
+          "meshes": 1,
+          "triangles": 32,
+          "drawParts": 1,
+          "inFrustumTriangles": 32
+        },
+        "buildings-layer/TorreCentralPH_mesh_3": {
+          "meshes": 1,
+          "triangles": 32,
+          "drawParts": 1,
+          "inFrustumTriangles": 32
+        },
+        "buildings-layer/TorreCentralPH_mesh_4": {
+          "meshes": 1,
+          "triangles": 684,
+          "drawParts": 1,
+          "inFrustumTriangles": 684
+        },
+        "buildings-layer/TorreCentralPH_mesh_5": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/TorreCentralPH_mesh_6": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/TorreCentralPH_mesh_7": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/TorreCentralPH_mesh_8": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/TorreCentralPH_mesh_9": {
+          "meshes": 1,
+          "triangles": 184,
+          "drawParts": 1,
+          "inFrustumTriangles": 184
+        },
+        "buildings-layer/TorreCentralPH_mesh_10": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_2": {
+          "meshes": 1,
+          "triangles": 216,
+          "drawParts": 1,
+          "inFrustumTriangles": 216
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_3": {
+          "meshes": 1,
+          "triangles": 412,
+          "drawParts": 1,
+          "inFrustumTriangles": 412
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_4": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 192
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_5": {
+          "meshes": 1,
+          "triangles": 324,
+          "drawParts": 1,
+          "inFrustumTriangles": 324
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_6": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 60
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_7": {
+          "meshes": 1,
+          "triangles": 132,
+          "drawParts": 1,
+          "inFrustumTriangles": 132
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_8": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_9": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_10": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_11": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_12": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 192
+        },
+        "buildings-layer/CentroCulturalLucyTejada_mesh_13": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/ExitoVictoria_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/ExitoVictoria_2": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/ExitoVictoria_3": {
+          "meshes": 1,
+          "triangles": 492,
+          "drawParts": 1,
+          "inFrustumTriangles": 492
+        },
+        "buildings-layer/ExitoVictoria_4": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/ExitoVictoria_5": {
+          "meshes": 1,
+          "triangles": 528,
+          "drawParts": 1,
+          "inFrustumTriangles": 528
+        },
+        "buildings-layer/ExitoVictoria_6": {
+          "meshes": 1,
+          "triangles": 294,
+          "drawParts": 1,
+          "inFrustumTriangles": 294
+        },
+        "buildings-layer/ExitoVictoria_7": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 84
+        },
+        "buildings-layer/ExitoVictoria_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/ExitoVictoria_9": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_1": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_2": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_3": {
+          "meshes": 1,
+          "triangles": 628,
+          "drawParts": 1,
+          "inFrustumTriangles": 628
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_4": {
+          "meshes": 1,
+          "triangles": 1144,
+          "drawParts": 1,
+          "inFrustumTriangles": 1144
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_5": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 72
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_6": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 120
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_7": {
+          "meshes": 1,
+          "triangles": 60,
+          "drawParts": 1,
+          "inFrustumTriangles": 60
+        },
+        "buildings-layer/EstacionMegabusVictoria_mesh_8": {
+          "meshes": 1,
+          "triangles": 84,
+          "drawParts": 1,
+          "inFrustumTriangles": 84
+        },
+        "buildings-layer/IglesiaSanJose_1": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 240
+        },
+        "buildings-layer/IglesiaSanJose_2": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/IglesiaSanJose_3": {
+          "meshes": 1,
+          "triangles": 34,
+          "drawParts": 1,
+          "inFrustumTriangles": 34
+        },
+        "buildings-layer/IglesiaSanJose_4": {
+          "meshes": 1,
+          "triangles": 360,
+          "drawParts": 1,
+          "inFrustumTriangles": 360
+        },
+        "buildings-layer/IglesiaSanJose_5": {
+          "meshes": 1,
+          "triangles": 56,
+          "drawParts": 1,
+          "inFrustumTriangles": 56
+        },
+        "buildings-layer/IglesiaSanJose_6": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/IglesiaSanJose_7": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 24
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_1": {
+          "meshes": 1,
+          "triangles": 108,
+          "drawParts": 1,
+          "inFrustumTriangles": 108
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_2": {
+          "meshes": 1,
+          "triangles": 252,
+          "drawParts": 1,
+          "inFrustumTriangles": 252
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_3": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 36
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_4": {
+          "meshes": 1,
+          "triangles": 104,
+          "drawParts": 1,
+          "inFrustumTriangles": 104
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_5": {
+          "meshes": 1,
+          "triangles": 784,
+          "drawParts": 1,
+          "inFrustumTriangles": 784
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_6": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 240
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_7": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_8": {
+          "meshes": 1,
+          "triangles": 12,
+          "drawParts": 1,
+          "inFrustumTriangles": 12
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_9": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 48
+        },
+        "buildings-layer/CentroComercialVictoriaPlaza_mesh_10": {
+          "meshes": 1,
+          "triangles": 100,
+          "drawParts": 1,
+          "inFrustumTriangles": 100
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_1": {
+          "meshes": 1,
+          "triangles": 72,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_2": {
+          "meshes": 1,
+          "triangles": 120,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_3": {
+          "meshes": 1,
+          "triangles": 828,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_4": {
+          "meshes": 1,
+          "triangles": 300,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionRisaraldaPalacioGris_mesh_5": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_1": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_2": {
+          "meshes": 1,
+          "triangles": 328,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_3": {
+          "meshes": 1,
+          "triangles": 464,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_4": {
+          "meshes": 1,
+          "triangles": 96,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/GobernacionAnexoAsamblea_mesh_5": {
+          "meshes": 1,
+          "triangles": 56,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh": {
+          "meshes": 1,
+          "triangles": 264,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_1": {
+          "meshes": 1,
+          "triangles": 144,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_2": {
+          "meshes": 1,
+          "triangles": 36,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_3": {
+          "meshes": 1,
+          "triangles": 192,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_4": {
+          "meshes": 1,
+          "triangles": 92,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_5": {
+          "meshes": 1,
+          "triangles": 128,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/InstitutoMovilidadPereira_mesh_6": {
+          "meshes": 1,
+          "triangles": 48,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh": {
+          "meshes": 1,
+          "triangles": 292,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_1": {
+          "meshes": 1,
+          "triangles": 1072,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_2": {
+          "meshes": 1,
+          "triangles": 44,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_3": {
+          "meshes": 1,
+          "triangles": 24,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/EstacionFerrocarrilOlaya_mesh_4": {
+          "meshes": 1,
+          "triangles": 240,
+          "drawParts": 1,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-lod0": {
+          "meshes": 72,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-lod1": {
+          "meshes": 66,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-lod2": {
+          "meshes": 63,
+          "triangles": 46248,
+          "drawParts": 54,
+          "inFrustumTriangles": 46248
+        },
+        "buildings-layer/dressed-shadow0": {
+          "meshes": 7,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-shadow1": {
+          "meshes": 7,
+          "triangles": 0,
+          "drawParts": 0,
+          "inFrustumTriangles": 0
+        },
+        "buildings-layer/dressed-pick": {
+          "meshes": 7,
+          "triangles": 1224,
+          "drawParts": 6,
+          "inFrustumTriangles": 1224
+        },
+        "trees": {
+          "meshes": 2,
+          "triangles": 179769,
+          "drawParts": 2,
+          "inFrustumTriangles": 179769
+        },
+        "bridge-structures": {
+          "meshes": 11,
+          "triangles": 1784,
+          "drawParts": 11,
+          "inFrustumTriangles": 1784
+        },
+        "plaza-bolivar-pilot": {
+          "meshes": 1,
+          "triangles": 776,
+          "drawParts": 1,
+          "inFrustumTriangles": 776
+        },
+        "ciudad-victoria-plaza": {
+          "meshes": 33,
+          "triangles": 2488,
+          "drawParts": 33,
+          "inFrustumTriangles": 2488
+        },
+        "circunvalar-identity": {
+          "meshes": 524,
+          "triangles": 68398,
+          "drawParts": 524,
+          "inFrustumTriangles": 68398
+        },
+        "gobernacion-sector": {
+          "meshes": 211,
+          "triangles": 36028,
+          "drawParts": 211,
+          "inFrustumTriangles": 4408
+        },
+        "street-life": {
+          "meshes": 22,
+          "triangles": 395592,
+          "drawParts": 22,
+          "inFrustumTriangles": 395592
+        },
+        "landmarks": {
+          "meshes": 5,
+          "triangles": 24516,
+          "drawParts": 5,
+          "inFrustumTriangles": 24516
+        },
+        "traffic-layer": {
+          "meshes": 878,
+          "triangles": 118396,
+          "drawParts": 878,
+          "inFrustumTriangles": 76684
+        }
+      },
+      "memory": {
+        "usedJSHeapMB": 896.7,
+        "totalJSHeapMB": 913.6
+      },
+      "summary": {
+        "frames": 44,
+        "fps": 21.6,
+        "meanFrameMs": 46.21,
+        "medianFrameMs": 47.7,
+        "p95FrameMs": 54.7,
+        "p99FrameMs": 56.8,
+        "maxFrameMs": 56.8,
+        "longTasks": 13,
+        "longestTaskMs": 56,
+        "cpuFrameMs": 44,
+        "cpuP95Ms": 51.2,
+        "gpuFrameMs": 40.55,
+        "gpuP95Ms": 47.52,
+        "drawCalls": 6414,
+        "triangles": 9251404,
+        "programs": 77,
+        "geometries": 1274,
+        "textures": 73,
+        "sceneObjects": 4153,
+        "sceneMeshes": 3014,
+        "instancedMeshes": 225,
+        "materials": 367,
+        "sceneGeometries": 1563,
+        "jsHeapMB": 896.7
+      },
+      "profile": null
+    }
+  },
+  "transferredMB": 16.98,
+  "transferred": {
+    "totalMB": 16.98,
+    "byKind": {
+      "code": {
+        "files": 2,
+        "MB": 0.45
+      },
+      "json": {
+        "files": 8,
+        "MB": 2.43
+      },
+      "bin": {
+        "files": 4,
+        "MB": 0.79
+      },
+      "ico": {
+        "files": 1,
+        "MB": 0
+      },
+      "image": {
+        "files": 37,
+        "MB": 5.66
+      },
+      "glb": {
+        "files": 50,
+        "MB": 7.65
+      }
+    },
+    "resources": 102
+  },
+  "pageErrors": []
+}

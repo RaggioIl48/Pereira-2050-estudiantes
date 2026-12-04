@@ -1,0 +1,293 @@
+{
+  "capturedAt": "2026-12-02T04:03:48.569Z",
+  "mode": "after",
+  "url": "http://127.0.0.1:5302/?perf=1&modo=avanzado",
+  "server": "vite preview (production build, port 5302)",
+  "browser": "Chromium 130.0.6723.31",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timerQuery": true,
+    "devicePixelRatio": 1.5,
+    "drawingBuffer": [
+      1920,
+      1020
+    ]
+  },
+  "load": {
+    "worldReadyMs": 68441,
+    "cityCompleteMs": 70649
+  },
+  "capturedViews": [
+    {
+      "id": "01-circunvalar-ne-la-ensenanza",
+      "file": "01-circunvalar-ne-la-ensenanza.png",
+      "position": [
+        1660,
+        48.5,
+        682
+      ],
+      "target": [
+        1707,
+        49.5,
+        714
+      ],
+      "fov": 52
+    },
+    {
+      "id": "02-circunvalar-sw-torres-calle4",
+      "file": "02-circunvalar-sw-torres-calle4.png",
+      "position": [
+        1442,
+        47.5,
+        864
+      ],
+      "target": [
+        1382,
+        56,
+        836
+      ],
+      "fov": 54
+    },
+    {
+      "id": "03-comfamiliar-frente-edificio-laura",
+      "file": "03-comfamiliar-frente-edificio-laura.png",
+      "position": [
+        1498,
+        49.2,
+        798
+      ],
+      "target": [
+        1468,
+        48.5,
+        850
+      ],
+      "fov": 54
+    },
+    {
+      "id": "04-la-rebeca-carrera13-frente",
+      "file": "04-la-rebeca-carrera13-frente.png",
+      "position": [
+        1522,
+        47.5,
+        706
+      ],
+      "target": [
+        1522,
+        47.8,
+        654
+      ],
+      "fov": 54
+    },
+    {
+      "id": "05-calles-superiores-popular-modelo",
+      "file": "05-calles-superiores-popular-modelo.png",
+      "position": [
+        1410,
+        56,
+        588
+      ],
+      "target": [
+        1445,
+        48,
+        675
+      ],
+      "fov": 54
+    },
+    {
+      "id": "06-corredor-aerea-oblicua",
+      "file": "06-corredor-aerea-oblicua.png",
+      "position": [
+        1305,
+        165,
+        960
+      ],
+      "target": [
+        1535,
+        45,
+        745
+      ],
+      "fov": 50
+    }
+  ],
+  "views": {
+    "01-circunvalar-ne-la-ensenanza": {
+      "pose": {
+        "position": [
+          1660,
+          48.5,
+          682
+        ],
+        "target": [
+          1707,
+          49.5,
+          714
+        ],
+        "fov": 52
+      },
+      "frames": 479,
+      "fps": 68.3,
+      "frameMs": {
+        "n": 479,
+        "mean": 14.64,
+        "median": 12.7,
+        "p95": 18.1
+      },
+      "cpuMs": {
+        "n": 479,
+        "mean": 13.41,
+        "median": 11.6,
+        "p95": 16.4
+      },
+      "gpuMs": {
+        "n": 24,
+        "mean": 18.01,
+        "median": 15.77,
+        "p95": 31.13
+      },
+      "glInfo": {
+        "drawCalls": 139,
+        "triangles": 1282604,
+        "geometries": 1623,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1235.8
+    },
+    "02-circunvalar-sw-torres-calle4": {
+      "pose": {
+        "position": [
+          1442,
+          47.5,
+          864
+        ],
+        "target": [
+          1382,
+          56,
+          836
+        ],
+        "fov": 54
+      },
+      "frames": 191,
+      "fps": 27.3,
+      "frameMs": {
+        "n": 191,
+        "mean": 36.69,
+        "median": 35.5,
+        "p95": 48.3
+      },
+      "cpuMs": {
+        "n": 191,
+        "mean": 35.45,
+        "median": 34.3,
+        "p95": 46.1
+      },
+      "gpuMs": {
+        "n": 193,
+        "mean": 31.61,
+        "median": 31.63,
+        "p95": 38.28
+      },
+      "glInfo": {
+        "drawCalls": 2634,
+        "triangles": 4970920,
+        "geometries": 1623,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1238.6
+    },
+    "03-comfamiliar-frente-edificio-laura": {
+      "pose": {
+        "position": [
+          1498,
+          49.2,
+          798
+        ],
+        "target": [
+          1468,
+          48.5,
+          850
+        ],
+        "fov": 54
+      },
+      "frames": 359,
+      "fps": 51.3,
+      "frameMs": {
+        "n": 359,
+        "mean": 19.51,
+        "median": 16,
+        "p95": 24.2
+      },
+      "cpuMs": {
+        "n": 359,
+        "mean": 18.33,
+        "median": 14.9,
+        "p95": 22.3
+      },
+      "gpuMs": {
+        "n": 18,
+        "mean": 23.49,
+        "median": 21.57,
+        "p95": 35.8
+      },
+      "glInfo": {
+        "drawCalls": 453,
+        "triangles": 2051501,
+        "geometries": 1623,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1239.3
+    },
+    "04-la-rebeca-carrera13-frente": {
+      "pose": {
+        "position": [
+          1522,
+          47.5,
+          706
+        ],
+        "target": [
+          1522,
+          47.8,
+          654
+        ],
+        "fov": 54
+      },
+      "frames": 255,
+      "fps": 36.4,
+      "frameMs": {
+        "n": 255,
+        "mean": 27.51,
+        "median": 16.4,
+        "p95": 157
+      },
+      "cpuMs": {
+        "n": 255,
+        "mean": 26.47,
+        "median": 15.4,
+        "p95": 155.9
+      },
+      "gpuMs": {
+        "n": 24,
+        "mean": 31.93,
+        "median": 27.85,
+        "p95": 42.07
+      },
+      "glInfo": {
+        "drawCalls": 589,
+        "triangles": 2413887,
+        "geometries": 1623,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1237
+    }
+  },
+  "pageErrors": [],
+  "consoleErrors": []
+}

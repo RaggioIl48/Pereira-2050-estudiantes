@@ -1,0 +1,52 @@
+[
+ {
+  "file": "PARQUE EL LAGO URIBE URIBE 09-09-2014.JPG",
+  "local": "ref/PARQUE-EL-LAGO-URIBE-URIBE-09-09-2014.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:PARQUE_EL_LAGO_URIBE_URIBE_09-09-2014.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Juan Camilo Blandón Múnera",
+  "date": "2014-08-30",
+  "desc": "This is a photo of a Colombian monument with location ID",
+  "bytes": 347711
+ },
+ {
+  "file": "Parque Lago Uribe - Pereira - panoramio.jpg",
+  "local": "ref/Parque-Lago-Uribe-Pereira-panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parque_Lago_Uribe_-_Pereira_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "rothware",
+  "date": "Taken on 21 February 2012",
+  "desc": "Parque Lago Uribe - Pereira",
+  "bytes": 421041
+ },
+ {
+  "file": "Iglesia el claret Pereira .jpg",
+  "local": "ref/Iglesia-el-claret-Pereira-.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iglesia_el_claret_Pereira_.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Orzalaga",
+  "date": "9 August 2014 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+  "desc": "parque el lago Pereira iglesia el claret",
+  "bytes": 379458
+ },
+ {
+  "file": "Alumbrado Parque El Lago Pereira 2018 desde arriba.png",
+  "local": "ref/Alumbrado-Parque-El-Lago-Pereira-2018-desde-arriba.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Alumbrado_Parque_El_Lago_Pereira_2018_desde_arriba.png",
+  "license": "CC BY-SA 4.0",
+  "author": "ErreDeRua",
+  "date": "2018-12-05",
+  "desc": "Alumbrado Parque El Lago Pereira 2018 desde arriba",
+  "bytes": 987484
+ },
+ {
+  "file": "AlumbradoPereira.jpg",
+  "local": "ref/AlumbradoPereira.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AlumbradoPereira.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "ErreDeRua",
+  "date": "2018-12-06",
+  "desc": "Alumbrado Navideño de Pereira",
+  "bytes": 367231
+ }
+]

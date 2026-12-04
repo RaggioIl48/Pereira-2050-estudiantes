@@ -1,0 +1,2061 @@
+{
+  "mode": "con rasante del corredor",
+  "chain": [
+    "road_osm_541950713",
+    "road_osm_541951069",
+    "road_osm_375279946",
+    "road_osm_375279947",
+    "road_osm_375279948",
+    "road_osm_151768340",
+    "road_osm_541943811",
+    "road_osm_541950712",
+    "road_osm_171236402",
+    "road_osm_541950744",
+    "road_osm_541943801",
+    "road_osm_541950745",
+    "road_osm_541950739",
+    "road_osm_541950742",
+    "road_osm_541943812"
+  ],
+  "profile": {
+    "lengthM": 838.1,
+    "maxGrade10m": {
+      "grade": 0.123,
+      "s": 274.027,
+      "roadId": "road_osm_375279948"
+    },
+    "maxGradeBreak": {
+      "delta": 0.071,
+      "s": 226.649,
+      "roadId": "road_osm_375279947"
+    },
+    "maxWheelStep": {
+      "step": 0,
+      "s": 0,
+      "roadId": ""
+    },
+    "maxWheelProfileGap": 0.069,
+    "dips": [
+      {
+        "s": 216.686,
+        "roadId": "road_osm_375279947",
+        "y": 27.953,
+        "depth": 4.428
+      },
+      {
+        "s": 411.882,
+        "roadId": "road_osm_151768340",
+        "y": 42.1,
+        "depth": 1.001
+      },
+      {
+        "s": 596.667,
+        "roadId": "road_osm_541950744",
+        "y": 46.655,
+        "depth": 1.455
+      }
+    ],
+    "clearance": {
+      "min": 0.131,
+      "max": 0.902
+    }
+  },
+  "drives": {
+    "A_rebeca_a_arboleda": {
+      "maxGrade10m": 0.121,
+      "maxGradeBreak": 0.068,
+      "maxWheelStep": {
+        "step": 0,
+        "s": 0,
+        "roadId": ""
+      },
+      "maxWheelProfileGap": 0.011
+    },
+    "B_arboleda_a_rebeca": {
+      "maxGrade10m": 0.126,
+      "maxGradeBreak": 0.068,
+      "maxWheelStep": {
+        "step": 0.048,
+        "s": 398.802,
+        "roadId": "road_osm_151768340"
+      },
+      "maxWheelProfileGap": 0.181
+    }
+  },
+  "junctions": [
+    {
+      "id": "jct_osm_881234221",
+      "x": 1156.8,
+      "z": 854.98,
+      "ground": 30.712,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_76225289",
+          "y": 31.06
+        },
+        {
+          "roadId": "road_osm_375279946",
+          "y": 31.06
+        },
+        {
+          "roadId": "road_osm_375279947",
+          "y": 31.06
+        },
+        {
+          "roadId": "road_osm_541943827",
+          "y": 31.06
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881178377",
+      "x": 1249.27,
+      "z": 864.51,
+      "ground": 31.999,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_76225430",
+          "y": 32.57
+        },
+        {
+          "roadId": "road_osm_76460046",
+          "y": 32.57
+        },
+        {
+          "roadId": "road_osm_375279947",
+          "y": 32.57
+        },
+        {
+          "roadId": "road_osm_375279948",
+          "y": 32.57
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881245312",
+      "x": 1324.94,
+      "z": 873.84,
+      "ground": 41.113,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_76459816",
+          "y": 41.5
+        },
+        {
+          "roadId": "road_osm_151768340",
+          "y": 41.5
+        },
+        {
+          "roadId": "road_osm_375279948",
+          "y": 41.5
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881216783",
+      "x": 1416.05,
+      "z": 853.88,
+      "ground": 42.673,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_76460655",
+          "y": 42.909
+        },
+        {
+          "roadId": "road_osm_541943811",
+          "y": 42.909
+        },
+        {
+          "roadId": "road_osm_541943819",
+          "y": 42.909
+        },
+        {
+          "roadId": "road_osm_541950712",
+          "y": 42.909
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881267350",
+      "x": 1464.75,
+      "z": 796.59,
+      "ground": 45.793,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_76460921",
+          "y": 46.223
+        },
+        {
+          "roadId": "road_osm_171236402",
+          "y": 46.223
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881266887",
+      "x": 1658.58,
+      "z": 682.45,
+      "ground": 44.343,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_76460995",
+          "y": 44.616
+        },
+        {
+          "roadId": "road_osm_541943812",
+          "y": 44.616
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881197967",
+      "x": 1565.68,
+      "z": 680.09,
+      "ground": 48.482,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_76461094",
+          "y": 48.767
+        },
+        {
+          "roadId": "road_osm_76461942",
+          "y": 48.767
+        },
+        {
+          "roadId": "road_osm_541950739",
+          "y": 48.767
+        },
+        {
+          "roadId": "road_osm_541950742",
+          "y": 48.767
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881260557",
+      "x": 1511.06,
+      "z": 734.54,
+      "ground": 46.483,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_150802115",
+          "y": 46.655
+        },
+        {
+          "roadId": "road_osm_541943801",
+          "y": 46.655
+        },
+        {
+          "roadId": "road_osm_541950744",
+          "y": 46.655
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_10289592332",
+      "x": 1375.89,
+      "z": 874.73,
+      "ground": 42.423,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_151768340",
+          "y": 42.74
+        },
+        {
+          "roadId": "road_osm_1125195859",
+          "y": 42.74
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881192038",
+      "x": 1393.39,
+      "z": 876.68,
+      "ground": 41.897,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_151768340",
+          "y": 42.1
+        },
+        {
+          "roadId": "road_osm_541943811",
+          "y": 42.1
+        },
+        {
+          "roadId": "road_osm_1125195860",
+          "y": 42.1
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_1952725310",
+      "x": 1455.8,
+      "z": 808.12,
+      "ground": 44.865,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_171236402",
+          "y": 45.047
+        },
+        {
+          "roadId": "road_osm_541950712",
+          "y": 45.047
+        },
+        {
+          "roadId": "road_osm_1053712659",
+          "y": 45.047
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_1947966421",
+      "x": 1482.31,
+      "z": 772.48,
+      "ground": 47.869,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_171236402",
+          "y": 48.151
+        },
+        {
+          "roadId": "road_osm_541950744",
+          "y": 48.151
+        },
+        {
+          "roadId": "road_osm_1053712658",
+          "y": 48.151
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881196005",
+      "x": 998.49,
+      "z": 800.78,
+      "ground": 22.911,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_375279945",
+          "y": 23.14
+        },
+        {
+          "roadId": "road_osm_541950713",
+          "y": 23.14
+        },
+        {
+          "roadId": "road_osm_541951068",
+          "y": 23.14
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_5240016227",
+      "x": 1048.29,
+      "z": 840.99,
+      "ground": 27.552,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_375279946",
+          "y": 27.91
+        },
+        {
+          "roadId": "road_osm_541951069",
+          "y": 27.91
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_10289522381",
+      "x": 1057.71,
+      "z": 842.59,
+      "ground": 28.444,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_375279946",
+          "y": 29.03
+        },
+        {
+          "roadId": "road_osm_1125189754",
+          "y": 29.03
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881229228",
+      "x": 1074.07,
+      "z": 844.88,
+      "ground": 30.451,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_375279946",
+          "y": 30.97
+        },
+        {
+          "roadId": "road_osm_1008289834",
+          "y": 30.97
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_10289522384",
+      "x": 1086.13,
+      "z": 846.67,
+      "ground": 31.851,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_375279946",
+          "y": 32.3
+        },
+        {
+          "roadId": "road_osm_1125189754",
+          "y": 32.3
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_8785694286",
+      "x": 1100.8,
+      "z": 848.74,
+      "ground": 32.984,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_375279946",
+          "y": 33.29
+        },
+        {
+          "roadId": "road_osm_949082605",
+          "y": 33.29
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_1947966411",
+      "x": 1523.6,
+      "z": 716.66,
+      "ground": 46.908,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_541943801",
+          "y": 47.039
+        },
+        {
+          "roadId": "road_osm_1053712657",
+          "y": 47.039
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_5239960341",
+      "x": 1525.24,
+      "z": 714.16,
+      "ground": 47.009,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_541943801",
+          "y": 47.339
+        },
+        {
+          "roadId": "road_osm_541950745",
+          "y": 47.339
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_5240013384",
+      "x": 1650.25,
+      "z": 682.36,
+      "ground": 44.351,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_541943812",
+          "y": 44.6
+        },
+        {
+          "roadId": "road_osm_541950742",
+          "y": 44.6
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_9298406330",
+      "x": 1672.77,
+      "z": 682.93,
+      "ground": 44.069,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_541943812",
+          "y": 44.345
+        },
+        {
+          "roadId": "road_osm_1007914657",
+          "y": 44.345
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_10289617327",
+      "x": 1721.44,
+      "z": 684.58,
+      "ground": 43.673,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_541943812",
+          "y": 43.92
+        },
+        {
+          "roadId": "road_osm_1125197500",
+          "y": 43.92
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_5240013377",
+      "x": 1728.7,
+      "z": 684.83,
+      "ground": 43.658,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_541943812",
+          "y": 43.901
+        },
+        {
+          "roadId": "road_osm_541950736",
+          "y": 43.901
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_5239960403",
+      "x": 1013.32,
+      "z": 815.87,
+      "ground": 22.819,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_541943834",
+          "y": 23.34
+        },
+        {
+          "roadId": "road_osm_541950713",
+          "y": 23.34
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_5239960404",
+      "x": 1023.84,
+      "z": 826.4,
+      "ground": 23.768,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_541943834",
+          "y": 24.55
+        },
+        {
+          "roadId": "road_osm_541950713",
+          "y": 24.55
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_881267139",
+      "x": 1036.86,
+      "z": 835.53,
+      "ground": 25.871,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_541943836",
+          "y": 26.42
+        },
+        {
+          "roadId": "road_osm_541950713",
+          "y": 26.42
+        },
+        {
+          "roadId": "road_osm_541951069",
+          "y": 26.42
+        }
+      ]
+    },
+    {
+      "id": "jct_osm_5240013381",
+      "x": 1563.26,
+      "z": 681.39,
+      "ground": 48.469,
+      "spread": 0,
+      "heights": [
+        {
+          "roadId": "road_osm_541950739",
+          "y": 48.751
+        },
+        {
+          "roadId": "road_osm_541950745",
+          "y": 48.751
+        }
+      ]
+    }
+  ],
+  "crossStreets": [
+    {
+      "id": "road_osm_76225289",
+      "label": "Calle 6",
+      "width": 8,
+      "maxGradeNearJunction": 0.124
+    },
+    {
+      "id": "road_osm_541943827",
+      "label": "Calle 6",
+      "width": 8,
+      "maxGradeNearJunction": 0.167
+    },
+    {
+      "id": "road_osm_76225430",
+      "label": "Calle 5",
+      "width": 8,
+      "maxGradeNearJunction": 0.104
+    },
+    {
+      "id": "road_osm_76460046",
+      "label": "Calle 5",
+      "width": 8,
+      "maxGradeNearJunction": 0.243
+    },
+    {
+      "id": "road_osm_76459816",
+      "label": "Calle 4 Bis",
+      "width": 8,
+      "maxGradeNearJunction": 0.147
+    },
+    {
+      "id": "road_osm_76460655",
+      "label": "Calle 4",
+      "width": 7,
+      "maxGradeNearJunction": 0.269
+    },
+    {
+      "id": "road_osm_541943819",
+      "label": null,
+      "width": 8,
+      "maxGradeNearJunction": 0.203
+    },
+    {
+      "id": "road_osm_76460921",
+      "label": "Calle 3 Bis",
+      "width": 8,
+      "maxGradeNearJunction": 0.134
+    },
+    {
+      "id": "road_osm_76460995",
+      "label": "Calle 1",
+      "width": 8,
+      "maxGradeNearJunction": 0.091
+    },
+    {
+      "id": "road_osm_76461094",
+      "label": "Carrera 13",
+      "width": 7,
+      "maxGradeNearJunction": 0.176
+    },
+    {
+      "id": "road_osm_76461942",
+      "label": "Calle 2",
+      "width": 8,
+      "maxGradeNearJunction": 0.077
+    },
+    {
+      "id": "road_osm_150802115",
+      "label": "Calle 3",
+      "width": 7,
+      "maxGradeNearJunction": 0.247
+    },
+    {
+      "id": "road_osm_1125195859",
+      "label": "Avenida Circunvalar",
+      "width": 10,
+      "maxGradeNearJunction": 0.213
+    },
+    {
+      "id": "road_osm_1125195860",
+      "label": "Avenida Juan B. Gutiérrez",
+      "width": 10.5,
+      "maxGradeNearJunction": 0.06
+    },
+    {
+      "id": "road_osm_1053712659",
+      "label": "Vía Acceso clinica Comfamiliar",
+      "width": 5,
+      "maxGradeNearJunction": 0.094
+    },
+    {
+      "id": "road_osm_1053712658",
+      "label": null,
+      "width": 5,
+      "maxGradeNearJunction": 0.005
+    },
+    {
+      "id": "road_osm_375279945",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "maxGradeNearJunction": 0.035
+    },
+    {
+      "id": "road_osm_541951068",
+      "label": "Calle 8",
+      "width": 8,
+      "maxGradeNearJunction": 0.033
+    },
+    {
+      "id": "road_osm_1125189754",
+      "label": null,
+      "width": 5,
+      "maxGradeNearJunction": 0.168
+    },
+    {
+      "id": "road_osm_1008289834",
+      "label": "Calle 7",
+      "width": 8,
+      "maxGradeNearJunction": 0.112
+    },
+    {
+      "id": "road_osm_949082605",
+      "label": null,
+      "width": 8,
+      "maxGradeNearJunction": 0.133
+    },
+    {
+      "id": "road_osm_1053712657",
+      "label": null,
+      "width": 5,
+      "maxGradeNearJunction": 0.171
+    },
+    {
+      "id": "road_osm_1007914657",
+      "label": null,
+      "width": 5,
+      "maxGradeNearJunction": 0.072
+    },
+    {
+      "id": "road_osm_1125197500",
+      "label": null,
+      "width": 5,
+      "maxGradeNearJunction": 0.017
+    },
+    {
+      "id": "road_osm_541950736",
+      "label": "Avenida Circunvalar",
+      "width": 7,
+      "maxGradeNearJunction": 0.063
+    },
+    {
+      "id": "road_osm_541943834",
+      "label": "Calle 8",
+      "width": 8,
+      "maxGradeNearJunction": 0.354
+    },
+    {
+      "id": "road_osm_541943836",
+      "label": "Calle 8",
+      "width": 8,
+      "maxGradeNearJunction": 0.15
+    }
+  ],
+  "invasions": [
+    {
+      "roadId": "road_osm_76225507",
+      "label": "Carrera 16",
+      "buildingId": "bld_osm_w949082611",
+      "building": null,
+      "clearance": -2.406
+    },
+    {
+      "roadId": "road_osm_76460655",
+      "label": "Calle 4",
+      "buildingId": "bld_osm_w806206870",
+      "building": null,
+      "clearance": -0.601
+    },
+    {
+      "roadId": "road_osm_76462192",
+      "label": "Calle 3A",
+      "buildingId": "bld_osm_w806206986",
+      "building": null,
+      "clearance": -1.544
+    },
+    {
+      "roadId": "road_osm_76462192",
+      "label": "Calle 3A",
+      "buildingId": "bld_osm_w1572369217",
+      "building": null,
+      "clearance": -2.435
+    },
+    {
+      "roadId": "road_osm_76462192",
+      "label": "Calle 3A",
+      "buildingId": "bld_osm_w1572369218",
+      "building": null,
+      "clearance": -1.854
+    },
+    {
+      "roadId": "road_osm_76462192",
+      "label": "Calle 3A",
+      "buildingId": "bld_osm_w1575019298",
+      "building": null,
+      "clearance": -0.431
+    },
+    {
+      "roadId": "road_osm_76462505",
+      "label": "Calle 7",
+      "buildingId": "bld_osm_w806203901",
+      "building": null,
+      "clearance": -0.902
+    },
+    {
+      "roadId": "road_osm_76462505",
+      "label": "Calle 7",
+      "buildingId": "bld_osm_w806203902",
+      "building": null,
+      "clearance": -0.803
+    },
+    {
+      "roadId": "road_osm_76462505",
+      "label": "Calle 7",
+      "buildingId": "bld_osm_w806203905",
+      "building": null,
+      "clearance": -0.71
+    },
+    {
+      "roadId": "road_osm_76462505",
+      "label": "Calle 7",
+      "buildingId": "bld_osm_w806203913",
+      "building": null,
+      "clearance": -1.412
+    },
+    {
+      "roadId": "road_osm_76462505",
+      "label": "Calle 7",
+      "buildingId": "bld_osm_w806203929",
+      "building": null,
+      "clearance": -0.383
+    },
+    {
+      "roadId": "road_osm_76462505",
+      "label": "Calle 7",
+      "buildingId": "bld_osm_w806203999",
+      "building": null,
+      "clearance": -1.566
+    },
+    {
+      "roadId": "road_osm_76462505",
+      "label": "Calle 7",
+      "buildingId": "bld_osm_w806204074",
+      "building": null,
+      "clearance": -1.101
+    },
+    {
+      "roadId": "road_osm_76462505",
+      "label": "Calle 7",
+      "buildingId": "bld_osm_w1577089595",
+      "building": null,
+      "clearance": -0.371
+    },
+    {
+      "roadId": "road_osm_184332175",
+      "label": "Vía Acceso clinica Comfamiliar",
+      "buildingId": "bld_osm_w1321968722",
+      "building": "Urgencias Clinica Comfamiliar",
+      "clearance": -2.5
+    },
+    {
+      "roadId": "road_osm_541943790",
+      "label": "Vía Acceso clinica Comfamiliar",
+      "buildingId": "bld_osm_w1321968722",
+      "building": "Urgencias Clinica Comfamiliar",
+      "clearance": -2.5
+    },
+    {
+      "roadId": "road_osm_541943824",
+      "label": "Calle 8",
+      "buildingId": "bld_osm_w949082611",
+      "building": null,
+      "clearance": -2.406
+    },
+    {
+      "roadId": "road_osm_541943824",
+      "label": "Calle 8",
+      "buildingId": "bld_osm_w1569885515",
+      "building": null,
+      "clearance": -0.011
+    },
+    {
+      "roadId": "road_osm_541943836",
+      "label": "Calle 8",
+      "buildingId": "bld_osm_w949082609",
+      "building": null,
+      "clearance": -1.581
+    },
+    {
+      "roadId": "road_osm_542611455",
+      "label": null,
+      "buildingId": "bld_osm_w1151968206",
+      "building": null,
+      "clearance": -2.24
+    },
+    {
+      "roadId": "road_osm_542611466",
+      "label": "Calle 3 Bis",
+      "buildingId": "bld_osm_w806206917",
+      "building": null,
+      "clearance": -0.84
+    },
+    {
+      "roadId": "road_osm_542611466",
+      "label": "Calle 3 Bis",
+      "buildingId": "bld_osm_w806206918",
+      "building": null,
+      "clearance": -0.287
+    },
+    {
+      "roadId": "road_osm_542611466",
+      "label": "Calle 3 Bis",
+      "buildingId": "bld_osm_w806206957",
+      "building": null,
+      "clearance": -0.31
+    },
+    {
+      "roadId": "road_osm_542611466",
+      "label": "Calle 3 Bis",
+      "buildingId": "bld_osm_w806207018",
+      "building": null,
+      "clearance": -0.82
+    },
+    {
+      "roadId": "road_osm_542611466",
+      "label": "Calle 3 Bis",
+      "buildingId": "bld_osm_w806207019",
+      "building": null,
+      "clearance": -1.338
+    },
+    {
+      "roadId": "road_osm_542611466",
+      "label": "Calle 3 Bis",
+      "buildingId": "bld_osm_w1575024678",
+      "building": null,
+      "clearance": -0.242
+    },
+    {
+      "roadId": "road_osm_542611491",
+      "label": "Carrera 12 Bis",
+      "buildingId": "bld_osm_w806203813",
+      "building": null,
+      "clearance": -0.246
+    },
+    {
+      "roadId": "road_osm_638849410",
+      "label": "Carrera 14",
+      "buildingId": "bld_osm_w806203886",
+      "building": null,
+      "clearance": -1.545
+    },
+    {
+      "roadId": "road_osm_638849410",
+      "label": "Carrera 14",
+      "buildingId": "bld_osm_w806203888",
+      "building": null,
+      "clearance": -0.942
+    },
+    {
+      "roadId": "road_osm_769688544",
+      "label": "Calle 4 Bis",
+      "buildingId": "bld_osm_w1575472987",
+      "building": null,
+      "clearance": -1.975
+    },
+    {
+      "roadId": "road_osm_769688544",
+      "label": "Calle 4 Bis",
+      "buildingId": "bld_osm_w1575472990",
+      "building": null,
+      "clearance": -2.318
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206514",
+      "building": null,
+      "clearance": -0.552
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206515",
+      "building": null,
+      "clearance": -0.249
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206535",
+      "building": null,
+      "clearance": -0.203
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206536",
+      "building": null,
+      "clearance": -0.311
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206539",
+      "building": null,
+      "clearance": -0.095
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206542",
+      "building": null,
+      "clearance": -0.234
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206543",
+      "building": null,
+      "clearance": -0.364
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206544",
+      "building": null,
+      "clearance": -0.639
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206545",
+      "building": null,
+      "clearance": -0.779
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206551",
+      "building": null,
+      "clearance": -0.473
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206552",
+      "building": null,
+      "clearance": -0.156
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206553",
+      "building": null,
+      "clearance": -0.391
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206555",
+      "building": null,
+      "clearance": -0.779
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206557",
+      "building": null,
+      "clearance": -0.519
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206558",
+      "building": null,
+      "clearance": -0.74
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206919",
+      "building": null,
+      "clearance": -1.002
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206920",
+      "building": null,
+      "clearance": -0.918
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206922",
+      "building": null,
+      "clearance": -0.745
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206923",
+      "building": null,
+      "clearance": -0.698
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206970",
+      "building": null,
+      "clearance": -0.635
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806206988",
+      "building": null,
+      "clearance": -1.118
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806207001",
+      "building": null,
+      "clearance": -0.796
+    },
+    {
+      "roadId": "road_osm_784032684",
+      "label": "Carrera 12A",
+      "buildingId": "bld_osm_w806207002",
+      "building": null,
+      "clearance": -0.865
+    },
+    {
+      "roadId": "road_osm_1008277612",
+      "label": null,
+      "buildingId": "bld_osm_w131705685",
+      "building": "Parque Árboleda Centro Comercial",
+      "clearance": -2.5
+    },
+    {
+      "roadId": "road_osm_1008289837",
+      "label": null,
+      "buildingId": "bld_osm_w1575472987",
+      "building": null,
+      "clearance": -1.086
+    },
+    {
+      "roadId": "road_osm_1008289837",
+      "label": null,
+      "buildingId": "bld_osm_w1575472988",
+      "building": null,
+      "clearance": -1.363
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203781",
+      "building": null,
+      "clearance": -3.189
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203785",
+      "building": null,
+      "clearance": -2.95
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203810",
+      "building": null,
+      "clearance": -3.055
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203825",
+      "building": null,
+      "clearance": -0.335
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203826",
+      "building": null,
+      "clearance": -2.536
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203833",
+      "building": null,
+      "clearance": -2.508
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203834",
+      "building": null,
+      "clearance": -1.796
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203907",
+      "building": null,
+      "clearance": -0.174
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203948",
+      "building": null,
+      "clearance": -2.238
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203959",
+      "building": null,
+      "clearance": -2.013
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203960",
+      "building": null,
+      "clearance": -1.882
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203994",
+      "building": null,
+      "clearance": -2.376
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806203995",
+      "building": null,
+      "clearance": -2.132
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806204010",
+      "building": null,
+      "clearance": -2.802
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806204011",
+      "building": null,
+      "clearance": -2.736
+    },
+    {
+      "roadId": "road_osm_1020304761",
+      "label": "Calle 6",
+      "buildingId": "bld_osm_w806204012",
+      "building": null,
+      "clearance": -2.595
+    },
+    {
+      "roadId": "road_osm_1066484603",
+      "label": "Calle 5",
+      "buildingId": "bld_osm_w806206533",
+      "building": null,
+      "clearance": -0.808
+    },
+    {
+      "roadId": "road_osm_1066484603",
+      "label": "Calle 5",
+      "buildingId": "bld_osm_w806206547",
+      "building": null,
+      "clearance": -0.14
+    },
+    {
+      "roadId": "road_osm_1066484603",
+      "label": "Calle 5",
+      "buildingId": "bld_osm_w806206556",
+      "building": null,
+      "clearance": -0.855
+    },
+    {
+      "roadId": "road_osm_1066484603",
+      "label": "Calle 5",
+      "buildingId": "bld_osm_w806206561",
+      "building": null,
+      "clearance": -0.14
+    },
+    {
+      "roadId": "road_osm_1066484603",
+      "label": "Calle 5",
+      "buildingId": "bld_osm_w806206579",
+      "building": null,
+      "clearance": -0.773
+    },
+    {
+      "roadId": "road_osm_1066484603",
+      "label": "Calle 5",
+      "buildingId": "bld_osm_w806206582",
+      "building": null,
+      "clearance": -0.9
+    },
+    {
+      "roadId": "road_osm_1066484603",
+      "label": "Calle 5",
+      "buildingId": "bld_osm_w806206585",
+      "building": null,
+      "clearance": -1.069
+    },
+    {
+      "roadId": "road_osm_1066484603",
+      "label": "Calle 5",
+      "buildingId": "bld_osm_w806206586",
+      "building": null,
+      "clearance": -0.968
+    },
+    {
+      "roadId": "road_osm_1066484603",
+      "label": "Calle 5",
+      "buildingId": "bld_osm_w806206588",
+      "building": null,
+      "clearance": -1.007
+    },
+    {
+      "roadId": "road_osm_1125189754",
+      "label": null,
+      "buildingId": "bld_osm_w949082610",
+      "building": "Club del Comercio",
+      "clearance": -1.09
+    },
+    {
+      "roadId": "road_osm_1125197500",
+      "label": null,
+      "buildingId": "bld_osm_w1151968210",
+      "building": null,
+      "clearance": -2.499
+    },
+    {
+      "roadId": "road_osm_1513884766",
+      "label": null,
+      "buildingId": "bld_osm_w131705685",
+      "building": "Parque Árboleda Centro Comercial",
+      "clearance": -2.479
+    },
+    {
+      "roadId": "road_osm_1571866981",
+      "label": "Carrera 12 Bis",
+      "buildingId": "bld_osm_w806206585",
+      "building": null,
+      "clearance": -0.404
+    },
+    {
+      "roadId": "road_osm_1571866981",
+      "label": "Carrera 12 Bis",
+      "buildingId": "bld_osm_w806206587",
+      "building": null,
+      "clearance": -0.651
+    },
+    {
+      "roadId": "road_osm_1575084813",
+      "label": null,
+      "buildingId": "bld_osm_w806203841",
+      "building": null,
+      "clearance": -0.487
+    }
+  ],
+  "accesses": [
+    {
+      "roadId": "road_osm_1008277612",
+      "buildingId": "bld_osm_w131705685",
+      "endY": 26.65,
+      "buildingFloorY": 26.647,
+      "maxGrade5m": 0.048,
+      "fedBy": {
+        "roadId": "road_osm_286339311",
+        "label": "Calle 5",
+        "maxGrade5m": 0.211
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "road_osm_541950713",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_541950713_0_0",
+          "x": 998.49,
+          "z": 800.78,
+          "raw": 22.191,
+          "ground": 22.911,
+          "road": 23.14,
+          "wheel": 23.14
+        },
+        {
+          "id": "node_541950713_0_1",
+          "x": 1013.32,
+          "z": 815.87,
+          "raw": 21.496,
+          "ground": 22.819,
+          "road": 23.34,
+          "wheel": 23.34
+        },
+        {
+          "id": "node_541950713_0_2",
+          "x": 1023.84,
+          "z": 826.4,
+          "raw": 22.797,
+          "ground": 23.768,
+          "road": 24.55,
+          "wheel": 24.55
+        },
+        {
+          "id": "node_541950713_0_3",
+          "x": 1036.86,
+          "z": 835.53,
+          "raw": 25.735,
+          "ground": 25.871,
+          "road": 26.42,
+          "wheel": 26.42
+        }
+      ]
+    },
+    {
+      "id": "road_osm_541951069",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_541951069_0_0",
+          "x": 1036.86,
+          "z": 835.53,
+          "raw": 25.735,
+          "ground": 25.871,
+          "road": 26.42,
+          "wheel": 26.42
+        },
+        {
+          "id": "node_541951069_0_1",
+          "x": 1048.29,
+          "z": 840.99,
+          "raw": 28.627,
+          "ground": 27.552,
+          "road": 27.91,
+          "wheel": 27.91
+        }
+      ]
+    },
+    {
+      "id": "road_osm_375279946",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_375279946_0_0",
+          "x": 1048.29,
+          "z": 840.99,
+          "raw": 28.627,
+          "ground": 27.552,
+          "road": 27.91,
+          "wheel": 27.91
+        },
+        {
+          "id": "node_375279946_0_1",
+          "x": 1057.71,
+          "z": 842.59,
+          "raw": 30.297,
+          "ground": 28.444,
+          "road": 29.03,
+          "wheel": 29.03
+        },
+        {
+          "id": "node_375279946_0_2",
+          "x": 1074.07,
+          "z": 844.88,
+          "raw": 32.979,
+          "ground": 30.451,
+          "road": 30.97,
+          "wheel": 31.005
+        },
+        {
+          "id": "node_375279946_0_3",
+          "x": 1086.13,
+          "z": 846.67,
+          "raw": 34.6,
+          "ground": 31.851,
+          "road": 32.3,
+          "wheel": 32.335
+        },
+        {
+          "id": "node_375279946_0_4",
+          "x": 1100.8,
+          "z": 848.74,
+          "raw": 35.633,
+          "ground": 32.984,
+          "road": 33.29,
+          "wheel": 33.29
+        },
+        {
+          "id": "node_375279946_0_5",
+          "x": 1151.29,
+          "z": 854.3,
+          "raw": 30.66,
+          "ground": 31.15,
+          "road": 31.5,
+          "wheel": 31.5
+        },
+        {
+          "id": "node_375279946_0_6",
+          "x": 1152.13,
+          "z": 854.4,
+          "raw": 30.577,
+          "ground": 31.071,
+          "road": 31.43,
+          "wheel": 31.43
+        },
+        {
+          "id": "node_375279946_0_7",
+          "x": 1156.8,
+          "z": 854.98,
+          "raw": 30.166,
+          "ground": 30.712,
+          "road": 31.06,
+          "wheel": 31.06
+        }
+      ]
+    },
+    {
+      "id": "road_osm_375279947",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_375279947_0_0",
+          "x": 1156.8,
+          "z": 854.98,
+          "raw": 30.166,
+          "ground": 30.712,
+          "road": 31.06,
+          "wheel": 31.06
+        },
+        {
+          "id": "node_375279947_0_1",
+          "x": 1195.24,
+          "z": 859.1,
+          "raw": 26.893,
+          "ground": 27.851,
+          "road": 28.06,
+          "wheel": 28.06
+        },
+        {
+          "id": "node_375279947_0_2",
+          "x": 1241.8,
+          "z": 864.11,
+          "raw": 29.808,
+          "ground": 31.225,
+          "road": 31.68,
+          "wheel": 31.68
+        },
+        {
+          "id": "node_375279947_0_3",
+          "x": 1249.27,
+          "z": 864.51,
+          "raw": 30.974,
+          "ground": 31.999,
+          "road": 32.57,
+          "wheel": 32.57
+        }
+      ]
+    },
+    {
+      "id": "road_osm_375279948",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_375279948_0_0",
+          "x": 1249.27,
+          "z": 864.51,
+          "raw": 30.974,
+          "ground": 31.999,
+          "road": 32.57,
+          "wheel": 32.57
+        },
+        {
+          "id": "node_375279948_0_1",
+          "x": 1252.23,
+          "z": 865.02,
+          "raw": 31.484,
+          "ground": 32.324,
+          "road": 32.93,
+          "wheel": 32.93
+        },
+        {
+          "id": "node_375279948_0_2",
+          "x": 1324.94,
+          "z": 873.84,
+          "raw": 46.091,
+          "ground": 41.113,
+          "road": 41.5,
+          "wheel": 41.5
+        }
+      ]
+    },
+    {
+      "id": "road_osm_151768340",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_151768340_0_0",
+          "x": 1324.94,
+          "z": 873.84,
+          "raw": 46.091,
+          "ground": 41.113,
+          "road": 41.5,
+          "wheel": 41.5
+        },
+        {
+          "id": "node_151768340_0_1",
+          "x": 1365.22,
+          "z": 873.54,
+          "raw": 45.585,
+          "ground": 42.765,
+          "road": 43.03,
+          "wheel": 43.065
+        },
+        {
+          "id": "node_151768340_0_2",
+          "x": 1375.89,
+          "z": 874.73,
+          "raw": 42.497,
+          "ground": 42.423,
+          "road": 42.74,
+          "wheel": 42.74
+        },
+        {
+          "id": "node_151768340_0_3",
+          "x": 1393.39,
+          "z": 876.68,
+          "raw": 41.314,
+          "ground": 41.897,
+          "road": 42.1,
+          "wheel": 42.1
+        }
+      ]
+    },
+    {
+      "id": "road_osm_541943811",
+      "label": "Avenida Circunvalar",
+      "width": 7,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_541943811_0_0",
+          "x": 1393.39,
+          "z": 876.68,
+          "raw": 41.314,
+          "ground": 41.897,
+          "road": 42.1,
+          "wheel": 42.1
+        },
+        {
+          "id": "node_541943811_0_1",
+          "x": 1416.05,
+          "z": 853.88,
+          "raw": 41.679,
+          "ground": 42.673,
+          "road": 42.909,
+          "wheel": 42.909
+        }
+      ]
+    },
+    {
+      "id": "road_osm_541950712",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_541950712_0_0",
+          "x": 1416.05,
+          "z": 853.88,
+          "raw": 41.679,
+          "ground": 42.673,
+          "road": 42.909,
+          "wheel": 42.909
+        },
+        {
+          "id": "node_541950712_0_1",
+          "x": 1455.8,
+          "z": 808.12,
+          "raw": 44.25,
+          "ground": 44.865,
+          "road": 45.047,
+          "wheel": 45.047
+        }
+      ]
+    },
+    {
+      "id": "road_osm_171236402",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_171236402_0_0",
+          "x": 1455.8,
+          "z": 808.12,
+          "raw": 44.25,
+          "ground": 44.865,
+          "road": 45.047,
+          "wheel": 45.047
+        },
+        {
+          "id": "node_171236402_0_1",
+          "x": 1464.75,
+          "z": 796.59,
+          "raw": 45.427,
+          "ground": 45.793,
+          "road": 46.223,
+          "wheel": 46.258
+        },
+        {
+          "id": "node_171236402_0_2",
+          "x": 1480.97,
+          "z": 774.33,
+          "raw": 47.731,
+          "ground": 47.824,
+          "road": 48.102,
+          "wheel": 48.102
+        },
+        {
+          "id": "node_171236402_0_3",
+          "x": 1482.31,
+          "z": 772.48,
+          "raw": 47.796,
+          "ground": 47.869,
+          "road": 48.151,
+          "wheel": 48.151
+        }
+      ]
+    },
+    {
+      "id": "road_osm_541950744",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_541950744_0_0",
+          "x": 1482.31,
+          "z": 772.48,
+          "raw": 47.796,
+          "ground": 47.869,
+          "road": 48.151,
+          "wheel": 48.151
+        },
+        {
+          "id": "node_541950744_0_1",
+          "x": 1483.98,
+          "z": 770.27,
+          "raw": 47.858,
+          "ground": 47.89,
+          "road": 48.152,
+          "wheel": 48.152
+        },
+        {
+          "id": "node_541950744_0_2",
+          "x": 1493.38,
+          "z": 757.87,
+          "raw": 47.59,
+          "ground": 47.671,
+          "road": 47.959,
+          "wheel": 47.959
+        },
+        {
+          "id": "node_541950744_0_3",
+          "x": 1511.06,
+          "z": 734.54,
+          "raw": 45.808,
+          "ground": 46.483,
+          "road": 46.655,
+          "wheel": 46.655
+        }
+      ]
+    },
+    {
+      "id": "road_osm_541943801",
+      "label": "Avenida Circunvalar",
+      "width": 7,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_541943801_0_0",
+          "x": 1511.06,
+          "z": 734.54,
+          "raw": 45.808,
+          "ground": 46.483,
+          "road": 46.655,
+          "wheel": 46.655
+        },
+        {
+          "id": "node_541943801_0_1",
+          "x": 1523.6,
+          "z": 716.66,
+          "raw": 46.223,
+          "ground": 46.908,
+          "road": 47.039,
+          "wheel": 47.039
+        },
+        {
+          "id": "node_541943801_0_2",
+          "x": 1525.24,
+          "z": 714.16,
+          "raw": 46.272,
+          "ground": 47.009,
+          "road": 47.339,
+          "wheel": 47.339
+        }
+      ]
+    },
+    {
+      "id": "road_osm_541950745",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_541950745_0_0",
+          "x": 1525.24,
+          "z": 714.16,
+          "raw": 46.272,
+          "ground": 47.009,
+          "road": 47.339,
+          "wheel": 47.339
+        },
+        {
+          "id": "node_541950745_0_1",
+          "x": 1533.16,
+          "z": 703.06,
+          "raw": 46.244,
+          "ground": 47.155,
+          "road": 47.396,
+          "wheel": 47.431
+        },
+        {
+          "id": "node_541950745_0_2",
+          "x": 1536.69,
+          "z": 700.18,
+          "raw": 46.43,
+          "ground": 47.263,
+          "road": 47.48,
+          "wheel": 47.48
+        },
+        {
+          "id": "node_541950745_0_3",
+          "x": 1541.85,
+          "z": 695.97,
+          "raw": 46.703,
+          "ground": 47.451,
+          "road": 47.669,
+          "wheel": 47.704
+        },
+        {
+          "id": "node_541950745_0_4",
+          "x": 1544.03,
+          "z": 694.19,
+          "raw": 46.818,
+          "ground": 47.527,
+          "road": 47.773,
+          "wheel": 47.808
+        },
+        {
+          "id": "node_541950745_0_5",
+          "x": 1563.26,
+          "z": 681.39,
+          "raw": 48.33,
+          "ground": 48.469,
+          "road": 48.751,
+          "wheel": 48.751
+        }
+      ]
+    },
+    {
+      "id": "road_osm_541950739",
+      "label": "Avenida Circunvalar",
+      "width": 7,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_541950739_0_0",
+          "x": 1563.26,
+          "z": 681.39,
+          "raw": 48.33,
+          "ground": 48.469,
+          "road": 48.751,
+          "wheel": 48.751
+        },
+        {
+          "id": "node_541950739_0_1",
+          "x": 1565.68,
+          "z": 680.09,
+          "raw": 48.431,
+          "ground": 48.482,
+          "road": 48.767,
+          "wheel": 48.767
+        }
+      ]
+    },
+    {
+      "id": "road_osm_541950742",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_541950742_0_0",
+          "x": 1565.68,
+          "z": 680.09,
+          "raw": 48.431,
+          "ground": 48.482,
+          "road": 48.767,
+          "wheel": 48.767
+        },
+        {
+          "id": "node_541950742_0_1",
+          "x": 1620.73,
+          "z": 681.57,
+          "raw": 44.414,
+          "ground": 44.839,
+          "road": 45.051,
+          "wheel": 45.086
+        },
+        {
+          "id": "node_541950742_0_2",
+          "x": 1634.26,
+          "z": 681.93,
+          "raw": 43.91,
+          "ground": 44.37,
+          "road": 44.618,
+          "wheel": 44.653
+        },
+        {
+          "id": "node_541950742_0_3",
+          "x": 1650.25,
+          "z": 682.36,
+          "raw": 43.96,
+          "ground": 44.351,
+          "road": 44.6,
+          "wheel": 44.6
+        }
+      ]
+    },
+    {
+      "id": "road_osm_541943812",
+      "label": "Avenida Circunvalar",
+      "width": 10.5,
+      "graded": true,
+      "nodes": [
+        {
+          "id": "node_541943812_0_0",
+          "x": 1650.25,
+          "z": 682.36,
+          "raw": 43.96,
+          "ground": 44.351,
+          "road": 44.6,
+          "wheel": 44.6
+        },
+        {
+          "id": "node_541943812_0_1",
+          "x": 1658.58,
+          "z": 682.45,
+          "raw": 44.024,
+          "ground": 44.343,
+          "road": 44.616,
+          "wheel": 44.616
+        },
+        {
+          "id": "node_541943812_0_2",
+          "x": 1672.77,
+          "z": 682.93,
+          "raw": 43.713,
+          "ground": 44.069,
+          "road": 44.345,
+          "wheel": 44.345
+        },
+        {
+          "id": "node_541943812_0_3",
+          "x": 1721.44,
+          "z": 684.58,
+          "raw": 43.627,
+          "ground": 43.673,
+          "road": 43.92,
+          "wheel": 43.92
+        },
+        {
+          "id": "node_541943812_0_4",
+          "x": 1728.7,
+          "z": 684.83,
+          "raw": 43.565,
+          "ground": 43.658,
+          "road": 43.901,
+          "wheel": 43.901
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "loadMs": 15889,
+    "meshMs": 516,
+    "corridorTriangles": 26620,
+    "meshVertices": 33869,
+    "surfaceQueryUs": 0.682
+  }
+}

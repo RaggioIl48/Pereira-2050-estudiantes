@@ -1,0 +1,133 @@
+{
+  "label": "antes",
+  "zone": "viaducto",
+  "query": "",
+  "capturedAt": "2026-11-16T23:25:59.741Z",
+  "server": "vite dev server (same protocol as tests/e2e/plaza-bolivar.spec.ts)",
+  "browser": "Chromium 130.0.6723.31",
+  "glArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu-rasterization",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync"
+  ],
+  "gpu": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "views": {
+    "01-overview": {
+      "position": [
+        735.15,
+        183.65,
+        35.07
+      ],
+      "target": [
+        905.15,
+        -26.35,
+        -264.93
+      ],
+      "fov": 45
+    },
+    "02-lateral": {
+      "position": [
+        692,
+        29,
+        -277
+      ],
+      "target": [
+        905.15,
+        -26.35,
+        -264.93
+      ],
+      "fov": 45
+    },
+    "03-pasarela": {
+      "position": [
+        894.5,
+        -0.05,
+        -267
+      ],
+      "target": [
+        969,
+        0,
+        -501
+      ],
+      "fov": 70
+    },
+    "04-acceso-pereira": {
+      "position": [
+        759,
+        32,
+        77
+      ],
+      "target": [
+        805,
+        -2,
+        28
+      ],
+      "fov": 45
+    },
+    "05-acceso-dosquebradas": {
+      "position": [
+        1043,
+        23,
+        -628
+      ],
+      "target": [
+        1009,
+        -2,
+        -566
+      ],
+      "fov": 45
+    },
+    "06-viaducto-oblicuo-benchmark": {
+      "position": [
+        735.15,
+        183.65,
+        35.07
+      ],
+      "target": [
+        905.15,
+        -26.35,
+        -264.93
+      ],
+      "fov": 45
+    }
+  },
+  "benchmark": {
+    "warmupSeconds": 10,
+    "runSeconds": 3,
+    "runs": [
+      {
+        "frames": 312,
+        "medianFrameMs": 2.9,
+        "p95FrameMs": 4
+      },
+      {
+        "frames": 303,
+        "medianFrameMs": 3,
+        "p95FrameMs": 4.6
+      },
+      {
+        "frames": 165,
+        "medianFrameMs": 3.4,
+        "p95FrameMs": 5.6
+      }
+    ],
+    "summary": {
+      "medianFrameMs": 3,
+      "p95FrameMs": 4.6,
+      "drawCalls": 142,
+      "triangles": 6087664,
+      "programs": 30,
+      "geometries": 305,
+      "textures": 29
+    },
+    "transferredMB": 44.89
+  },
+  "pageErrors": []
+}

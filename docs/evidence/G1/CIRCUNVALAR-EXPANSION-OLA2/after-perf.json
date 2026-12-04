@@ -1,0 +1,250 @@
+{
+  "capturedAt": "2026-12-03T00:38:19.744Z",
+  "mode": "after",
+  "url": "http://127.0.0.1:5302/?perf=1&modo=avanzado",
+  "server": "vite preview (production build, port 5302)",
+  "browser": "Chromium 130.0.6723.31",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timerQuery": true,
+    "devicePixelRatio": 1.5,
+    "drawingBuffer": [
+      1920,
+      1020
+    ]
+  },
+  "load": {
+    "worldReadyMs": 55337,
+    "cityCompleteMs": 56547
+  },
+  "capturedViews": [
+    {
+      "id": "01-parque-la-rebeca-cierre-norte",
+      "file": "01-parque-la-rebeca-cierre-norte.png",
+      "position": [
+        1532,
+        50.5,
+        704
+      ],
+      "target": [
+        1530,
+        48,
+        646
+      ],
+      "fov": 54
+    },
+    {
+      "id": "02-corredor-calle4-calle5-frente-este",
+      "file": "02-corredor-calle4-calle5-frente-este.png",
+      "position": [
+        1324,
+        48.2,
+        868
+      ],
+      "target": [
+        1338,
+        44.5,
+        795
+      ],
+      "fov": 54
+    },
+    {
+      "id": "03-circunvalar-frente-comfamiliar-nw",
+      "file": "03-circunvalar-frente-comfamiliar-nw.png",
+      "position": [
+        1502,
+        49.5,
+        748
+      ],
+      "target": [
+        1448,
+        44.5,
+        782
+      ],
+      "fov": 54
+    },
+    {
+      "id": "04-popular-modelo-calle3-cierre",
+      "file": "04-popular-modelo-calle3-cierre.png",
+      "position": [
+        1410,
+        56,
+        588
+      ],
+      "target": [
+        1445,
+        48,
+        675
+      ],
+      "fov": 54
+    },
+    {
+      "id": "05-manzana-calle4-esquina-torres",
+      "file": "05-manzana-calle4-esquina-torres.png",
+      "position": [
+        1416,
+        51,
+        770
+      ],
+      "target": [
+        1368,
+        47,
+        768
+      ],
+      "fov": 54
+    },
+    {
+      "id": "06-corredor-completo-aerea",
+      "file": "06-corredor-completo-aerea.png",
+      "position": [
+        1235,
+        175,
+        985
+      ],
+      "target": [
+        1475,
+        42,
+        735
+      ],
+      "fov": 50
+    }
+  ],
+  "views": {
+    "01-parque-la-rebeca-cierre-norte": {
+      "pose": {
+        "position": [
+          1532,
+          50.5,
+          704
+        ],
+        "target": [
+          1530,
+          48,
+          646
+        ],
+        "fov": 54
+      },
+      "frames": 292,
+      "fps": 41.7,
+      "frameMs": {
+        "n": 292,
+        "mean": 24,
+        "median": 17.4,
+        "p95": 73.9
+      },
+      "cpuMs": {
+        "n": 292,
+        "mean": 22.87,
+        "median": 16.2,
+        "p95": 73.1
+      },
+      "gpuMs": {
+        "n": 35,
+        "mean": 25.73,
+        "median": 23.37,
+        "p95": 47.58
+      },
+      "glInfo": {
+        "drawCalls": 616,
+        "triangles": 2421697,
+        "geometries": 1624,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1275.3
+    },
+    "02-corredor-calle4-calle5-frente-este": {
+      "pose": {
+        "position": [
+          1324,
+          48.2,
+          868
+        ],
+        "target": [
+          1338,
+          44.5,
+          795
+        ],
+        "fov": 54
+      },
+      "frames": 285,
+      "fps": 40.7,
+      "frameMs": {
+        "n": 285,
+        "mean": 24.58,
+        "median": 20.8,
+        "p95": 45.5
+      },
+      "cpuMs": {
+        "n": 285,
+        "mean": 23.38,
+        "median": 19.6,
+        "p95": 44.6
+      },
+      "gpuMs": {
+        "n": 40,
+        "mean": 27.47,
+        "median": 23.24,
+        "p95": 65.25
+      },
+      "glInfo": {
+        "drawCalls": 784,
+        "triangles": 2668533,
+        "geometries": 1624,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1276.8
+    },
+    "03-circunvalar-frente-comfamiliar-nw": {
+      "pose": {
+        "position": [
+          1502,
+          49.5,
+          748
+        ],
+        "target": [
+          1448,
+          44.5,
+          782
+        ],
+        "fov": 54
+      },
+      "frames": 221,
+      "fps": 31.5,
+      "frameMs": {
+        "n": 221,
+        "mean": 31.78,
+        "median": 32,
+        "p95": 38.1
+      },
+      "cpuMs": {
+        "n": 221,
+        "mean": 30.56,
+        "median": 30.8,
+        "p95": 37.1
+      },
+      "gpuMs": {
+        "n": 221,
+        "mean": 29.39,
+        "median": 28.68,
+        "p95": 35.06
+      },
+      "glInfo": {
+        "drawCalls": 2240,
+        "triangles": 4023630,
+        "geometries": 1624,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1281.1
+    }
+  },
+  "pageErrors": [],
+  "consoleErrors": []
+}

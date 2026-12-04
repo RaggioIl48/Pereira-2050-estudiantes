@@ -1,0 +1,414 @@
+[
+  {
+    "file": "docs/evidence/G1/PLAZA-SALTO/seleccion-bolivar/glb/ag-contract-25k.glb",
+    "bytes": 1056444,
+    "sha256": "8ab1891b8415d0428ae33be2d2fd4e94339bea7c654d87eca76f665bac41409c",
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "extensionsUsed": [],
+    "triangles": 24516,
+    "vertices": 28266,
+    "meshCount": 5,
+    "materials": [
+      {
+        "name": "Bronze_6e6046",
+        "baseColorFactor": [
+          0.8,
+          0.8,
+          0.8,
+          1
+        ],
+        "metallic": null,
+        "roughness": null,
+        "textures": []
+      },
+      {
+        "name": "Stone_b5b7bb",
+        "baseColorFactor": [
+          0.8,
+          0.8,
+          0.8,
+          1
+        ],
+        "metallic": null,
+        "roughness": null,
+        "textures": []
+      }
+    ],
+    "images": [],
+    "imageBytes": 0,
+    "bbox": {
+      "min": [
+        -3.805,
+        0,
+        -2.305
+      ],
+      "max": [
+        3.805,
+        7.315,
+        2.305
+      ],
+      "size": [
+        7.61,
+        7.315,
+        4.61
+      ]
+    },
+    "meshes": [
+      {
+        "node": "Antorcha_Llama",
+        "triangles": 2600,
+        "vertices": 4227,
+        "materials": [
+          "Bronze_6e6046"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Banderas_Escultoricas",
+        "triangles": 7400,
+        "vertices": 8930,
+        "materials": [
+          "Bronze_6e6046"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Bolivar_Desnudo",
+        "triangles": 6800,
+        "vertices": 6237,
+        "materials": [
+          "Bronze_6e6046"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Caballo",
+        "triangles": 7200,
+        "vertices": 7888,
+        "materials": [
+          "Bronze_6e6046"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Pedestal",
+        "triangles": 516,
+        "vertices": 984,
+        "materials": [
+          "Stone_b5b7bb"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "docs/evidence/G1/PLAZA-SALTO/seleccion-bolivar/glb/ag-contract-50k.glb",
+    "bytes": 1835976,
+    "sha256": "327cdda19590973fad35c0f19d6703fbb5dfc97be30f7f3f702b8a0fdb25c6ce",
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "extensionsUsed": [],
+    "triangles": 48513,
+    "vertices": 48126,
+    "meshCount": 5,
+    "materials": [
+      {
+        "name": "Bronze_6e6046",
+        "baseColorFactor": [
+          0.8,
+          0.8,
+          0.8,
+          1
+        ],
+        "metallic": null,
+        "roughness": null,
+        "textures": []
+      },
+      {
+        "name": "Stone_b5b7bb",
+        "baseColorFactor": [
+          0.8,
+          0.8,
+          0.8,
+          1
+        ],
+        "metallic": null,
+        "roughness": null,
+        "textures": []
+      }
+    ],
+    "images": [],
+    "imageBytes": 0,
+    "bbox": {
+      "min": [
+        -3.805,
+        0,
+        -2.305
+      ],
+      "max": [
+        3.805,
+        7.31,
+        2.305
+      ],
+      "size": [
+        7.61,
+        7.31,
+        4.61
+      ]
+    },
+    "meshes": [
+      {
+        "node": "Antorcha_Llama",
+        "triangles": 5200,
+        "vertices": 7824,
+        "materials": [
+          "Bronze_6e6046"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Banderas_Escultoricas",
+        "triangles": 14799,
+        "vertices": 16034,
+        "materials": [
+          "Bronze_6e6046"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Bolivar_Desnudo",
+        "triangles": 13599,
+        "vertices": 9929,
+        "materials": [
+          "Bronze_6e6046"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Caballo",
+        "triangles": 14399,
+        "vertices": 13355,
+        "materials": [
+          "Bronze_6e6046"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Pedestal",
+        "triangles": 516,
+        "vertices": 984,
+        "materials": [
+          "Stone_b5b7bb"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "docs/evidence/G1/PLAZA-SALTO/seleccion-bolivar/glb/ag-pbr-25k-1k.glb",
+    "bytes": 2199136,
+    "sha256": "4dfa61929ca728c7effd8189a21fa55a1004dae3d06c00557e50a3a7e15003c4",
+    "generator": "Khronos glTF Blender I/O v5.2.40",
+    "extensionsUsed": [],
+    "triangles": 24516,
+    "vertices": 29153,
+    "meshCount": 5,
+    "materials": [
+      {
+        "name": "Mat_Bronce_Envejecido",
+        "baseColorFactor": null,
+        "metallic": null,
+        "roughness": null,
+        "textures": [
+          "baseColorTexture",
+          "metallicRoughnessTexture",
+          "normalTexture",
+          "occlusionTexture"
+        ]
+      },
+      {
+        "name": "Mat_Pedestal_Granito",
+        "baseColorFactor": null,
+        "metallic": null,
+        "roughness": null,
+        "textures": [
+          "baseColorTexture",
+          "metallicRoughnessTexture",
+          "normalTexture",
+          "occlusionTexture"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "bronze_normal",
+        "mimeType": "image/jpeg",
+        "bytes": 54380,
+        "uri": null
+      },
+      {
+        "name": "bronze_orm",
+        "mimeType": "image/jpeg",
+        "bytes": 49596,
+        "uri": null
+      },
+      {
+        "name": "bronze_basecolor",
+        "mimeType": "image/jpeg",
+        "bytes": 35432,
+        "uri": null
+      },
+      {
+        "name": "granite_normal",
+        "mimeType": "image/jpeg",
+        "bytes": 57541,
+        "uri": null
+      },
+      {
+        "name": "granite_orm",
+        "mimeType": "image/jpeg",
+        "bytes": 39786,
+        "uri": null
+      },
+      {
+        "name": "granite_basecolor",
+        "mimeType": "image/jpeg",
+        "bytes": 70652,
+        "uri": null
+      }
+    ],
+    "imageBytes": 307387,
+    "bbox": {
+      "min": [
+        -3.805,
+        0,
+        -2.305
+      ],
+      "max": [
+        3.805,
+        7.315,
+        2.305
+      ],
+      "size": [
+        7.61,
+        7.315,
+        4.61
+      ]
+    },
+    "meshes": [
+      {
+        "node": "Antorcha_Llama",
+        "triangles": 2600,
+        "vertices": 4371,
+        "materials": [
+          "Mat_Bronce_Envejecido"
+        ],
+        "attributes": [
+          "COLOR_0",
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Banderas_Escultoricas",
+        "triangles": 7400,
+        "vertices": 9306,
+        "materials": [
+          "Mat_Bronce_Envejecido"
+        ],
+        "attributes": [
+          "COLOR_0",
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Bolivar_Desnudo",
+        "triangles": 6800,
+        "vertices": 6345,
+        "materials": [
+          "Mat_Bronce_Envejecido"
+        ],
+        "attributes": [
+          "COLOR_0",
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Caballo",
+        "triangles": 7200,
+        "vertices": 8147,
+        "materials": [
+          "Mat_Bronce_Envejecido"
+        ],
+        "attributes": [
+          "COLOR_0",
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ]
+      },
+      {
+        "node": "Pedestal",
+        "triangles": 516,
+        "vertices": 984,
+        "materials": [
+          "Mat_Pedestal_Granito"
+        ],
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ]
+      }
+    ]
+  }
+]

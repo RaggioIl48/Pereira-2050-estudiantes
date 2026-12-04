@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-11-26T15:23:21.875Z",
+  "heapMeasured": true,
+  "index": {
+    "buildMs": 167.9,
+    "sources": 38212,
+    "obstacles": 41655,
+    "cells": 31494,
+    "queries": 0,
+    "tested": 0,
+    "heapMb": 56,
+    "buildings": 38180
+  },
+  "updates": {
+    "reheightOneBuilding": {
+      "buildingsReplaced": 1,
+      "buildingsRemoved": 0,
+      "bridgesRebuilt": 0,
+      "ms": 5.587499999999636,
+      "wallMs": 5.66
+    },
+    "demolishOneBuilding": {
+      "buildingsReplaced": 0,
+      "buildingsRemoved": 1,
+      "bridgesRebuilt": 0,
+      "ms": 16.17529999999897,
+      "wallMs": 16.22
+    },
+    "roadEdit": {
+      "buildingsReplaced": 0,
+      "buildingsRemoved": 0,
+      "bridgesRebuilt": 178,
+      "ms": 9.188700000000608,
+      "wallMs": 9.2
+    },
+    "gone": true
+  },
+  "carPerFrame": {
+    "frames": 4910,
+    "usPerFrame": 85.8,
+    "obstacleQueriesPerFrame": 2,
+    "obstaclesTestedPerFrame": 136.4,
+    "drawnSectorsBuilt": 4
+  },
+  "walkerPerFrame": {
+    "frames": 17818,
+    "usPerFrame": 26,
+    "obstacleQueriesPerFrame": 1,
+    "obstaclesTestedPerFrame": 50.5,
+    "drawnSectorsBuilt": 4
+  },
+  "trafficHeight": {
+    "vehicles": 40,
+    "nearestSurfaceUsPerVehicle": 34.1,
+    "ownRoadUsPerVehicle": 7.2,
+    "msPerFrameOld": 1.365,
+    "msPerFrameNew": 0.289,
+    "check": true
+  },
+  "drawnPavement": {
+    "triangles": 2325941,
+    "sectorsBuilt": 4
+  },
+  "before": {
+    "walkWorldBuildMs": 68.5,
+    "walkWorldHeapMb": 18.4,
+    "carUsPerFrame": 77.8,
+    "frames": 4910,
+    "trafficUsPerVehicle": 53.9,
+    "trafficMsPerFrame40": 2.155,
+    "check": true
+  }
+}

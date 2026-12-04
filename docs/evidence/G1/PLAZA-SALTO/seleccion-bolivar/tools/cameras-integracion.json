@@ -1,0 +1,26 @@
+[
+  {
+    "name": "peatonal-perfil",
+    "position": [0.35, 6.65, -11.8],
+    "target": [-1.24, 8.4, 1.11],
+    "fov": 50
+  },
+  {
+    "name": "peatonal-tres-cuartos",
+    "position": [-12.3, 6.65, 9.7],
+    "target": [-1.24, 8.4, 1.11],
+    "fov": 50
+  },
+  {
+    "name": "aerea-monumento",
+    "position": [-3.5, 48, 4.5],
+    "target": [-1.24, 5, 1.11],
+    "fov": 45
+  },
+  {
+    "name": "07-plaza-oblicua-benchmark",
+    "position": [55, 95, 115],
+    "target": [-8, -2.5, -5],
+    "fov": 45
+  }
+]

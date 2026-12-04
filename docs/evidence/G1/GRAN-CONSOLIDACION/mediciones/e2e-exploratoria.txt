@@ -1,0 +1,40 @@
+
+Running 55 tests using 1 worker
+
+(node:37532) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:37532) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 arboleda-pinares.spec.cjs:6:31 ÔÇ║ Pinares frontage stays grounded, drivable and editable in a v3 round trip (3.2m)
+  ok 2 camera-clipping.spec.cjs:48:31 ÔÇ║ orbit keeps the camera outside Arboleda and Comfamiliar during drag and zoom (58.2s)
+  ok 3 camera-clipping.spec.cjs:89:31 ÔÇ║ switches views, keeps the pedestrian eye height and selects a building in edit mode (1.1m)
+  x  4 city-exploration.spec.cjs:3:31 ÔÇ║ pans 3D libre with WASD and keeps both landmarks in the walking scene (1.1m)
+(node:56692) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56692) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  5 city-improvements.spec.cjs:7:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ renders the enriched city and walks through Plaza de Bol├¡var without renderer errors (37.0s)
+(node:59452) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:59452) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  6 city-improvements.spec.cjs:38:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ imports, transforms, saves and reloads a self-contained Blender exterior (1.7m)
+(node:53164) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:53164) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  7 city-improvements.spec.cjs:90:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ rejects external model resources without changing the city (2.0m)
+(node:44860) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:44860) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+railing run {"startY":-16.364999771118164,"minY":-16.399999618530277,"contacts":21,"moved":12.701505604546643}
+  ok 8 collision-pilots.spec.cjs:3:31 ÔÇ║ solids survive hidden layers and sectors; the deck railing keeps a car on Complejo 1 (1.3m)
+  x  9 expanded-city.spec.cjs:57:31 ÔÇ║ the unified city shares saves across old URLs and preserves the legacy center archive (5.0m)
+(node:5620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:5620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 10 expanded-map-selector.spec.cjs:2:31 ÔÇ║ one complete city opens at the root with Mateca├▒a and no version selector (1.3m)
+  ok 11 g1-drag-regression.spec.cjs:27:33 ÔÇ║ Arrastrar un edificio seleccionado ÔÇ║ mueve el edificio solo en x y z, y un temblor no lo mueve (20.9s)
+  ok 12 g1-game-editing.spec.cjs:49:33 ÔÇ║ Pereira 3D ÔÇö G1-T16 Edici├│n tipo juego (ciudad real) ÔÇ║ colocar 3 edificios seguidos, rotaci├│n con R, demoler y capturas de evidencia (2.4m)

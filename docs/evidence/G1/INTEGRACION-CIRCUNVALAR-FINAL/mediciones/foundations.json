@@ -1,0 +1,779 @@
+{
+  "buildings": 742,
+  "changed": [
+    {
+      "id": "bld_osm_w806203944",
+      "label": null,
+      "floorBefore": 22.338,
+      "floorAfter": 24.928,
+      "delta": 2.59,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576373789",
+      "label": null,
+      "floorBefore": 44.095,
+      "floorAfter": 41.918,
+      "delta": -2.177,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206872",
+      "label": null,
+      "floorBefore": 46.121,
+      "floorAfter": 43.959,
+      "delta": -2.162,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806203943",
+      "label": null,
+      "floorBefore": 24.99,
+      "floorAfter": 27.002,
+      "delta": 2.012,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1574728295",
+      "label": null,
+      "floorBefore": 42.419,
+      "floorAfter": 40.57,
+      "delta": -1.849,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806203953",
+      "label": null,
+      "floorBefore": 23.913,
+      "floorAfter": 25.706,
+      "delta": 1.793,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806207009",
+      "label": null,
+      "floorBefore": 40.797,
+      "floorAfter": 39.044,
+      "delta": -1.753,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w949082610",
+      "label": "Club del Comercio",
+      "floorBefore": 34.413,
+      "floorAfter": 32.707,
+      "delta": -1.707,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206941",
+      "label": null,
+      "floorBefore": 39.889,
+      "floorAfter": 41.382,
+      "delta": 1.493,
+      "kindBefore": "flush",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576368471",
+      "label": null,
+      "floorBefore": 41.262,
+      "floorAfter": 39.818,
+      "delta": -1.443,
+      "kindBefore": "piles",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206892",
+      "label": null,
+      "floorBefore": 40.336,
+      "floorAfter": 41.63,
+      "delta": 1.294,
+      "kindBefore": "plinth",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1572405448",
+      "label": null,
+      "floorBefore": 35.226,
+      "floorAfter": 33.952,
+      "delta": -1.273,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576367440",
+      "label": null,
+      "floorBefore": 34.303,
+      "floorAfter": 35.573,
+      "delta": 1.271,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576367439",
+      "label": null,
+      "floorBefore": 34.636,
+      "floorAfter": 35.866,
+      "delta": 1.23,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576365672",
+      "label": null,
+      "floorBefore": 33.489,
+      "floorAfter": 34.568,
+      "delta": 1.079,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w806204073",
+      "label": null,
+      "floorBefore": 23.063,
+      "floorAfter": 24.12,
+      "delta": 1.056,
+      "kindBefore": "plinth",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206946",
+      "label": null,
+      "floorBefore": 43.248,
+      "floorAfter": 44.283,
+      "delta": 1.035,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576365675",
+      "label": null,
+      "floorBefore": 33.498,
+      "floorAfter": 34.505,
+      "delta": 1.006,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576365671",
+      "label": null,
+      "floorBefore": 33.352,
+      "floorAfter": 34.316,
+      "delta": 0.965,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w949082599",
+      "label": null,
+      "floorBefore": 34.847,
+      "floorAfter": 33.952,
+      "delta": -0.895,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576365673",
+      "label": null,
+      "floorBefore": 32.658,
+      "floorAfter": 33.445,
+      "delta": 0.787,
+      "kindBefore": "flush",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576365676",
+      "label": null,
+      "floorBefore": 33.135,
+      "floorAfter": 33.878,
+      "delta": 0.744,
+      "kindBefore": "flush",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w806206611",
+      "label": null,
+      "floorBefore": 33.596,
+      "floorAfter": 34.314,
+      "delta": 0.718,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806207022",
+      "label": null,
+      "floorBefore": 41.98,
+      "floorAfter": 42.687,
+      "delta": 0.707,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1572176956",
+      "label": null,
+      "floorBefore": 26.21,
+      "floorAfter": 26.915,
+      "delta": 0.705,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1572405449",
+      "label": null,
+      "floorBefore": 32.924,
+      "floorAfter": 32.246,
+      "delta": -0.677,
+      "kindBefore": "plinth",
+      "kindAfter": "flush"
+    },
+    {
+      "id": "bld_osm_w806206903",
+      "label": null,
+      "floorBefore": 38.366,
+      "floorAfter": 37.711,
+      "delta": -0.655,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806203900",
+      "label": null,
+      "floorBefore": 32.401,
+      "floorAfter": 31.757,
+      "delta": -0.644,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576121830",
+      "label": null,
+      "floorBefore": 30.217,
+      "floorAfter": 30.851,
+      "delta": 0.635,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576372355",
+      "label": null,
+      "floorBefore": 40.428,
+      "floorAfter": 39.796,
+      "delta": -0.633,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206873",
+      "label": null,
+      "floorBefore": 45.821,
+      "floorAfter": 45.192,
+      "delta": -0.63,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206950",
+      "label": null,
+      "floorBefore": 44.336,
+      "floorAfter": 44.961,
+      "delta": 0.625,
+      "kindBefore": "plinth",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206949",
+      "label": null,
+      "floorBefore": 43.232,
+      "floorAfter": 43.811,
+      "delta": 0.579,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806203942",
+      "label": null,
+      "floorBefore": 27.652,
+      "floorAfter": 28.224,
+      "delta": 0.572,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1572176957",
+      "label": null,
+      "floorBefore": 26.666,
+      "floorAfter": 27.197,
+      "delta": 0.53,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w806203848",
+      "label": null,
+      "floorBefore": 31.544,
+      "floorAfter": 31.057,
+      "delta": -0.487,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576121829",
+      "label": null,
+      "floorBefore": 29.408,
+      "floorAfter": 29.884,
+      "delta": 0.476,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1571867437",
+      "label": null,
+      "floorBefore": 30.421,
+      "floorAfter": 29.948,
+      "delta": -0.473,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806203847",
+      "label": null,
+      "floorBefore": 32.322,
+      "floorAfter": 31.852,
+      "delta": -0.47,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576365677",
+      "label": null,
+      "floorBefore": 32.759,
+      "floorAfter": 33.204,
+      "delta": 0.445,
+      "kindBefore": "flush",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w806206945",
+      "label": null,
+      "floorBefore": 32.695,
+      "floorAfter": 33.138,
+      "delta": 0.443,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206894",
+      "label": null,
+      "floorBefore": 41.241,
+      "floorAfter": 41.671,
+      "delta": 0.429,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576365674",
+      "label": null,
+      "floorBefore": 32.508,
+      "floorAfter": 32.891,
+      "delta": 0.383,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576121833",
+      "label": null,
+      "floorBefore": 30.895,
+      "floorAfter": 31.262,
+      "delta": 0.367,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w949082607",
+      "label": null,
+      "floorBefore": 31.825,
+      "floorAfter": 31.494,
+      "delta": -0.331,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1571867655",
+      "label": null,
+      "floorBefore": 35.132,
+      "floorAfter": 34.807,
+      "delta": -0.326,
+      "kindBefore": "plinth",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806203954",
+      "label": null,
+      "floorBefore": 21.779,
+      "floorAfter": 22.088,
+      "delta": 0.309,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w806206528",
+      "label": null,
+      "floorBefore": 35.071,
+      "floorAfter": 34.764,
+      "delta": -0.307,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206815",
+      "label": null,
+      "floorBefore": 45.924,
+      "floorAfter": 46.22,
+      "delta": 0.296,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w949082601",
+      "label": null,
+      "floorBefore": 34.298,
+      "floorAfter": 34.009,
+      "delta": -0.289,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806207007",
+      "label": null,
+      "floorBefore": 47.585,
+      "floorAfter": 47.87,
+      "delta": 0.285,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206821",
+      "label": null,
+      "floorBefore": 46.826,
+      "floorAfter": 47.106,
+      "delta": 0.28,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1571867490",
+      "label": null,
+      "floorBefore": 32.559,
+      "floorAfter": 32.291,
+      "delta": -0.268,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576121832",
+      "label": null,
+      "floorBefore": 30.272,
+      "floorAfter": 30.539,
+      "delta": 0.268,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806203945",
+      "label": null,
+      "floorBefore": 19.617,
+      "floorAfter": 19.875,
+      "delta": 0.259,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806207024",
+      "label": null,
+      "floorBefore": 39.494,
+      "floorAfter": 39.741,
+      "delta": 0.247,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576121835",
+      "label": null,
+      "floorBefore": 31.16,
+      "floorAfter": 31.402,
+      "delta": 0.241,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w806203912",
+      "label": null,
+      "floorBefore": 34.893,
+      "floorAfter": 34.661,
+      "delta": -0.232,
+      "kindBefore": "plinth",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206817",
+      "label": null,
+      "floorBefore": 46.567,
+      "floorAfter": 46.785,
+      "delta": 0.218,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1571867491",
+      "label": null,
+      "floorBefore": 34.065,
+      "floorAfter": 33.847,
+      "delta": -0.218,
+      "kindBefore": "plinth",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1572405447",
+      "label": null,
+      "floorBefore": 32.774,
+      "floorAfter": 32.559,
+      "delta": -0.215,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576121834",
+      "label": null,
+      "floorBefore": 31.129,
+      "floorAfter": 31.33,
+      "delta": 0.201,
+      "kindBefore": "plinth",
+      "kindAfter": "flush"
+    },
+    {
+      "id": "bld_osm_w806203966",
+      "label": null,
+      "floorBefore": 33.25,
+      "floorAfter": 33.054,
+      "delta": -0.196,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206814",
+      "label": null,
+      "floorBefore": 44.17,
+      "floorAfter": 44.362,
+      "delta": 0.191,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576121838",
+      "label": null,
+      "floorBefore": 31.742,
+      "floorAfter": 31.932,
+      "delta": 0.19,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206884",
+      "label": null,
+      "floorBefore": 46.523,
+      "floorAfter": 46.686,
+      "delta": 0.163,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576365678",
+      "label": null,
+      "floorBefore": 32.395,
+      "floorAfter": 32.55,
+      "delta": 0.155,
+      "kindBefore": "flush",
+      "kindAfter": "flush"
+    },
+    {
+      "id": "bld_osm_w131705685",
+      "label": "Parque Árboleda Centro Comercial",
+      "floorBefore": 26.501,
+      "floorAfter": 26.647,
+      "delta": 0.146,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206926",
+      "label": null,
+      "floorBefore": 46.144,
+      "floorAfter": 46.288,
+      "delta": 0.145,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w949082609",
+      "label": null,
+      "floorBefore": 29.72,
+      "floorAfter": 29.575,
+      "delta": -0.145,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806203941",
+      "label": null,
+      "floorBefore": 29.553,
+      "floorAfter": 29.678,
+      "delta": 0.125,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206895",
+      "label": null,
+      "floorBefore": 44.148,
+      "floorAfter": 44.272,
+      "delta": 0.123,
+      "kindBefore": "plinth",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1576121836",
+      "label": null,
+      "floorBefore": 31.467,
+      "floorAfter": 31.59,
+      "delta": 0.123,
+      "kindBefore": "flush",
+      "kindAfter": "flush"
+    },
+    {
+      "id": "bld_osm_w806206939",
+      "label": null,
+      "floorBefore": 38.05,
+      "floorAfter": 37.927,
+      "delta": -0.122,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206940",
+      "label": null,
+      "floorBefore": 35.984,
+      "floorAfter": 36.104,
+      "delta": 0.12,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206893",
+      "label": null,
+      "floorBefore": 40.866,
+      "floorAfter": 40.962,
+      "delta": 0.096,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206881",
+      "label": null,
+      "floorBefore": 39.474,
+      "floorAfter": 39.545,
+      "delta": 0.071,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w949082600",
+      "label": null,
+      "floorBefore": 33.565,
+      "floorAfter": 33.495,
+      "delta": -0.069,
+      "kindBefore": "plinth",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206816",
+      "label": null,
+      "floorBefore": 46.221,
+      "floorAfter": 46.277,
+      "delta": 0.056,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w806206510",
+      "label": null,
+      "floorBefore": 27.052,
+      "floorAfter": 27.005,
+      "delta": -0.046,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w806206880",
+      "label": null,
+      "floorBefore": 38.788,
+      "floorAfter": 38.833,
+      "delta": 0.045,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576121837",
+      "label": null,
+      "floorBefore": 30.431,
+      "floorAfter": 30.472,
+      "delta": 0.041,
+      "kindBefore": "plinth",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w949082608",
+      "label": null,
+      "floorBefore": 29.697,
+      "floorAfter": 29.666,
+      "delta": -0.031,
+      "kindBefore": "flush",
+      "kindAfter": "flush"
+    },
+    {
+      "id": "bld_osm_w806206511",
+      "label": null,
+      "floorBefore": 31.122,
+      "floorAfter": 31.141,
+      "delta": 0.018,
+      "kindBefore": "stepped",
+      "kindAfter": "stepped"
+    },
+    {
+      "id": "bld_osm_w1123365369",
+      "label": "Laura",
+      "floorBefore": 44.5,
+      "floorAfter": 44.5,
+      "delta": 0,
+      "kindBefore": "flush",
+      "kindAfter": "plinth"
+    },
+    {
+      "id": "bld_osm_w1576372356",
+      "label": null,
+      "floorBefore": 41.268,
+      "floorAfter": 41.268,
+      "delta": 0,
+      "kindBefore": "plinth",
+      "kindAfter": "stepped"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "01-parque-la-rebeca-cierre-norte",
+    "name": "01-parque-la-rebeca-cierre-norte",
+    "position": [1532, 50.5, 704],
+    "target": [1530, 48.0, 646],
+    "fov": 54
+  },
+  {
+    "id": "02-corredor-calle4-calle5-frente-este",
+    "name": "02-corredor-calle4-calle5-frente-este",
+    "position": [1324, 48.2, 868],
+    "target": [1338, 44.5, 795],
+    "fov": 54
+  },
+  {
+    "id": "03-circunvalar-frente-comfamiliar-nw",
+    "name": "03-circunvalar-frente-comfamiliar-nw",
+    "position": [1502, 49.5, 748],
+    "target": [1448, 44.5, 782],
+    "fov": 54
+  },
+  {
+    "id": "04-popular-modelo-calle3-cierre",
+    "name": "04-popular-modelo-calle3-cierre",
+    "position": [1410, 56.0, 588],
+    "target": [1445, 48.0, 675],
+    "fov": 54
+  },
+  {
+    "id": "05-manzana-calle4-esquina-torres",
+    "name": "05-manzana-calle4-esquina-torres",
+    "position": [1416, 51.0, 770],
+    "target": [1368, 47.0, 768],
+    "fov": 54
+  },
+  {
+    "id": "06-corredor-completo-aerea",
+    "name": "06-corredor-completo-aerea",
+    "position": [1235, 175.0, 985],
+    "target": [1475, 42.0, 735],
+    "fov": 50
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "sectorId": "la-rebeca-corridor",
+  "generatedAt": "2026-12-01",
+  "landmarks": [
+    {
+      "id": "sede-comfamiliar-ensenanza",
+      "buildingId": "bld_osm_w1151968210",
+      "name": "Sede Comfamiliar Antiguo Colegio La Ense\u00f1anza",
+      "glbPath": "models/zones/la-rebeca-corridor/sede-comfamiliar-ensenanza.glb",
+      "centerXZ": {
+        "x": 1707.475,
+        "z": 714.605
+      },
+      "groundAtCenterY": 44.034,
+      "rotationDeg": -90,
+      "swapFootprintAxes": false,
+      "stats": {
+        "dimensionsGltf": {
+          "width": 39.495,
+          "height": 9.0,
+          "depth": 34.893
+        },
+        "triangleCount": 624,
+        "vertexCount": 404,
+        "sha256": "6253bf2ae7bf6eb1f19ffa439b6813583d1a0e34d8d41b4297e38b2e54bf23c3",
+        "sizeBytes": 50600,
+        "nodes": [
+          "SedeComfamiliarEnsenanza"
+        ],
+        "nodeCount": 1,
+        "materials": [
+          "Concrete_5f5c57",
+          "Paint_1682d6",
+          "Glass_7da0b0",
+          "Plaster_f0ece4",
+          "Paint_ffd024",
+          "Concrete_a8a49c",
+          "Metal_24282c",
+          "GlassLit_f4dc9e"
+        ],
+        "embeddedImages": 0,
+        "extensionsUsed": [],
+        "extensionsRequired": []
+      },
+      "roadClearances": [
+        {
+          "x": 1691.59,
+          "z": 694.89,
+          "clearanceM": 6.065,
+          "road": "road_osm_541943812"
+        },
+        {
+          "x": 1690.12,
+          "z": 733.03,
+          "clearanceM": 5.592,
+          "road": "road_osm_1007914658"
+        },
+        {
+          "x": 1723.53,
+          "z": 734.32,
+          "clearanceM": 31.258,
+          "road": "road_osm_1125197500"
+        },
+        {
+          "x": 1724.83,
+          "z": 700.78,
+          "clearanceM": 1.103,
+          "road": "road_osm_1125197500"
+        },
+        {
+          "x": 1716.52,
+          "z": 700.46,
+          "clearanceM": 2.212,
+          "road": "road_osm_1125197500"
+        },
+        {
+          "x": 1716.7,
+          "z": 695.87,
+          "clearanceM": 2.092,
+          "road": "road_osm_1125197500"
+        }
+      ]
+    }
+  ]
+}

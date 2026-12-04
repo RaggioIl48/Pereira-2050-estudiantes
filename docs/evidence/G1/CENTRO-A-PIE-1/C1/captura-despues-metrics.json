@@ -1,0 +1,123 @@
+{
+  "label": "captura-despues",
+  "zone": "plaza-bolivar",
+  "query": "",
+  "capturedAt": "2026-11-18T23:01:58.542Z",
+  "server": "vite dev server (same protocol as tests/e2e/plaza-bolivar.spec.ts)",
+  "browser": "Chromium 130.0.6723.31",
+  "glArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu-rasterization",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync"
+  ],
+  "gpu": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "views": {
+    "01-peatonal-salida-bolivar": {
+      "position": [
+        40.2,
+        6.85,
+        52.1
+      ],
+      "target": [
+        134,
+        3.2,
+        65
+      ],
+      "fov": 70
+    },
+    "02-peatonal-cruce-calle18": {
+      "position": [
+        133.9,
+        3.2,
+        64.9
+      ],
+      "target": [
+        226.5,
+        0.25,
+        75.4
+      ],
+      "fov": 70
+    },
+    "03-peatonal-esquina-calle17": {
+      "position": [
+        226.5,
+        0.25,
+        75.4
+      ],
+      "target": [
+        216.1,
+        -13.61,
+        170.8
+      ],
+      "fov": 70
+    },
+    "04-peatonal-megabus-carrera10": {
+      "position": [
+        208.5,
+        -13.61,
+        262.5
+      ],
+      "target": [
+        204.1,
+        -13.61,
+        297.6
+      ],
+      "fov": 70
+    },
+    "05-oblicua-manzana": {
+      "position": [
+        95,
+        45,
+        30
+      ],
+      "target": [
+        175,
+        -3,
+        116
+      ],
+      "fov": 45
+    },
+    "06-aerea-corredor": {
+      "position": [
+        120,
+        520,
+        170
+      ],
+      "target": [
+        120,
+        -5,
+        169.9
+      ],
+      "fov": 45
+    }
+  },
+  "benchmark": {
+    "warmupSeconds": 10,
+    "runSeconds": 10,
+    "runs": [
+      {
+        "frames": 497,
+        "medianFrameMs": 10.3,
+        "p95FrameMs": 13.8
+      }
+    ],
+    "summary": {
+      "medianFrameMs": 10.3,
+      "p95FrameMs": 13.8,
+      "drawCalls": 1144,
+      "triangles": 8638578,
+      "programs": 31,
+      "geometries": 344,
+      "textures": 32
+    },
+    "transferredMB": 45.95
+  },
+  "pageErrors": []
+}

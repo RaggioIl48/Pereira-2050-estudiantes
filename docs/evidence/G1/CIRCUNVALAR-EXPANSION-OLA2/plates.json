@@ -1,0 +1,42 @@
+[
+  {
+    "out": "comp-01-parque-la-rebeca-cierre-norte.png",
+    "title": "01 · Parque La Rebeca · Cierre Perimetral Norte y Cra 13 (w806206884, w806206857)",
+    "subtitle": "Ola 2 Manzana 6: fachadas reconocibles en pañete claro, acento institucional y marcos oscuros eliminando volumen genérico tras la fuente",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-02-parque-la-rebeca-wikimedia.jpg",
+    "realCredit": "Wikimedia Commons (REF-02)",
+    "sim": "01-parque-la-rebeca-cierre-norte.png",
+    "beforeLabel": "Antes (Ola 1 · 5959969)",
+    "afterLabel": "Después (Ola 2 · 3 manzanas)"
+  },
+  {
+    "out": "comp-02-corredor-calle4-calle5-frente-este.png",
+    "title": "02 · Corredor Calle 4–Calle 5 · Frente Oriental (w1576373790, w1576373789, w1576372355, w1576372354, w1576372349)",
+    "subtitle": "Ola 2 Manzana 4: continuidad bilateral frente al puente Arboleda–Comfamiliar con balcones, ladrillo terracota y comercios modernos",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-03-smpereira-parques.jpg",
+    "realCredit": "Sociedad de Mejoras de Pereira (REF-03)",
+    "sim": "02-corredor-calle4-calle5-frente-este.png",
+    "beforeLabel": "Antes (Ola 1 · 5959969)",
+    "afterLabel": "Después (Ola 2 · 3 manzanas)"
+  },
+  {
+    "out": "comp-03-circunvalar-frente-comfamiliar-nw.png",
+    "title": "03 · Avenida Circunvalar · Frente Noroccidental Comfamiliar–La Rebeca (w806207024, w806206895, w806206950, w806206821, w806206815)",
+    "subtitle": "Ola 2 Manzana 5: frente continuo de locales gastronómicos y edificios 2–3 pisos frente a Clínica Comfamiliar",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-04-clinica-comfamiliar-circunvalar.png",
+    "realCredit": "Comfamiliar Risaralda (REF-04)",
+    "sim": "03-circunvalar-frente-comfamiliar-nw.png",
+    "beforeLabel": "Antes (Ola 1 · 5959969)",
+    "afterLabel": "Después (Ola 2 · 3 manzanas)"
+  },
+  {
+    "out": "comp-04-popular-modelo-calle3-cierre.png",
+    "title": "04 · Parque Popular Modelo y Calle 3A · Cierre de Manzana (w806207020, w806206987, w806206957)",
+    "subtitle": "Ola 2 Manzana 6: eliminación del bloque genérico central en primer plano con locales modernos coherentes con el corredor",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-02-parque-la-rebeca-wikimedia.jpg",
+    "realCredit": "Wikimedia Commons (REF-02)",
+    "sim": "04-popular-modelo-calle3-cierre.png",
+    "beforeLabel": "Antes (Ola 1 · 5959969)",
+    "afterLabel": "Después (Ola 2 · 3 manzanas)"
+  }
+]

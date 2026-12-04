@@ -1,0 +1,75 @@
+{
+  "data": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D\\public\\data\\pereira-ampliada",
+  "gradeMs": 54,
+  "meshMs": 1044,
+  "roads": {
+    "ordinary": 9249,
+    "graded": 10,
+    "triangles": 1067092,
+    "buriedTriangles": 1024,
+    "buriedShare": 0.1,
+    "buriedP95": 0.583,
+    "buriedMax": 2.127,
+    "floatingTriangles": 0,
+    "floatingP95": 0,
+    "floatingMax": 0,
+    "junctions": 9359,
+    "junctionStepP95": 0,
+    "junctionStepMax": 0.023,
+    "worst": [
+      {
+        "id": "road_osm_817289324",
+        "buriedM": 2.13
+      },
+      {
+        "id": "road_osm_1008845798",
+        "buriedM": 1.72
+      },
+      {
+        "id": "road_osm_1069133912",
+        "buriedM": 1.17
+      },
+      {
+        "id": "road_osm_1011678729",
+        "buriedM": 1.09
+      },
+      {
+        "id": "road_osm_78775621",
+        "buriedM": 0.79
+      },
+      {
+        "id": "road_osm_535119839",
+        "label": "Vía Pereira - Marsella",
+        "buriedM": 0.73
+      },
+      {
+        "id": "road_osm_75563672",
+        "label": "Calle 4",
+        "buriedM": 0.67
+      },
+      {
+        "id": "road_osm_543020195",
+        "label": "Carrera 2",
+        "buriedM": 0.61
+      }
+    ]
+  },
+  "buildings": {
+    "count": 38180,
+    "byKind": {
+      "stepped": 10033,
+      "piles": 1318,
+      "flush": 8906,
+      "plinth": 17923
+    },
+    "dropP50": 1.266,
+    "dropP90": 3.327,
+    "dropP99": 7.271,
+    "dropMax": 25.564,
+    "over1m": 23486,
+    "over3m": 4776,
+    "over6m": 720,
+    "models": 0,
+    "modelFloatBeforeM": 0
+  }
+}

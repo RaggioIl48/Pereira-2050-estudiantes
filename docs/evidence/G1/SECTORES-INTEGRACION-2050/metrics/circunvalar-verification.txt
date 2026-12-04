@@ -1,0 +1,6 @@
+{"label":"after","view":"aerial","render":{"calls":74,"triangles":1266097,"roadBatchesTouchingCorridor":11,"corridorTriangleCentroids":2760}}
+{"label":"after","view":"street","render":{"calls":83,"triangles":1205304,"roadBatchesTouchingCorridor":11,"corridorTriangleCentroids":2760}}
+Starting the full drive.
+{"drive":{"x":1000.0847120617183,"y":23.191384597134828,"z":803.8391798330267,"stationFromSeamM":105.88578075377148,"maxOffset":1.0873063278286912,"maxElevationStep":0.19863726765876422}}
+{"drive":{"x":1000.0847120617183,"y":23.191384597134828,"z":803.8391798330267,"stationFromSeamM":105.88578075377148,"maxOffset":1.0873063278286912,"maxElevationStep":0.19863726765876422},"traffic":{"seconds":1.0635999999940395,"vehicles":40,"models":40}}
+{"editedSave":{"osmId":375279945,"editedX":965.98,"baseTerrainPresent":true}}

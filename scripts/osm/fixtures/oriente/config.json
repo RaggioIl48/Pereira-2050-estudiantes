@@ -1,0 +1,10 @@
+{
+  "id": "oriente",
+  "seed": 2050,
+  "west": -75.678,
+  "east": -75.674,
+  "south": 4.809,
+  "north": 4.814,
+  "extract": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-75.6784,4.809,-75.674,4.814",
+  "date": "2026-11-21"
+}

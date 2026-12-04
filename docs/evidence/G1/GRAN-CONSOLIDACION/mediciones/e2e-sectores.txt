@@ -1,0 +1,49 @@
+
+Running 11 tests using 1 worker
+
+(node:14164) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14164) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+upperDrive: {"startPos":[135.23638087322155,-17.28457100189535,651.4897675646605],"endPos":[138.41102868593032,-17.024245733696603,649.9575590717211],"minY":-17.28457100189535,"maxY":-17.024245733696603,"maxStepY":0.007139757608840114,"movedM":3.5250605102000976}
+lowerDrive: {"startPos":[151.22459283860962,-22.49841167372851,608.0003345054217],"endPos":[151.1763141724167,-22.46658265418573,611.5497820439226],"minY":-22.500812253370835,"maxY":-22.465961376021625,"maxStepY":0.03485087734921066,"movedM":3.5497758602733445}
+  ok 1 gobernacion-bridges.spec.cjs:97:31 ÔÇ║ Gobernaci├│n, Parque Olaya y Puentes Complejo 1: carga, lugares, conducci├│n arriba/abajo y tr├ífico (31.2s)
+  ok 2 integrated-mobility.spec.cjs:2:31 ÔÇ║ prototype overlay allows the toolbar to hide vehicles (2.5s)
+  ok 3 integrated-mobility.spec.cjs:11:31 ÔÇ║ Antigravity work is accessible inside the main city without another URL or save (32.4s)
+  ok 4 la-rebeca-comfamiliar.spec.cjs:8:31 ÔÇ║ Parque La Rebeca y Cl├¡nica Comfamiliar: landmarks, capa de sector, lugares y cero duplicaci├│n (26.6s)
+  ok 5 parque-arboleda.spec.cjs:39:33 ÔÇ║ Parque Arboleda y Av. Circunvalar ÔÇ║ landmarks, entorno, navegador de sectores, edici├│n/demolici├│n reversible y persistencia v3 (54.6s)
+  ok 6 parque-arboleda.spec.cjs:166:33 ÔÇ║ Parque Arboleda y Av. Circunvalar ÔÇ║ conducci├│n por Av. Circunvalar y recorrido peatonal por plazoleta sin bloqueos (1.2m)
+  x  7 prompt4.spec.cjs:76:31 ÔÇ║ 4A: orbit, top and walk cameras open on the same point and switch with Shift+1, 2, 3 (1.7m)
+(node:60564) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:60564) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 8 prompt4.spec.cjs:146:31 ÔÇ║ 4B: the building editor changes model, variant and materials, saved across a reload (3.6m)
+  ok 9 prompt4.spec.cjs:220:31 ÔÇ║ 4C: autonomous vehicles drive routes on the levelled streets around the plaza (1.4m)
+  ok 10 prompt4.spec.cjs:287:31 ÔÇ║ 4D: free driving on the city streets with chase, cabin and aerial cameras (1.7m)
+  ok 11 render-quality.spec.cjs:3:31 ÔÇ║ balanced uses DPR 1.25 and reuses its postprocessing targets across camera modes (1.7m)
+
+
+  1) prompt4.spec.cjs:76:31 ÔÇ║ 4A: orbit, top and walk cameras open on the same point and switch with Shift+1, 2, 3
+
+    Error: Timeout 5000ms exceeded while waiting on the predicate
+
+       98 |   await page.screenshot({ path: import_node_path.default.join(EVIDENCE_DIR, "4A-2-cenital.png") });
+       99 |   await page.keyboard.press("Shift+Digit3");
+    > 100 |   await import_static_fixture.expect.poll(async () => (await editorState(page)).viewMode).toBe("walk");
+          |   ^
+      101 |   await page.waitForTimeout(2500);
+      102 |   const walk = await cameraXZ(page);
+      103 |   (0, import_static_fixture.expect)(Math.hypot(walk.x - 2077.5, walk.z - 81.5)).toBeLessThan(40);
+
+        at C:\Users\Usuario Admin\Documents\Claude projects\Pereira 3D\.worktrees\pereira-2050-gran-consolidacion\dist\gran-consolidacion\browserqa\specs\prompt4.spec.cjs:100:3
+
+  Slow test file: parque-arboleda.spec.cjs (2.1m)
+  Slow test file: render-quality.spec.cjs (1.7m)
+  Slow test file: integrated-mobility.spec.cjs (34.9s)
+  Slow test file: gobernacion-bridges.spec.cjs (31.2s)
+  Slow test file: la-rebeca-comfamiliar.spec.cjs (26.6s)
+  Consider splitting slow test files to speed up parallel execution
+  1 failed
+    prompt4.spec.cjs:76:31 ÔÇ║ 4A: orbit, top and walk cameras open on the same point and switch with Shift+1, 2, 3
+  10 passed (14.4m)

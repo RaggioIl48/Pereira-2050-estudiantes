@@ -1,0 +1,280 @@
+{
+  "capturedAt": "2026-12-01T14:06:43.852Z",
+  "mode": "before",
+  "url": "http://127.0.0.1:5297/?perf=1&modo=avanzado",
+  "server": "vite preview (production build, port 5297)",
+  "browser": "Chromium 130.0.6723.31",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timerQuery": true,
+    "devicePixelRatio": 1.5,
+    "drawingBuffer": [
+      1920,
+      1020
+    ]
+  },
+  "load": {
+    "worldReadyMs": 27776,
+    "cityCompleteMs": 28669
+  },
+  "capturedViews": [
+    {
+      "id": "01-aerea-sector",
+      "file": "01-aerea-sector.png",
+      "position": [
+        1045,
+        138,
+        975
+      ],
+      "target": [
+        1200,
+        22,
+        760
+      ],
+      "fov": 48
+    },
+    {
+      "id": "02-entrada-principal-circunvalar",
+      "file": "02-entrada-principal-circunvalar.png",
+      "position": [
+        1214,
+        32.5,
+        882
+      ],
+      "target": [
+        1205,
+        34,
+        825
+      ],
+      "fov": 52
+    },
+    {
+      "id": "03-aproximacion-circunvalar-oeste",
+      "file": "03-aproximacion-circunvalar-oeste.png",
+      "position": [
+        1108,
+        36.5,
+        850
+      ],
+      "target": [
+        1208,
+        35,
+        832
+      ],
+      "fov": 52
+    },
+    {
+      "id": "04-aproximacion-circunvalar-este",
+      "file": "04-aproximacion-circunvalar-este.png",
+      "position": [
+        1315,
+        45.5,
+        871
+      ],
+      "target": [
+        1205,
+        34,
+        830
+      ],
+      "fov": 52
+    },
+    {
+      "id": "05-acera-opuesta-circunvalar",
+      "file": "05-acera-opuesta-circunvalar.png",
+      "position": [
+        1198,
+        29.5,
+        868
+      ],
+      "target": [
+        1204,
+        34,
+        820
+      ],
+      "fov": 54
+    },
+    {
+      "id": "06-vista-peatonal-plazoleta",
+      "file": "06-vista-peatonal-plazoleta.png",
+      "position": [
+        1192,
+        28.4,
+        853
+      ],
+      "target": [
+        1215,
+        33,
+        832
+      ],
+      "fov": 54
+    },
+    {
+      "id": "07-calle5-acceso-vehicular",
+      "file": "07-calle5-acceso-vehicular.png",
+      "position": [
+        1262,
+        31,
+        755
+      ],
+      "target": [
+        1210,
+        29,
+        750
+      ],
+      "fov": 52
+    },
+    {
+      "id": "08-carrera12bis-ladera-norte",
+      "file": "08-carrera12bis-ladera-norte.png",
+      "position": [
+        1242,
+        18.5,
+        669
+      ],
+      "target": [
+        1195,
+        25,
+        725
+      ],
+      "fov": 54
+    }
+  ],
+  "views": {
+    "01-aerea-sector": {
+      "pose": {
+        "position": [
+          1045,
+          138,
+          975
+        ],
+        "target": [
+          1200,
+          22,
+          760
+        ],
+        "fov": 48
+      },
+      "frames": 379,
+      "fps": 47.3,
+      "frameMs": {
+        "n": 379,
+        "mean": 21.14,
+        "median": 19.9,
+        "p95": 31.3
+      },
+      "cpuMs": {
+        "n": 379,
+        "mean": 20.06,
+        "median": 18.8,
+        "p95": 30
+      },
+      "gpuMs": {
+        "n": 69,
+        "mean": 24.71,
+        "median": 21.06,
+        "p95": 52.41
+      },
+      "glInfo": {
+        "drawCalls": 1000,
+        "triangles": 3293789,
+        "geometries": 1511,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1150.7
+    },
+    "02-entrada-principal-circunvalar": {
+      "pose": {
+        "position": [
+          1214,
+          32.5,
+          882
+        ],
+        "target": [
+          1205,
+          34,
+          825
+        ],
+        "fov": 52
+      },
+      "frames": 482,
+      "fps": 60.2,
+      "frameMs": {
+        "n": 482,
+        "mean": 16.6,
+        "median": 16.1,
+        "p95": 23.6
+      },
+      "cpuMs": {
+        "n": 482,
+        "mean": 15.35,
+        "median": 14.9,
+        "p95": 22.1
+      },
+      "gpuMs": {
+        "n": 32,
+        "mean": 16.98,
+        "median": 16.12,
+        "p95": 24.71
+      },
+      "glInfo": {
+        "drawCalls": 553,
+        "triangles": 2865757,
+        "geometries": 1511,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1153
+    },
+    "03-aproximacion-circunvalar-oeste": {
+      "pose": {
+        "position": [
+          1108,
+          36.5,
+          850
+        ],
+        "target": [
+          1208,
+          35,
+          832
+        ],
+        "fov": 52
+      },
+      "frames": 422,
+      "fps": 52.7,
+      "frameMs": {
+        "n": 422,
+        "mean": 18.96,
+        "median": 16.3,
+        "p95": 34.3
+      },
+      "cpuMs": {
+        "n": 422,
+        "mean": 17.93,
+        "median": 15.3,
+        "p95": 33.4
+      },
+      "gpuMs": {
+        "n": 68,
+        "mean": 20.3,
+        "median": 17.26,
+        "p95": 39.7
+      },
+      "glInfo": {
+        "drawCalls": 557,
+        "triangles": 2199625,
+        "geometries": 1511,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1148.3
+    }
+  },
+  "pageErrors": [],
+  "consoleErrors": []
+}

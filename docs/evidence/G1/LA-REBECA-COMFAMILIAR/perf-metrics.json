@@ -1,0 +1,352 @@
+{
+  "capturedAt": "2026-11-29T20:11:36.162Z",
+  "url": "http://127.0.0.1:5295/?perf=1&modo=avanzado",
+  "server": "vite preview (production build, port 5295)",
+  "browser": "Chromium 130.0.6723.31",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "glArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu-rasterization",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync",
+    "--disable-background-timer-throttling",
+    "--disable-renderer-backgrounding",
+    "--disable-backgrounding-occluded-windows"
+  ],
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timerQuery": true,
+    "devicePixelRatio": 1.5,
+    "drawingBuffer": [
+      1920,
+      1020
+    ]
+  },
+  "load": {
+    "worldReadyMs": 30757,
+    "cityCompleteMs": 32725
+  },
+  "protocol": {
+    "warmupMs": 5000,
+    "recordMs": 10000,
+    "views": [
+      "01-aerea-sector",
+      "05-vista-parque-la-rebeca",
+      "07-comfamiliar-frente-accesos"
+    ]
+  },
+  "capturedViews": [
+    {
+      "id": "01-aerea-sector",
+      "file": "01-aerea-sector.png",
+      "position": [
+        1310,
+        195,
+        760
+      ],
+      "target": [
+        1545,
+        42,
+        745
+      ],
+      "fov": 50
+    },
+    {
+      "id": "02-circunvalar-aproximacion-so",
+      "file": "02-circunvalar-aproximacion-so.png",
+      "position": [
+        1430,
+        51,
+        838
+      ],
+      "target": [
+        1522,
+        47,
+        716
+      ],
+      "fov": 52
+    },
+    {
+      "id": "03-circunvalar-aproximacion-ne",
+      "file": "03-circunvalar-aproximacion-ne.png",
+      "position": [
+        1742,
+        53,
+        686
+      ],
+      "target": [
+        1540,
+        48,
+        684
+      ],
+      "fov": 52
+    },
+    {
+      "id": "04-peatonal-la-rebeca",
+      "file": "04-peatonal-la-rebeca.png",
+      "position": [
+        1513,
+        47.3,
+        696
+      ],
+      "target": [
+        1526.88,
+        47.6,
+        689.39
+      ],
+      "fov": 52
+    },
+    {
+      "id": "05-vista-parque-la-rebeca",
+      "file": "05-vista-parque-la-rebeca.png",
+      "position": [
+        1486,
+        76,
+        742
+      ],
+      "target": [
+        1530,
+        46,
+        686
+      ],
+      "fov": 50
+    },
+    {
+      "id": "06-calles-circundantes-modelo",
+      "file": "06-calles-circundantes-modelo.png",
+      "position": [
+        1405,
+        58,
+        585
+      ],
+      "target": [
+        1495,
+        44,
+        658
+      ],
+      "fov": 52
+    },
+    {
+      "id": "07-comfamiliar-frente-accesos",
+      "file": "07-comfamiliar-frente-accesos.png",
+      "position": [
+        1474,
+        56,
+        792
+      ],
+      "target": [
+        1528,
+        44,
+        855
+      ],
+      "fov": 52
+    },
+    {
+      "id": "08-comfamiliar-ladera-sur",
+      "file": "08-comfamiliar-ladera-sur.png",
+      "position": [
+        1595,
+        42,
+        942
+      ],
+      "target": [
+        1532,
+        38,
+        876
+      ],
+      "fov": 52
+    }
+  ],
+  "views": {
+    "01-aerea-sector": {
+      "pose": {
+        "position": [
+          1310,
+          195,
+          760
+        ],
+        "target": [
+          1545,
+          42,
+          745
+        ],
+        "fov": 50
+      },
+      "frames": 378,
+      "fps": 37.8,
+      "frameMs": {
+        "n": 378,
+        "mean": 26.49,
+        "median": 22.9,
+        "p95": 47.2
+      },
+      "cpuMs": {
+        "n": 378,
+        "mean": 24.98,
+        "median": 21.8,
+        "p95": 42.7
+      },
+      "gpuMs": {
+        "n": 109,
+        "mean": 28.55,
+        "median": 22.98,
+        "p95": 59.94
+      },
+      "glInfo": {
+        "drawCalls": 644,
+        "triangles": 1683090,
+        "geometries": 1463,
+        "textures": 57,
+        "programs": 52
+      }
+    },
+    "05-vista-parque-la-rebeca": {
+      "pose": {
+        "position": [
+          1486,
+          76,
+          742
+        ],
+        "target": [
+          1530,
+          46,
+          686
+        ],
+        "fov": 50
+      },
+      "frames": 423,
+      "fps": 42.2,
+      "frameMs": {
+        "n": 423,
+        "mean": 23.68,
+        "median": 20.2,
+        "p95": 37.2
+      },
+      "cpuMs": {
+        "n": 423,
+        "mean": 22.41,
+        "median": 19.1,
+        "p95": 36.3
+      },
+      "gpuMs": {
+        "n": 69,
+        "mean": 24.64,
+        "median": 21.21,
+        "p95": 41.54
+      },
+      "glInfo": {
+        "drawCalls": 567,
+        "triangles": 2283087,
+        "geometries": 1463,
+        "textures": 57,
+        "programs": 52
+      }
+    },
+    "07-comfamiliar-frente-accesos": {
+      "pose": {
+        "position": [
+          1474,
+          56,
+          792
+        ],
+        "target": [
+          1528,
+          44,
+          855
+        ],
+        "fov": 52
+      },
+      "frames": 688,
+      "fps": 68.7,
+      "frameMs": {
+        "n": 688,
+        "mean": 14.55,
+        "median": 13.3,
+        "p95": 19.8
+      },
+      "cpuMs": {
+        "n": 688,
+        "mean": 13.29,
+        "median": 12.1,
+        "p95": 18
+      },
+      "gpuMs": {
+        "n": 24,
+        "mean": 17.52,
+        "median": 16.35,
+        "p95": 24.89
+      },
+      "glInfo": {
+        "drawCalls": 176,
+        "triangles": 1325691,
+        "geometries": 1463,
+        "textures": 57,
+        "programs": 52
+      }
+    }
+  },
+  "sectorDelta": {
+    "viewId": "05-vista-parque-la-rebeca",
+    "off": {
+      "frameMs": {
+        "n": 308,
+        "mean": 19.49,
+        "median": 14.8,
+        "p95": 26
+      },
+      "cpuMs": {
+        "n": 308,
+        "mean": 18.37,
+        "median": 13.7,
+        "p95": 25.3
+      },
+      "gpuMs": {
+        "n": 26,
+        "mean": 28.89,
+        "median": 22.33,
+        "p95": 66.93
+      },
+      "glInfo": {
+        "drawCalls": 445,
+        "triangles": 2247595
+      }
+    },
+    "on": {
+      "frameMs": {
+        "n": 283,
+        "mean": 21.24,
+        "median": 18.5,
+        "p95": 27.5
+      },
+      "cpuMs": {
+        "n": 283,
+        "mean": 19.98,
+        "median": 17.2,
+        "p95": 25.4
+      },
+      "gpuMs": {
+        "n": 41,
+        "mean": 23.26,
+        "median": 20.06,
+        "p95": 34.53
+      },
+      "glInfo": {
+        "drawCalls": 567,
+        "triangles": 2283087
+      }
+    },
+    "delta": {
+      "drawCalls": 122,
+      "triangles": 35492,
+      "cpuMedianMs": 3.5,
+      "gpuMedianMs": -2.27
+    }
+  },
+  "pageErrors": [],
+  "consoleErrors": []
+}

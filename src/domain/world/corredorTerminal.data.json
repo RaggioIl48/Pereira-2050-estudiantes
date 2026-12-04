@@ -1,0 +1,2299 @@
+{
+ "schemaVersion": 1,
+ "surveyedAt": "2026-12-03",
+ "attribution": "AMCO Construccion 2026 (Terminal and Calle 17 corridor). Footprints: (c) OpenStreetMap contributors (ODbL).",
+ "buildings": [
+  {
+   "id": "bld_osm_w1028188615",
+   "group": "terminal",
+   "x": -35.8,
+   "z": 1447,
+   "areaM2": 345,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    230697
+   ]
+  },
+  {
+   "id": "bld_osm_w1028188616",
+   "group": "terminal",
+   "x": -41.7,
+   "z": 1480,
+   "areaM2": 425,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    230695,
+    230698
+   ]
+  },
+  {
+   "id": "bld_osm_w1082333739",
+   "group": "calle17",
+   "x": 96.1,
+   "z": 911,
+   "areaM2": 161,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    501962,
+    501963
+   ]
+  },
+  {
+   "id": "bld_osm_w1082333740",
+   "group": "calle17",
+   "x": 94.8,
+   "z": 924.1,
+   "areaM2": 132,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1170872547",
+   "group": "terminal",
+   "x": -37.7,
+   "z": 1140.8,
+   "areaM2": 112,
+   "referenceHeight": 12,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    107278
+   ]
+  },
+  {
+   "id": "bld_osm_w1188959745",
+   "group": "terminal",
+   "x": -137.4,
+   "z": 1389.5,
+   "areaM2": 45,
+   "referenceHeight": 12,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1551354973",
+   "group": "calle17",
+   "x": 169.4,
+   "z": 853.5,
+   "areaM2": 809,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "north",
+   "amco": [
+    230450
+   ]
+  },
+  {
+   "id": "bld_osm_w1568936577",
+   "group": "calle17",
+   "x": 85.5,
+   "z": 1006.6,
+   "areaM2": 108,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1568936578",
+   "group": "calle17",
+   "x": 82.2,
+   "z": 1018.1,
+   "areaM2": 66,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "west",
+   "amco": [
+    104006
+   ]
+  },
+  {
+   "id": "bld_osm_w1568936579",
+   "group": "calle17",
+   "x": 82,
+   "z": 1023.5,
+   "areaM2": 90,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "west",
+   "amco": [
+    104664
+   ]
+  },
+  {
+   "id": "bld_osm_w1568936580",
+   "group": "calle17",
+   "x": 79.1,
+   "z": 1029.8,
+   "areaM2": 69,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "west",
+   "amco": [
+    102331,
+    104869
+   ]
+  },
+  {
+   "id": "bld_osm_w1568936581",
+   "group": "calle17",
+   "x": 78.4,
+   "z": 1036.2,
+   "areaM2": 70,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "west",
+   "amco": [
+    102332,
+    104291
+   ]
+  },
+  {
+   "id": "bld_osm_w1569642464",
+   "group": "calle17",
+   "x": 86.8,
+   "z": 872.5,
+   "areaM2": 308,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    147724,
+    148371
+   ]
+  },
+  {
+   "id": "bld_osm_w1569642465",
+   "group": "calle17",
+   "x": 96.7,
+   "z": 877.5,
+   "areaM2": 192,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    148255
+   ]
+  },
+  {
+   "id": "bld_osm_w1569642466",
+   "group": "calle17",
+   "x": 105.4,
+   "z": 880.6,
+   "areaM2": 123,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    148051
+   ]
+  },
+  {
+   "id": "bld_osm_w1569642467",
+   "group": "calle17",
+   "x": 112.6,
+   "z": 881.2,
+   "areaM2": 94,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569826337",
+   "group": "calle17",
+   "x": 162,
+   "z": 880.1,
+   "areaM2": 842,
+   "referenceHeight": 9,
+   "floors": 3,
+   "frontFace": "west",
+   "amco": [
+    230445,
+    230448
+   ]
+  },
+  {
+   "id": "bld_osm_w1569844866",
+   "group": "calle17",
+   "x": 155.9,
+   "z": 923.6,
+   "areaM2": 1146,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    99899,
+    104625
+   ]
+  },
+  {
+   "id": "bld_osm_w1569845791",
+   "group": "calle17",
+   "x": 82.1,
+   "z": 926.3,
+   "areaM2": 41,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    501968
+   ]
+  },
+  {
+   "id": "bld_osm_w1569845792",
+   "group": "calle17",
+   "x": 80.2,
+   "z": 932.3,
+   "areaM2": 38,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569845796",
+   "group": "calle17",
+   "x": 83.7,
+   "z": 908.8,
+   "areaM2": 170,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    148264
+   ]
+  },
+  {
+   "id": "bld_osm_w1569850998",
+   "group": "calle17",
+   "x": 73,
+   "z": 968.6,
+   "areaM2": 24,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569850999",
+   "group": "calle17",
+   "x": 78,
+   "z": 969.1,
+   "areaM2": 28,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    463411
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851000",
+   "group": "calle17",
+   "x": 87.4,
+   "z": 979.6,
+   "areaM2": 46,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    103677
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851001",
+   "group": "calle17",
+   "x": 106,
+   "z": 964,
+   "areaM2": 37,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    103678
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851002",
+   "group": "calle17",
+   "x": 102.3,
+   "z": 981.2,
+   "areaM2": 68,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569851003",
+   "group": "calle17",
+   "x": 90.3,
+   "z": 969.4,
+   "areaM2": 14,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    106177
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851004",
+   "group": "calle17",
+   "x": 94.1,
+   "z": 975.5,
+   "areaM2": 170,
+   "referenceHeight": 9,
+   "floors": 3,
+   "frontFace": "south",
+   "amco": [
+    106179
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851006",
+   "group": "calle17",
+   "x": 83.4,
+   "z": 971.8,
+   "areaM2": 51,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    106180
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851007",
+   "group": "calle17",
+   "x": 82.1,
+   "z": 982,
+   "areaM2": 43,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    103676
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851008",
+   "group": "calle17",
+   "x": 72.2,
+   "z": 977.5,
+   "areaM2": 57,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    103816
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851009",
+   "group": "calle17",
+   "x": 77.1,
+   "z": 978.7,
+   "areaM2": 75,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    463412
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851025",
+   "group": "calle17",
+   "x": 103.3,
+   "z": 958.9,
+   "areaM2": 62,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    103678
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851026",
+   "group": "calle17",
+   "x": 97.5,
+   "z": 958.2,
+   "areaM2": 171,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    103815
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851027",
+   "group": "calle17",
+   "x": 89.6,
+   "z": 957.3,
+   "areaM2": 147,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    103679
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851028",
+   "group": "calle17",
+   "x": 83.9,
+   "z": 956.6,
+   "areaM2": 83,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "north",
+   "amco": [
+    103800,
+    104750,
+    104939
+   ]
+  },
+  {
+   "id": "bld_osm_w1569851031",
+   "group": "calle17",
+   "x": 77,
+   "z": 955.8,
+   "areaM2": 193,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "north",
+   "amco": [
+    103456,
+    104751,
+    104938
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874085",
+   "group": "terminal",
+   "x": 62.7,
+   "z": 1069.4,
+   "areaM2": 15,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "east",
+   "amco": [
+    102425,
+    252969
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874088",
+   "group": "terminal",
+   "x": 57,
+   "z": 1076.4,
+   "areaM2": 23,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569874099",
+   "group": "terminal",
+   "x": 62,
+   "z": 1061,
+   "areaM2": 48,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "east",
+   "amco": [
+    102333
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874100",
+   "group": "calle17",
+   "x": 57.4,
+   "z": 1055.4,
+   "areaM2": 75,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "east",
+   "amco": [
+    107512
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874101",
+   "group": "calle17",
+   "x": 60.2,
+   "z": 1051.5,
+   "areaM2": 59,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569874102",
+   "group": "calle17",
+   "x": 63.7,
+   "z": 1047.6,
+   "areaM2": 21,
+   "referenceHeight": 9,
+   "floors": 3,
+   "frontFace": "east",
+   "amco": [
+    102063
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874103",
+   "group": "calle17",
+   "x": 59.2,
+   "z": 1042.8,
+   "areaM2": 67,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "east",
+   "amco": [
+    104675
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874104",
+   "group": "calle17",
+   "x": 59.7,
+   "z": 1038.6,
+   "areaM2": 63,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "east",
+   "amco": [
+    104418
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874105",
+   "group": "calle17",
+   "x": 59.4,
+   "z": 1034.6,
+   "areaM2": 63,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    268113
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874106",
+   "group": "calle17",
+   "x": 61.6,
+   "z": 1030.9,
+   "areaM2": 49,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    104417
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874107",
+   "group": "calle17",
+   "x": 61.5,
+   "z": 1026.6,
+   "areaM2": 72,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "east",
+   "amco": [
+    103965
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874108",
+   "group": "calle17",
+   "x": 62.1,
+   "z": 1021.1,
+   "areaM2": 54,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    447715
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874109",
+   "group": "calle17",
+   "x": 62.2,
+   "z": 1015.7,
+   "areaM2": 73,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569874111",
+   "group": "calle17",
+   "x": 70.4,
+   "z": 1003.9,
+   "areaM2": 12,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    107507
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874112",
+   "group": "calle17",
+   "x": 68.4,
+   "z": 996.3,
+   "areaM2": 33,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    107509
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874399",
+   "group": "calle17",
+   "x": 77.5,
+   "z": 1013,
+   "areaM2": 16,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "west",
+   "amco": [
+    104293
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874400",
+   "group": "calle17",
+   "x": 77.9,
+   "z": 1009.3,
+   "areaM2": 18,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "west",
+   "amco": [
+    103303
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874401",
+   "group": "calle17",
+   "x": 81.8,
+   "z": 1013.5,
+   "areaM2": 15,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "west",
+   "amco": [
+    104292
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874402",
+   "group": "calle17",
+   "x": 82.2,
+   "z": 1009.8,
+   "areaM2": 17,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "west",
+   "amco": [
+    103303
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874403",
+   "group": "calle17",
+   "x": 80.4,
+   "z": 1000.2,
+   "areaM2": 43,
+   "referenceHeight": 9,
+   "floors": 3,
+   "frontFace": "west",
+   "amco": [
+    102272,
+    104294
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874404",
+   "group": "calle17",
+   "x": 79,
+   "z": 1006,
+   "areaM2": 20,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "west",
+   "amco": [
+    103303
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874405",
+   "group": "calle17",
+   "x": 98.3,
+   "z": 1002.5,
+   "areaM2": 54,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "north",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569874406",
+   "group": "calle17",
+   "x": 92.2,
+   "z": 1001.4,
+   "areaM2": 36,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "north",
+   "amco": [
+    103302
+   ]
+  },
+  {
+   "id": "bld_osm_w1569874407",
+   "group": "calle17",
+   "x": 90.9,
+   "z": 1010.6,
+   "areaM2": 54,
+   "referenceHeight": 9,
+   "floors": 3,
+   "frontFace": "west",
+   "amco": [
+    104663
+   ]
+  },
+  {
+   "id": "bld_osm_w1569880174",
+   "group": "calle17",
+   "x": 141.2,
+   "z": 963.7,
+   "areaM2": 311,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    230456,
+    230464
+   ]
+  },
+  {
+   "id": "bld_osm_w1569880175",
+   "group": "calle17",
+   "x": 139.9,
+   "z": 974.8,
+   "areaM2": 88,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "west",
+   "amco": [
+    230712,
+    231573
+   ]
+  },
+  {
+   "id": "bld_osm_w1569880176",
+   "group": "calle17",
+   "x": 139.3,
+   "z": 981,
+   "areaM2": 132,
+   "referenceHeight": 9,
+   "floors": 4,
+   "frontFace": "west",
+   "amco": [
+    230463
+   ]
+  },
+  {
+   "id": "bld_osm_w1569880177",
+   "group": "calle17",
+   "x": 138.9,
+   "z": 987.8,
+   "areaM2": 107,
+   "referenceHeight": 9,
+   "floors": 3,
+   "frontFace": "south",
+   "amco": [
+    230462
+   ]
+  },
+  {
+   "id": "bld_osm_w1569880178",
+   "group": "calle17",
+   "x": 161.7,
+   "z": 993.5,
+   "areaM2": 60,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569880748",
+   "group": "calle17",
+   "x": 150,
+   "z": 992.7,
+   "areaM2": 32,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569880749",
+   "group": "calle17",
+   "x": 157.3,
+   "z": 988.6,
+   "areaM2": 76,
+   "referenceHeight": 9,
+   "floors": 3,
+   "frontFace": "south",
+   "amco": [
+    230461
+   ]
+  },
+  {
+   "id": "bld_osm_w1569880750",
+   "group": "calle17",
+   "x": 160.5,
+   "z": 963.8,
+   "areaM2": 287,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "north",
+   "amco": [
+    230457
+   ]
+  },
+  {
+   "id": "bld_osm_w1569880751",
+   "group": "calle17",
+   "x": 158.5,
+   "z": 978.7,
+   "areaM2": 321,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    230459,
+    230460
+   ]
+  },
+  {
+   "id": "bld_osm_w1569936829",
+   "group": "terminal",
+   "x": -59.4,
+   "z": 1126.2,
+   "areaM2": 144,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    229818
+   ]
+  },
+  {
+   "id": "bld_osm_w1569936830",
+   "group": "terminal",
+   "x": -44.7,
+   "z": 1121.1,
+   "areaM2": 162,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    229818
+   ]
+  },
+  {
+   "id": "bld_osm_w1569936831",
+   "group": "terminal",
+   "x": -23.2,
+   "z": 1116.2,
+   "areaM2": 267,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    229818
+   ]
+  },
+  {
+   "id": "bld_osm_w1569936843",
+   "group": "terminal",
+   "x": 36.8,
+   "z": 1104.1,
+   "areaM2": 44,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569936844",
+   "group": "terminal",
+   "x": 25.8,
+   "z": 1102.1,
+   "areaM2": 41,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    229817
+   ]
+  },
+  {
+   "id": "bld_osm_w1569936845",
+   "group": "terminal",
+   "x": 26.8,
+   "z": 1096,
+   "areaM2": 37,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    229817
+   ]
+  },
+  {
+   "id": "bld_osm_w1569936846",
+   "group": "terminal",
+   "x": 19.7,
+   "z": 1101.2,
+   "areaM2": 41,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    229817
+   ]
+  },
+  {
+   "id": "bld_osm_w1569936847",
+   "group": "terminal",
+   "x": 20.6,
+   "z": 1095,
+   "areaM2": 37,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    229817
+   ]
+  },
+  {
+   "id": "bld_osm_w1569936848",
+   "group": "terminal",
+   "x": 13.6,
+   "z": 1100.3,
+   "areaM2": 39,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    229817
+   ]
+  },
+  {
+   "id": "bld_osm_w1569936850",
+   "group": "terminal",
+   "x": 7.6,
+   "z": 1099.4,
+   "areaM2": 41,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    229817
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949204",
+   "group": "terminal",
+   "x": 23.5,
+   "z": 1116.7,
+   "areaM2": 51,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "north",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569949205",
+   "group": "terminal",
+   "x": 17,
+   "z": 1118.4,
+   "areaM2": 83,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    105153
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949206",
+   "group": "terminal",
+   "x": 10.8,
+   "z": 1123,
+   "areaM2": 98,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    105152
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949207",
+   "group": "terminal",
+   "x": 3.9,
+   "z": 1125.6,
+   "areaM2": 96,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    105151
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949208",
+   "group": "terminal",
+   "x": -2.9,
+   "z": 1128.2,
+   "areaM2": 97,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    268122
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949209",
+   "group": "terminal",
+   "x": -9.9,
+   "z": 1130.8,
+   "areaM2": 95,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    105149
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949210",
+   "group": "terminal",
+   "x": -16.7,
+   "z": 1133.5,
+   "areaM2": 96,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    105150
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949211",
+   "group": "terminal",
+   "x": -23.7,
+   "z": 1136.1,
+   "areaM2": 98,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    107279
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949212",
+   "group": "terminal",
+   "x": -30.8,
+   "z": 1138.3,
+   "areaM2": 107,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    105466,
+    107280
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949213",
+   "group": "terminal",
+   "x": -58.7,
+   "z": 1142.8,
+   "areaM2": 401,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "west",
+   "amco": [
+    229815,
+    230363
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949215",
+   "group": "terminal",
+   "x": -79.9,
+   "z": 1134,
+   "areaM2": 21,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569949221",
+   "group": "terminal",
+   "x": -96.8,
+   "z": 1150.7,
+   "areaM2": 12,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    229816
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949223",
+   "group": "terminal",
+   "x": -75.1,
+   "z": 1145.3,
+   "areaM2": 97,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    105465
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949224",
+   "group": "terminal",
+   "x": -82.5,
+   "z": 1144.2,
+   "areaM2": 90,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    105166
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949227",
+   "group": "terminal",
+   "x": -89.3,
+   "z": 1141.5,
+   "areaM2": 107,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    103400
+   ]
+  },
+  {
+   "id": "bld_osm_w1569949229",
+   "group": "terminal",
+   "x": -96.6,
+   "z": 1140.6,
+   "areaM2": 130,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    229816
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956523",
+   "group": "terminal",
+   "x": 142.6,
+   "z": 1089.3,
+   "areaM2": 30,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956524",
+   "group": "terminal",
+   "x": 137.4,
+   "z": 1086.9,
+   "areaM2": 34,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956525",
+   "group": "terminal",
+   "x": 146,
+   "z": 1084.3,
+   "areaM2": 49,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956526",
+   "group": "terminal",
+   "x": 136.9,
+   "z": 1081.4,
+   "areaM2": 38,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956527",
+   "group": "calle17",
+   "x": 153.5,
+   "z": 1016.8,
+   "areaM2": 51,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    173040
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956528",
+   "group": "calle17",
+   "x": 139.5,
+   "z": 1041.9,
+   "areaM2": 14,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956529",
+   "group": "calle17",
+   "x": 134.6,
+   "z": 1050.7,
+   "areaM2": 19,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "west",
+   "amco": [
+    173076
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956530",
+   "group": "terminal",
+   "x": 144.5,
+   "z": 1065.9,
+   "areaM2": 43,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956531",
+   "group": "terminal",
+   "x": 139.7,
+   "z": 1067.2,
+   "areaM2": 41,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956532",
+   "group": "terminal",
+   "x": 134.2,
+   "z": 1068.7,
+   "areaM2": 54,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956533",
+   "group": "calle17",
+   "x": 127.1,
+   "z": 1056.7,
+   "areaM2": 31,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956534",
+   "group": "calle17",
+   "x": 128.6,
+   "z": 1050.1,
+   "areaM2": 47,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956535",
+   "group": "calle17",
+   "x": 135,
+   "z": 1043.7,
+   "areaM2": 45,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "west",
+   "amco": [
+    173076
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956536",
+   "group": "calle17",
+   "x": 128.7,
+   "z": 1043.1,
+   "areaM2": 63,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "west",
+   "amco": [
+    173076
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956537",
+   "group": "calle17",
+   "x": 138.2,
+   "z": 1035,
+   "areaM2": 61,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "west",
+   "amco": [
+    173090
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956538",
+   "group": "calle17",
+   "x": 129.8,
+   "z": 1034.1,
+   "areaM2": 100,
+   "referenceHeight": 9,
+   "floors": 3,
+   "frontFace": "west",
+   "amco": [
+    173083
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956541",
+   "group": "calle17",
+   "x": 159.9,
+   "z": 1019,
+   "areaM2": 74,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "north",
+   "amco": [
+    230466
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956542",
+   "group": "calle17",
+   "x": 161,
+   "z": 1008.6,
+   "areaM2": 90,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "north",
+   "amco": [
+    230466
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956543",
+   "group": "calle17",
+   "x": 147.5,
+   "z": 1006.4,
+   "areaM2": 57,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    230652
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956544",
+   "group": "calle17",
+   "x": 153.2,
+   "z": 1006.2,
+   "areaM2": 58,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    173040
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956545",
+   "group": "calle17",
+   "x": 141.5,
+   "z": 1002.3,
+   "areaM2": 22,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "north",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956546",
+   "group": "calle17",
+   "x": 141.9,
+   "z": 1010.6,
+   "areaM2": 59,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "north",
+   "amco": [
+    173067
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956547",
+   "group": "calle17",
+   "x": 134.9,
+   "z": 1007,
+   "areaM2": 185,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "north",
+   "amco": [
+    173027,
+    230484
+   ]
+  },
+  {
+   "id": "bld_osm_w1569956548",
+   "group": "calle17",
+   "x": 139.2,
+   "z": 1026.2,
+   "areaM2": 54,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956549",
+   "group": "calle17",
+   "x": 130.4,
+   "z": 1025.2,
+   "areaM2": 90,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1569956550",
+   "group": "calle17",
+   "x": 135.3,
+   "z": 1019.1,
+   "areaM2": 81,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "west",
+   "amco": [
+    230484
+   ]
+  },
+  {
+   "id": "bld_osm_w1572120049",
+   "group": "terminal",
+   "x": 206,
+   "z": 1413.5,
+   "areaM2": 258,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1572120050",
+   "group": "terminal",
+   "x": 230.3,
+   "z": 1388.3,
+   "areaM2": 118,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1572120051",
+   "group": "terminal",
+   "x": 224.8,
+   "z": 1401.8,
+   "areaM2": 45,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1572120053",
+   "group": "terminal",
+   "x": 220,
+   "z": 1415.8,
+   "areaM2": 84,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574693475",
+   "group": "terminal",
+   "x": 212.8,
+   "z": 1534.6,
+   "areaM2": 377,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    464688,
+    464689,
+    464691,
+    464692,
+    464693,
+    464694,
+    464695,
+    464696,
+    464697,
+    464699,
+    464700,
+    464702,
+    464703,
+    464705,
+    464706,
+    464708,
+    464709,
+    464710,
+    464711,
+    464712,
+    464713,
+    464714,
+    464715,
+    464716,
+    464717,
+    464718,
+    464719,
+    464720,
+    464721,
+    464724,
+    464725,
+    464727,
+    464728,
+    464730,
+    464732,
+    464736,
+    464737,
+    464738,
+    464740,
+    464742,
+    464743,
+    464744,
+    464746,
+    464747,
+    464749,
+    464750,
+    464751,
+    464752,
+    464754,
+    464755,
+    464756,
+    464758,
+    464760,
+    464762,
+    464763,
+    464764,
+    464766,
+    464767,
+    464769,
+    464771,
+    464772,
+    464773,
+    464774,
+    464776,
+    464777,
+    464778,
+    464779,
+    464780,
+    464781,
+    464782,
+    464783,
+    464784,
+    464785,
+    464786,
+    464787,
+    464789,
+    464790,
+    464791,
+    464792,
+    464793,
+    464795,
+    464796,
+    464797,
+    464798,
+    464799,
+    464800,
+    464801,
+    464802,
+    464803,
+    464804,
+    483286,
+    510066,
+    510067,
+    510068,
+    510069,
+    510070,
+    510071,
+    510072,
+    510073,
+    510074,
+    510075,
+    510076,
+    510077,
+    510078,
+    510079,
+    510080,
+    510081,
+    510082,
+    510083,
+    510084,
+    512277,
+    512278
+   ]
+  },
+  {
+   "id": "bld_osm_w1574693477",
+   "group": "terminal",
+   "x": 236.9,
+   "z": 1449.2,
+   "areaM2": 15,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574693478",
+   "group": "terminal",
+   "x": 234.1,
+   "z": 1452.4,
+   "areaM2": 40,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "north",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574693479",
+   "group": "terminal",
+   "x": 209.9,
+   "z": 1480.8,
+   "areaM2": 110,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574693480",
+   "group": "terminal",
+   "x": 225.1,
+   "z": 1483.9,
+   "areaM2": 137,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574693481",
+   "group": "terminal",
+   "x": 211,
+   "z": 1460.3,
+   "areaM2": 279,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "north",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574957607",
+   "group": "terminal",
+   "x": 212.8,
+   "z": 1239,
+   "areaM2": 23,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    230618
+   ]
+  },
+  {
+   "id": "bld_osm_w1574957610",
+   "group": "terminal",
+   "x": 216.6,
+   "z": 1240.3,
+   "areaM2": 29,
+   "referenceHeight": 9,
+   "floors": 5,
+   "frontFace": "south",
+   "amco": [
+    230619
+   ]
+  },
+  {
+   "id": "bld_osm_w1574957611",
+   "group": "terminal",
+   "x": 222.1,
+   "z": 1239.6,
+   "areaM2": 61,
+   "referenceHeight": 9,
+   "floors": 3,
+   "frontFace": "south",
+   "amco": [
+    230620
+   ]
+  },
+  {
+   "id": "bld_osm_w1574957613",
+   "group": "terminal",
+   "x": 229.7,
+   "z": 1244,
+   "areaM2": 19,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    173078
+   ]
+  },
+  {
+   "id": "bld_osm_w1574957614",
+   "group": "terminal",
+   "x": 226.5,
+   "z": 1239.9,
+   "areaM2": 75,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    173078
+   ]
+  },
+  {
+   "id": "bld_osm_w1574957616",
+   "group": "terminal",
+   "x": 238.6,
+   "z": 1246.2,
+   "areaM2": 34,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574959377",
+   "group": "terminal",
+   "x": 201.1,
+   "z": 1233.8,
+   "areaM2": 65,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    230526,
+    230626
+   ]
+  },
+  {
+   "id": "bld_osm_w1574959378",
+   "group": "terminal",
+   "x": 195.1,
+   "z": 1234.2,
+   "areaM2": 48,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    230627
+   ]
+  },
+  {
+   "id": "bld_osm_w1574959379",
+   "group": "terminal",
+   "x": 207.2,
+   "z": 1238,
+   "areaM2": 37,
+   "referenceHeight": 9,
+   "floors": 4,
+   "frontFace": "south",
+   "amco": [
+    230640
+   ]
+  },
+  {
+   "id": "bld_osm_w1574960995",
+   "group": "terminal",
+   "x": 116.6,
+   "z": 1246.3,
+   "areaM2": 19,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574960996",
+   "group": "terminal",
+   "x": 121.8,
+   "z": 1246.3,
+   "areaM2": 69,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574960998",
+   "group": "terminal",
+   "x": 150.7,
+   "z": 1243.4,
+   "areaM2": 70,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    173066
+   ]
+  },
+  {
+   "id": "bld_osm_w1574960999",
+   "group": "terminal",
+   "x": 155.2,
+   "z": 1248.6,
+   "areaM2": 19,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    237878
+   ]
+  },
+  {
+   "id": "bld_osm_w1574961000",
+   "group": "terminal",
+   "x": 154,
+   "z": 1243.6,
+   "areaM2": 22,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    173066
+   ]
+  },
+  {
+   "id": "bld_osm_w1574961001",
+   "group": "terminal",
+   "x": 154,
+   "z": 1238.9,
+   "areaM2": 15,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    173066
+   ]
+  },
+  {
+   "id": "bld_osm_w1574961002",
+   "group": "terminal",
+   "x": 160,
+   "z": 1242.1,
+   "areaM2": 80,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    237878
+   ]
+  },
+  {
+   "id": "bld_osm_w1574961003",
+   "group": "terminal",
+   "x": 164.5,
+   "z": 1244.6,
+   "areaM2": 33,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    237878
+   ]
+  },
+  {
+   "id": "bld_osm_w1574961004",
+   "group": "terminal",
+   "x": 162.7,
+   "z": 1237.2,
+   "areaM2": 23,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    237878
+   ]
+  },
+  {
+   "id": "bld_osm_w1574961007",
+   "group": "terminal",
+   "x": 169.5,
+   "z": 1242,
+   "areaM2": 25,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574961008",
+   "group": "terminal",
+   "x": 167.6,
+   "z": 1235,
+   "areaM2": 16,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574961009",
+   "group": "terminal",
+   "x": 171.9,
+   "z": 1234.8,
+   "areaM2": 40,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    173080
+   ]
+  },
+  {
+   "id": "bld_osm_w1574961011",
+   "group": "terminal",
+   "x": 173.7,
+   "z": 1242.1,
+   "areaM2": 39,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    173080
+   ]
+  },
+  {
+   "id": "bld_osm_w1574961012",
+   "group": "terminal",
+   "x": 179.5,
+   "z": 1238.2,
+   "areaM2": 26,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574961013",
+   "group": "terminal",
+   "x": 180.4,
+   "z": 1242,
+   "areaM2": 27,
+   "referenceHeight": 9,
+   "floors": 2,
+   "frontFace": "south",
+   "amco": [
+    230624
+   ]
+  },
+  {
+   "id": "bld_osm_w1574961014",
+   "group": "terminal",
+   "x": 184.8,
+   "z": 1237.2,
+   "areaM2": 20,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574961015",
+   "group": "terminal",
+   "x": 188.2,
+   "z": 1240.9,
+   "areaM2": 17,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "south",
+   "amco": [
+    230625
+   ]
+  },
+  {
+   "id": "bld_osm_w1574961016",
+   "group": "terminal",
+   "x": 189.1,
+   "z": 1237.9,
+   "areaM2": 18,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574961017",
+   "group": "terminal",
+   "x": 188.4,
+   "z": 1234.6,
+   "areaM2": 17,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1574961018",
+   "group": "terminal",
+   "x": 107.7,
+   "z": 1238.6,
+   "areaM2": 35,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1575035023",
+   "group": "terminal",
+   "x": 211.8,
+   "z": 1304.1,
+   "areaM2": 52,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "north",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1575035024",
+   "group": "terminal",
+   "x": 196.7,
+   "z": 1341,
+   "areaM2": 88,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1575035030",
+   "group": "terminal",
+   "x": 295.4,
+   "z": 1334.3,
+   "areaM2": 304,
+   "referenceHeight": 9,
+   "floors": 6,
+   "frontFace": "south",
+   "amco": [
+    242693
+   ]
+  },
+  {
+   "id": "bld_osm_w1575035031",
+   "group": "terminal",
+   "x": 331.7,
+   "z": 1341.9,
+   "areaM2": 426,
+   "referenceHeight": 9,
+   "floors": 6,
+   "frontFace": "south",
+   "amco": [
+    242693
+   ]
+  },
+  {
+   "id": "bld_osm_w1575035032",
+   "group": "terminal",
+   "x": 312.7,
+   "z": 1343.5,
+   "areaM2": 109,
+   "referenceHeight": 9,
+   "floors": 6,
+   "frontFace": "south",
+   "amco": [
+    242693
+   ]
+  },
+  {
+   "id": "bld_osm_w1575835117",
+   "group": "terminal",
+   "x": 258.6,
+   "z": 1453.7,
+   "areaM2": 802,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w1577199570",
+   "group": "calle17",
+   "x": 80.4,
+   "z": 919,
+   "areaM2": 29,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    501968
+   ]
+  },
+  {
+   "id": "bld_osm_w1577199571",
+   "group": "calle17",
+   "x": 108.2,
+   "z": 934.7,
+   "areaM2": 56,
+   "referenceHeight": 9,
+   "floors": 1,
+   "frontFace": "east",
+   "amco": [
+    501966
+   ]
+  },
+  {
+   "id": "bld_osm_w540861343",
+   "group": "terminal",
+   "x": 79.6,
+   "z": 1473.1,
+   "areaM2": 40,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w540861344",
+   "group": "terminal",
+   "x": 78,
+   "z": 1482,
+   "areaM2": 52,
+   "referenceHeight": 12,
+   "floors": null,
+   "frontFace": "west",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w591880213",
+   "group": "terminal",
+   "x": 18.4,
+   "z": 1370.4,
+   "areaM2": 45,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "north",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w591880215",
+   "group": "terminal",
+   "x": -19.6,
+   "z": 1396.2,
+   "areaM2": 309,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "north",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w591880227",
+   "group": "terminal",
+   "x": -50.3,
+   "z": 1357.5,
+   "areaM2": 514,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "east",
+   "amco": []
+  },
+  {
+   "id": "bld_osm_w769975954",
+   "group": "terminal",
+   "x": -75.7,
+   "z": 1437,
+   "areaM2": 345,
+   "referenceHeight": 9,
+   "floors": null,
+   "frontFace": "south",
+   "amco": []
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+{
+  "capturedAt": "2026-12-02T04:11:05.042Z",
+  "summary": {
+    "landmarksTotal": 4,
+    "landmarksGroundedOk": 2,
+    "environmentAssetsTotal": 1,
+    "environmentAssetsOk": 1,
+    "urbanElementsTotal": 25,
+    "urbanElementsFlaggedCount": 0
+  },
+  "landmarks": [
+    {
+      "id": "parque-arboleda",
+      "buildingId": "bld_osm_w131705685",
+      "boxMinY": 16.544,
+      "boxMaxY": 60.644,
+      "size": [
+        96.53,
+        44.1,
+        168.018
+      ],
+      "centerXZ": [
+        1194.935,
+        763.88
+      ],
+      "effectiveMinGroundY": 14.478,
+      "deltaAboveMinGroundM": 2.066,
+      "plinthCoveredOk": true,
+      "groundedOk": true
+    },
+    {
+      "id": "west-torre-malaga",
+      "buildingId": "bld_osm_w806206509",
+      "boxMinY": 20.749,
+      "boxMaxY": 42.149,
+      "size": [
+        28.63,
+        21.4,
+        31.39
+      ],
+      "centerXZ": [
+        1143.385,
+        750.225
+      ],
+      "effectiveMinGroundY": 19.745,
+      "deltaAboveMinGroundM": 1.004,
+      "plinthCoveredOk": false,
+      "groundedOk": false
+    },
+    {
+      "id": "east-corner-calle5",
+      "buildingId": "bld_osm_w806206945",
+      "boxMinY": 30.839,
+      "boxMaxY": 40.94,
+      "size": [
+        13.45,
+        10.1,
+        13.46
+      ],
+      "centerXZ": [
+        1262.855,
+        841.5
+      ],
+      "effectiveMinGroundY": 29.683,
+      "deltaAboveMinGroundM": 1.156,
+      "plinthCoveredOk": false,
+      "groundedOk": false
+    },
+    {
+      "id": "south-circunvalar-plaza",
+      "buildingId": "bld_osm_w1576121840",
+      "boxMinY": 28.14,
+      "boxMaxY": 36.24,
+      "size": [
+        16.08,
+        8.1,
+        15.72
+      ],
+      "centerXZ": [
+        1192.71,
+        878.235
+      ],
+      "effectiveMinGroundY": 28.092,
+      "deltaAboveMinGroundM": 0.048,
+      "plinthCoveredOk": false,
+      "groundedOk": true
+    }
+  ],
+  "environmentAssets": [
+    {
+      "id": "parque-arboleda-entorno",
+      "anchorDeltaM": 0,
+      "boxMinY": 12.8,
+      "boxMaxY": 29.745,
+      "groundAtAnchor": 18.48,
+      "skirtOk": true
+    }
+  ],
+  "urbanElements": [
+    {
+      "id": "arboleda-guayacan-nw",
+      "x": 1169.5,
+      "z": 847.2,
+      "groundAtXZ": 27.787,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-alcorque-w1",
+      "x": 1181.5,
+      "z": 849,
+      "groundAtXZ": 27.129,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-guayacan-w2",
+      "x": 1189.5,
+      "z": 850.3,
+      "groundAtXZ": 26.616,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-alcorque-portal-w",
+      "x": 1206.5,
+      "z": 851.8,
+      "groundAtXZ": 26.007,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-guayacan-portal-e",
+      "x": 1223.5,
+      "z": 853.2,
+      "groundAtXZ": 26.612,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-alcorque-se",
+      "x": 1236,
+      "z": 854.6,
+      "groundAtXZ": 27.37,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "circunvalar-sur-guayacan-1",
+      "x": 1172,
+      "z": 867.2,
+      "groundAtXZ": 29.977,
+      "expectedY": 28.95,
+      "boxMinY": 28.95,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "circunvalar-sur-guayacan-2",
+      "x": 1196,
+      "z": 869.6,
+      "groundAtXZ": 27.923,
+      "expectedY": 28.95,
+      "boxMinY": 28.95,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "circunvalar-sur-alcorque-3",
+      "x": 1218,
+      "z": 871.8,
+      "groundAtXZ": 28.377,
+      "expectedY": 28.95,
+      "boxMinY": 28.95,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "circunvalar-sur-guayacan-4",
+      "x": 1234,
+      "z": 873.4,
+      "groundAtXZ": 29.653,
+      "expectedY": 28.95,
+      "boxMinY": 28.95,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "cra12bis-tree-1",
+      "x": 1164,
+      "z": 678.5,
+      "groundAtXZ": 17.615,
+      "expectedY": 17.615,
+      "boxMinY": 17.615,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "cra12bis-tree-2",
+      "x": 1184,
+      "z": 679.8,
+      "groundAtXZ": 17.411,
+      "expectedY": 17.411,
+      "boxMinY": 17.411,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "cra12bis-tree-3",
+      "x": 1205,
+      "z": 681.2,
+      "groundAtXZ": 15.913,
+      "expectedY": 15.913,
+      "boxMinY": 15.913,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "cra12bis-tree-4",
+      "x": 1226,
+      "z": 682.8,
+      "groundAtXZ": 14.806,
+      "expectedY": 14.806,
+      "boxMinY": 14.806,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-paradero-1",
+      "x": 1186.5,
+      "z": 849.2,
+      "groundAtXZ": 26.738,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-semaforo-calle5",
+      "x": 1241,
+      "z": 855.6,
+      "groundAtXZ": 28.79,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-semaforo-calle6",
+      "x": 1166.5,
+      "z": 847.2,
+      "groundAtXZ": 28.192,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-reciclaje-1",
+      "x": 1219.8,
+      "z": 847.5,
+      "groundAtXZ": 25.837,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-lamp-1",
+      "x": 1176,
+      "z": 848.4,
+      "groundAtXZ": 27.375,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-lamp-2",
+      "x": 1201,
+      "z": 851,
+      "groundAtXZ": 26.072,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-lamp-3",
+      "x": 1229,
+      "z": 853.8,
+      "groundAtXZ": 26.728,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-lamp-sur-1",
+      "x": 1184,
+      "z": 868.4,
+      "groundAtXZ": 28.679,
+      "expectedY": 28.95,
+      "boxMinY": 28.95,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-lamp-sur-2",
+      "x": 1212,
+      "z": 871.2,
+      "groundAtXZ": 28.1,
+      "expectedY": 28.95,
+      "boxMinY": 28.95,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-baranda-1",
+      "x": 1191.5,
+      "z": 849.8,
+      "groundAtXZ": 26.446,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    },
+    {
+      "id": "arboleda-baranda-2",
+      "x": 1231.5,
+      "z": 853.8,
+      "groundAtXZ": 26.74,
+      "expectedY": 26.85,
+      "boxMinY": 26.85,
+      "deltaM": 0,
+      "flagged": false
+    }
+  ]
+}

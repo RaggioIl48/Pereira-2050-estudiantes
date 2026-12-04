@@ -1,0 +1,83 @@
+
+Running 3 tests using 1 worker
+
+(node:52588) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:52588) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 city-improvements.spec.cjs:38:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ imports, transforms, saves and reloads a self-contained Blender exterior (2.1m)
+(node:13572) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:13572) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  2 city-improvements.spec.cjs:90:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ rejects external model resources without changing the city (2.0m)
+(node:25112) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25112) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  3 prompt4.spec.cjs:76:31 ÔÇ║ 4A: orbit, top and walk cameras open on the same point and switch with Shift+1, 2, 3 (1.1m)
+
+
+  1) city-improvements.spec.cjs:38:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ imports, transforms, saves and reloads a self-contained Blender exterior
+
+    [31mTest timeout of 120000ms exceeded.[39m
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m
+
+    Locator: getByTestId('attribution')
+    Expected: visible
+    Received: <element(s) not found>
+    Call log:
+      [2m- expect.toBeVisible with timeout 60000ms[22m
+    [2m  - waiting for getByTestId('attribution')[22m
+
+
+      77 |     await page.waitForTimeout(2500);
+      78 |     await page.reload();
+    > 79 |     await (0, import_static_fixture.expect)(page.getByTestId("attribution")).toBeVisible({ timeout: 6e4 });
+         |                                                                              ^
+      80 |     if (!await page.getByTestId("toolbox").isVisible()) {
+      81 |       await page.getByTestId("toolbox-toggle").click();
+      82 |     }
+
+        at C:\Users\Usuario Admin\Documents\Claude projects\Pereira 3D\.worktrees\pereira-2050-gran-consolidacion\dist\gran-consolidacion\browserqa\specs\city-improvements.spec.cjs:79:78
+
+  2) city-improvements.spec.cjs:90:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ rejects external model resources without changing the city
+
+    [31mTest timeout of 120000ms exceeded.[39m
+
+    Error: locator.setInputFiles: Test timeout of 120000ms exceeded.
+    Call log:
+      [2m- waiting for getByTestId('model-import-input')[22m
+
+
+      92 |     await page.getByTestId("toolbox-toggle").click();
+      93 |     const before = await page.getByTestId("outliner").textContent();
+    > 94 |     await page.getByTestId("model-import-input").setInputFiles({
+         |     ^
+      95 |       name: "External.glb",
+      96 |       mimeType: "model/gltf-binary",
+      97 |       buffer: Buffer.from((0, import_modelGlb.modelGlb)("https://example.com/mesh.bin"))
+
+        at C:\Users\Usuario Admin\Documents\Claude projects\Pereira 3D\.worktrees\pereira-2050-gran-consolidacion\dist\gran-consolidacion\browserqa\specs\city-improvements.spec.cjs:94:5
+
+  3) prompt4.spec.cjs:76:31 ÔÇ║ 4A: orbit, top and walk cameras open on the same point and switch with Shift+1, 2, 3
+
+    Error: Timeout 5000ms exceeded while waiting on the predicate
+
+       98 |   await page.screenshot({ path: import_node_path.default.join(EVIDENCE_DIR, "4A-2-cenital.png") });
+       99 |   await page.keyboard.press("Shift+Digit3");
+    > 100 |   await import_static_fixture.expect.poll(async () => (await editorState(page)).viewMode).toBe("walk");
+          |   ^
+      101 |   await page.waitForTimeout(2500);
+      102 |   const walk = await cameraXZ(page);
+      103 |   (0, import_static_fixture.expect)(Math.hypot(walk.x - 2077.5, walk.z - 81.5)).toBeLessThan(40);
+
+        at C:\Users\Usuario Admin\Documents\Claude projects\Pereira 3D\.worktrees\pereira-2050-gran-consolidacion\dist\gran-consolidacion\browserqa\specs\prompt4.spec.cjs:100:3
+
+  Slow test file: prompt4.spec.cjs (1.1m)
+  Consider splitting slow test files to speed up parallel execution
+  3 failed
+    city-improvements.spec.cjs:38:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ imports, transforms, saves and reloads a self-contained Blender exterior
+    city-improvements.spec.cjs:90:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ rejects external model resources without changing the city
+    prompt4.spec.cjs:76:31 ÔÇ║ 4A: orbit, top and walk cameras open on the same point and switch with Shift+1, 2, 3

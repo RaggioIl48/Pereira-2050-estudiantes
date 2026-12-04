@@ -1,0 +1,5 @@
+{"file":"public/models/zones/arboleda-pinares/villa-italia.glb","size":[21.5,6.4927215576171875,13.699999809265137],"tris":1964}
+{"file":"public/models/zones/la-rebeca/parque-la-rebeca.glb","size":[49.4653434753418,9.229984283447266,43.20286178588867],"tris":2822}
+{"file":"public/models/zones/parque-libertad/estacion-libertad.glb","size":[6.479999542236328,4.440000057220459,25.799999237060547],"tris":336}
+{"file":"public/models/zones/parque-libertad/iglesia-la-valvanera.glb","size":[10.500679969787598,27.524999618530273,55.400001525878906],"tris":1200}
+{"file":"public/models/zones/parque-libertad/parque-la-libertad.glb","size":[84.41058349609375,12.30565881729126,92.20810317993164],"tris":3616}

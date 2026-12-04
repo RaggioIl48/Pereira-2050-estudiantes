@@ -1,0 +1,44 @@
+[
+  {
+    "id": "01-parque-la-rebeca-fuente-entorno",
+    "name": "01-parque-la-rebeca-fuente-entorno",
+    "position": [1515, 48.0, 690],
+    "target": [1534, 47.2, 684],
+    "fov": 54
+  },
+  {
+    "id": "02-arboleda-a-calle4-corredor",
+    "name": "02-arboleda-a-calle4-corredor",
+    "position": [1324, 48.2, 868],
+    "target": [1323, 43.0, 775],
+    "fov": 54
+  },
+  {
+    "id": "03-manzana-superior-torres-8p",
+    "name": "03-manzana-superior-torres-8p",
+    "position": [1416, 51.0, 770],
+    "target": [1358, 49.0, 748],
+    "fov": 54
+  },
+  {
+    "id": "04-popular-modelo-calles-superiores",
+    "name": "04-popular-modelo-calles-superiores",
+    "position": [1410, 56.0, 588],
+    "target": [1445, 48.0, 675],
+    "fov": 54
+  },
+  {
+    "id": "05-comfamiliar-entorno-sur-circunvalar",
+    "name": "05-comfamiliar-entorno-sur-circunvalar",
+    "position": [1518, 33.5, 948],
+    "target": [1522, 36.0, 885],
+    "fov": 54
+  },
+  {
+    "id": "06-corredor-completo-aerea",
+    "name": "06-corredor-completo-aerea",
+    "position": [1235, 175.0, 985],
+    "target": [1475, 42.0, 735],
+    "fov": 50
+  }
+]

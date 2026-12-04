@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "Pereira 2050 — Biblioteca de Vehículos Urbanos",
+  "authoringEnvironment": {
+    "tool": "Blender 5.2.2 LTS",
+    "mode": "headless bpy pipeline (Blender MCP server was not active in session)"
+  },
+  "conventions": {
+    "units": "meters",
+    "forwardAxis": "+Z",
+    "upAxis": "+Y",
+    "rightSidewalkAxis": "-X",
+    "leftDriverAxis": "+X",
+    "pivot": "ground_center (minY = 0.000m)",
+    "materialContract": "Kind_RRGGBB (compatible with surfaceMaterials.ts and standalone GLTFLoader)",
+    "compression": "none (no Draco, Meshopt, or KTX2)",
+    "orientationNote": "Matches VEHICLE_FORWARD_AXIS (+Z) in src/scene/geometry/vehicleGeometry.ts. Legacy static props/street-props.glb and bolivar-desnudo.glb use +X."
+  },
+  "textures": [
+    "art/vehicles/textures/buseta_livery_albedo.png",
+    "art/vehicles/textures/compacto_detail_albedo.png",
+    "art/vehicles/textures/moto_detail_albedo.png",
+    "art/vehicles/textures/taxi_livery_albedo.png",
+    "art/vehicles/textures/vehicle_tire_albedo.png",
+    "art/vehicles/textures/vehicle_tire_normal.png",
+    "art/vehicles/textures/vehicle_tire_roughness.png"
+  ],
+  "materialsLibrary": "models/vehicles/materials-library.json",
+  "lineupBlend": "art/vehicles/blend/pereira_vehicles_lineup.blend",
+  "lineupRenders": {
+    "lineup": "docs/evidence/G1/VEHICLES-LIB-1/lineup-4-vehiculos-escala.png",
+    "steeringAnimation": "docs/evidence/G1/VEHICLES-LIB-1/animacion-ruedas-giro.png"
+  },
+  "vehicles": [
+    {
+      "id": "taxi-urbano",
+      "displayName": "Taxi amarillo urbano",
+      "category": "public_taxi",
+      "glbPath": "models/vehicles/taxi-urbano.glb",
+      "blendPath": "art/vehicles/blend/taxi-urbano.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "driverSideAxis": "+X",
+      "sidewalkSideAxis": "-X",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Centered in X/Z on tire ground contact plane Y=0.000m"
+      },
+      "dimensionsM": {
+        "width": 1.84,
+        "height": 1.5775,
+        "length": 4.015
+      },
+      "wheelRadiusM": {
+        "front": 0.29,
+        "rear": 0.29
+      },
+      "triangleCount": 2960,
+      "vertexCount": 3228,
+      "sizeBytes": 158668,
+      "sha256": "287ef0ed365c3d21668971a328d905557105db50842ee5b79b163288fb8a6a7a",
+      "nodeCount": 8,
+      "nodes": [
+        "chassis_body",
+        "wheel_fl",
+        "steer_fl",
+        "wheel_fr",
+        "steer_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "taxi_urbano_root"
+      ],
+      "materials": [
+        "CarPaint_f2b705",
+        "Paint_22262b",
+        "Glass_1d2833",
+        "Rubber_23252a",
+        "Emissive_fff2c2",
+        "Metal_b8bfc7",
+        "Emissive_fff2c8",
+        "Emissive_f59e0b",
+        "Emissive_d92626",
+        "Paint_eab308",
+        "Rubber_1c1e22",
+        "Metal_5d646d"
+      ],
+      "embeddedImages": 4,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "animationHierarchy": {
+        "root": "taxi_urbano_root",
+        "chassis": "chassis_body",
+        "steeringNodes": [
+          "steer_fl",
+          "steer_fr"
+        ],
+        "wheelNodes": [
+          "wheel_fl",
+          "wheel_fr",
+          "wheel_rl",
+          "wheel_rr"
+        ],
+        "wheelSpinAxis": "+X",
+        "steeringAxis": "+Y"
+      },
+      "renders": [
+        "docs/evidence/G1/VEHICLES-LIB-1/taxi-urbano-34-frontal.png",
+        "docs/evidence/G1/VEHICLES-LIB-1/taxi-urbano-34-trasera.png",
+        "docs/evidence/G1/VEHICLES-LIB-1/taxi-urbano-perfil.png"
+      ],
+      "notes": "Referente proporcional sedán compacto colombiano (~3.96m), aviso TAXI y franja ajedrezada sutil."
+    },
+    {
+      "id": "buseta-urbana",
+      "displayName": "Buseta de transporte público",
+      "category": "public_buseta",
+      "glbPath": "models/vehicles/buseta-urbana.glb",
+      "blendPath": "art/vehicles/blend/buseta-urbana.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "driverSideAxis": "+X",
+      "sidewalkSideAxis": "-X",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Centered in X/Z on tire ground contact plane Y=0.000m"
+      },
+      "dimensionsM": {
+        "width": 2.48,
+        "height": 2.94,
+        "length": 7.5
+      },
+      "wheelRadiusM": {
+        "front": 0.44,
+        "rear": 0.44
+      },
+      "triangleCount": 3512,
+      "vertexCount": 4258,
+      "sizeBytes": 198300,
+      "sha256": "5a47dbb5c50034d00f7ef0927167c888b186e0ba4a42832201799ce79365e2f3",
+      "nodeCount": 8,
+      "nodes": [
+        "chassis_body",
+        "wheel_fl",
+        "steer_fl",
+        "wheel_fr",
+        "steer_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "buseta_urbana_root"
+      ],
+      "materials": [
+        "CarPaint_f0f3f6",
+        "Paint_22262b",
+        "Glass_1d2833",
+        "Rubber_23252a",
+        "Paint_dce1e6",
+        "Metal_5d646d",
+        "Emissive_ffae1a",
+        "Metal_262a30",
+        "Emissive_fff2c8",
+        "Emissive_f59e0b",
+        "Glass_293542",
+        "Paint_eab308",
+        "Emissive_d92626",
+        "Rubber_1c1e22",
+        "Metal_b8bfc7"
+      ],
+      "embeddedImages": 4,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "animationHierarchy": {
+        "root": "buseta_urbana_root",
+        "chassis": "chassis_body",
+        "steeringNodes": [
+          "steer_fl",
+          "steer_fr"
+        ],
+        "wheelNodes": [
+          "wheel_fl",
+          "wheel_fr",
+          "wheel_rl",
+          "wheel_rr"
+        ],
+        "wheelSpinAxis": "+X",
+        "steeringAxis": "+Y"
+      },
+      "renders": [
+        "docs/evidence/G1/VEHICLES-LIB-1/buseta-urbana-34-frontal.png",
+        "docs/evidence/G1/VEHICLES-LIB-1/buseta-urbana-34-trasera.png",
+        "docs/evidence/G1/VEHICLES-LIB-1/buseta-urbana-perfil.png"
+      ],
+      "notes": "Referente proporcional chasis NPR/NQR carrozado (~7.40m), puertas costado derecho (-X), rueda trasera doble y rutero LED ámbar."
+    },
+    {
+      "id": "compacto-urbano",
+      "displayName": "Automóvil compacto particular",
+      "category": "private_compact",
+      "glbPath": "models/vehicles/compacto-urbano.glb",
+      "blendPath": "art/vehicles/blend/compacto-urbano.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "driverSideAxis": "+X",
+      "sidewalkSideAxis": "-X",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Centered in X/Z on tire ground contact plane Y=0.000m"
+      },
+      "dimensionsM": {
+        "width": 1.9,
+        "height": 1.5394,
+        "length": 4.14
+      },
+      "wheelRadiusM": {
+        "front": 0.31,
+        "rear": 0.31
+      },
+      "triangleCount": 2944,
+      "vertexCount": 3272,
+      "sizeBytes": 156292,
+      "sha256": "216588a646ce93b421780c0f7398d2aaa460e440cdf8cfa22837be704f5e92d8",
+      "nodeCount": 8,
+      "nodes": [
+        "chassis_body",
+        "wheel_fl",
+        "steer_fl",
+        "wheel_fr",
+        "steer_fr",
+        "wheel_rl",
+        "wheel_rr",
+        "compacto_urbano_root"
+      ],
+      "materials": [
+        "CarPaint_315b80",
+        "Paint_22262b",
+        "Glass_1d2833",
+        "Rubber_23252a",
+        "Metal_b8bfc7",
+        "Emissive_f8fafc",
+        "Emissive_d92626",
+        "Paint_e8ecf0",
+        "Rubber_1c1e22",
+        "Metal_5d646d"
+      ],
+      "embeddedImages": 4,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "animationHierarchy": {
+        "root": "compacto_urbano_root",
+        "chassis": "chassis_body",
+        "steeringNodes": [
+          "steer_fl",
+          "steer_fr"
+        ],
+        "wheelNodes": [
+          "wheel_fl",
+          "wheel_fr",
+          "wheel_rl",
+          "wheel_rr"
+        ],
+        "wheelSpinAxis": "+X",
+        "steeringAxis": "+Y"
+      },
+      "renders": [
+        "docs/evidence/G1/VEHICLES-LIB-1/compacto-urbano-34-frontal.png",
+        "docs/evidence/G1/VEHICLES-LIB-1/compacto-urbano-34-trasera.png",
+        "docs/evidence/G1/VEHICLES-LIB-1/compacto-urbano-perfil.png"
+      ],
+      "notes": "Referente proporcional hatchback 5 puertas segmento B (~4.08m), alerón trasero y pintura azul acero metálica."
+    },
+    {
+      "id": "motocicleta-urbana",
+      "displayName": "Motocicleta urbana",
+      "category": "urban_motorcycle",
+      "glbPath": "models/vehicles/motocicleta-urbana.glb",
+      "blendPath": "art/vehicles/blend/motocicleta-urbana.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "driverSideAxis": "+X",
+      "sidewalkSideAxis": "-X",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Centered in X/Z on tire ground contact plane Y=0.000m"
+      },
+      "dimensionsM": {
+        "width": 0.78,
+        "height": 1.1025,
+        "length": 1.9601
+      },
+      "wheelRadiusM": {
+        "front": 0.3,
+        "rear": 0.3
+      },
+      "triangleCount": 2860,
+      "vertexCount": 3664,
+      "sizeBytes": 171436,
+      "sha256": "6b04d7f5c005353b310bc1e35a596964678769cf342991a4209550dc488a3ccc",
+      "nodeCount": 6,
+      "nodes": [
+        "chassis_body",
+        "fork_handlebar",
+        "wheel_front",
+        "steer_front",
+        "wheel_rear",
+        "motocicleta_urbana_root"
+      ],
+      "materials": [
+        "Metal_262a30",
+        "Metal_cfd6de",
+        "Rubber_23252a",
+        "Metal_8e959e",
+        "Metal_5d646d",
+        "CarPaint_b82323",
+        "Emissive_d92626",
+        "Paint_e8ecf0",
+        "Emissive_f59e0b",
+        "Emissive_fff2c8",
+        "Metal_b8bfc7",
+        "Glass_293542",
+        "Rubber_1c1e22"
+      ],
+      "embeddedImages": 4,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "animationHierarchy": {
+        "root": "motocicleta_urbana_root",
+        "chassis": "chassis_body",
+        "steeringNodes": [
+          "steer_front"
+        ],
+        "forkNode": "fork_handlebar",
+        "wheelNodes": [
+          "wheel_front",
+          "wheel_rear"
+        ],
+        "wheelSpinAxis": "+X",
+        "steeringAxis": "+Y"
+      },
+      "renders": [
+        "docs/evidence/G1/VEHICLES-LIB-1/motocicleta-urbana-34-frontal.png",
+        "docs/evidence/G1/VEHICLES-LIB-1/motocicleta-urbana-34-trasera.png",
+        "docs/evidence/G1/VEHICLES-LIB-1/motocicleta-urbana-perfil.png"
+      ],
+      "notes": "Referente proporcional motocicleta urbana 125-150cc (~1.98m), parrilla trasera, exosto en costado derecho (-X) y horquilla direccionable en steer_front."
+    }
+  ]
+}

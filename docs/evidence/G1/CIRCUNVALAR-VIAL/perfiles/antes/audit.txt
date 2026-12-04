@@ -1,0 +1,202 @@
+# Circunvalar La Rebeca–Arboleda · baseline (sin rasante del corredor)
+longitud 838.1 m · pendiente máx. (10 m) 35.33% en s=332.22 (road_osm_375279948)
+quiebre máx. de rasante 21.69% en s=342.253 (road_osm_375279948)
+escalón máx. de rueda 0.399 m en s=49.956 (road_osm_541950713) · brecha malla/perfil 0.575 m
+depresiones cerradas (≥1 m en ±60 m): s=216.686 road_osm_375279947 y=27.672 prof=4.927; s=407.969 road_osm_151768340 y=42.017 prof=2.153; s=596.667 road_osm_541950744 y=46.655 prof=1.343
+holgura sobre terreno 0.22..1.941 m
+recorrido A_rebeca_a_arboleda: pendiente 10 m 33.80% · quiebre 21.00% · escalón 0.971 m en s=790.628 (road_osm_541950713) · brecha malla/perfil 1.02 m
+recorrido B_arboleda_a_rebeca: pendiente 10 m 34.60% · quiebre 20.10% · escalón 0.305 m en s=88.683 (road_osm_375279946) · brecha malla/perfil 0.372 m
+## Nodos
+road_osm_541950713 Avenida Circunvalar w=10.5 graded=false
+  node_541950713_0_0 (998.49,800.78) raw=22.191 ground=22.92 road=23.14 wheel=23.14
+  node_541950713_0_1 (1013.32,815.87) raw=21.496 ground=21.518 road=22.635 wheel=22.635
+  node_541950713_0_2 (1023.84,826.4) raw=22.797 ground=22.797 road=23.812 wheel=23.847
+  node_541950713_0_3 (1036.86,835.53) raw=25.735 ground=25.735 road=27.158 wheel=27.158
+road_osm_541951069 Avenida Circunvalar w=10.5 graded=false
+  node_541951069_0_0 (1036.86,835.53) raw=25.735 ground=25.735 road=27.158 wheel=27.158
+  node_541951069_0_1 (1048.29,840.99) raw=28.627 ground=28.627 road=29.662 wheel=29.662
+road_osm_375279946 Avenida Circunvalar w=10.5 graded=false
+  node_375279946_0_0 (1048.29,840.99) raw=28.627 ground=28.627 road=29.662 wheel=29.662
+  node_375279946_0_1 (1057.71,842.59) raw=30.297 ground=30.297 road=31.13 wheel=31.13
+  node_375279946_0_2 (1074.07,844.88) raw=32.979 ground=32.979 road=33.875 wheel=33.91
+  node_375279946_0_3 (1086.13,846.67) raw=34.6 ground=34.6 road=35.033 wheel=35.068
+  node_375279946_0_4 (1100.8,848.74) raw=35.633 ground=35.633 road=36.098 wheel=36.098
+  node_375279946_0_5 (1151.29,854.3) raw=30.66 ground=30.66 road=31.546 wheel=31.546
+  node_375279946_0_6 (1152.13,854.4) raw=30.577 ground=30.577 road=31.504 wheel=31.504
+  node_375279946_0_7 (1156.8,854.98) raw=30.166 ground=30.166 road=31.364 wheel=31.364
+road_osm_375279947 Avenida Circunvalar w=10.5 graded=false
+  node_375279947_0_0 (1156.8,854.98) raw=30.166 ground=30.166 road=31.364 wheel=31.364
+  node_375279947_0_1 (1195.24,859.1) raw=26.893 ground=26.893 road=27.75 wheel=27.75
+  node_375279947_0_2 (1241.8,864.11) raw=29.808 ground=29.808 road=30.903 wheel=30.903
+  node_375279947_0_3 (1249.27,864.51) raw=30.974 ground=30.974 road=31.98 wheel=31.98
+road_osm_375279948 Avenida Circunvalar w=10.5 graded=false
+  node_375279948_0_0 (1249.27,864.51) raw=30.974 ground=30.974 road=31.98 wheel=31.98
+  node_375279948_0_1 (1252.23,865.02) raw=31.484 ground=31.484 road=32.093 wheel=32.093
+  node_375279948_0_2 (1324.94,873.84) raw=46.091 ground=46.091 road=47.352 wheel=47.352
+road_osm_151768340 Avenida Circunvalar w=10.5 graded=false
+  node_151768340_0_0 (1324.94,873.84) raw=46.091 ground=46.091 road=47.352 wheel=47.352
+  node_151768340_0_1 (1365.22,873.54) raw=45.585 ground=45.585 road=46.017 wheel=46.052
+  node_151768340_0_2 (1375.89,874.73) raw=42.497 ground=42.497 road=43.485 wheel=43.485
+  node_151768340_0_3 (1393.39,876.68) raw=41.314 ground=41.314 road=42.065 wheel=42.065
+road_osm_541943811 Avenida Circunvalar w=7 graded=false
+  node_541943811_0_0 (1393.39,876.68) raw=41.314 ground=41.314 road=42.065 wheel=42.065
+  node_541943811_0_1 (1416.05,853.88) raw=41.679 ground=41.679 road=42.909 wheel=42.909
+road_osm_541950712 Avenida Circunvalar w=10.5 graded=false
+  node_541950712_0_0 (1416.05,853.88) raw=41.679 ground=41.679 road=42.909 wheel=42.909
+  node_541950712_0_1 (1455.8,808.12) raw=44.25 ground=44.25 road=45.047 wheel=45.047
+road_osm_171236402 Avenida Circunvalar w=10.5 graded=false
+  node_171236402_0_0 (1455.8,808.12) raw=44.25 ground=44.25 road=45.047 wheel=45.047
+  node_171236402_0_1 (1464.75,796.59) raw=45.427 ground=45.427 road=46.223 wheel=46.258
+  node_171236402_0_2 (1480.97,774.33) raw=47.731 ground=47.731 road=48.158 wheel=48.187
+  node_171236402_0_3 (1482.31,772.48) raw=47.796 ground=47.796 road=48.151 wheel=48.151
+road_osm_541950744 Avenida Circunvalar w=10.5 graded=false
+  node_541950744_0_0 (1482.31,772.48) raw=47.796 ground=47.796 road=48.151 wheel=48.151
+  node_541950744_0_1 (1483.98,770.27) raw=47.858 ground=47.858 road=48.146 wheel=48.146
+  node_541950744_0_2 (1493.38,757.87) raw=47.59 ground=47.59 road=47.868 wheel=47.868
+  node_541950744_0_3 (1511.06,734.54) raw=45.808 ground=45.808 road=46.655 wheel=46.655
+road_osm_541943801 Avenida Circunvalar w=7 graded=false
+  node_541943801_0_0 (1511.06,734.54) raw=45.808 ground=45.808 road=46.655 wheel=46.655
+  node_541943801_0_1 (1523.6,716.66) raw=46.223 ground=46.223 road=47.039 wheel=47.039
+  node_541943801_0_2 (1525.24,714.16) raw=46.272 ground=46.272 road=47.339 wheel=47.339
+road_osm_541950745 Avenida Circunvalar w=10.5 graded=false
+  node_541950745_0_0 (1525.24,714.16) raw=46.272 ground=46.272 road=47.339 wheel=47.339
+  node_541950745_0_1 (1533.16,703.06) raw=46.244 ground=46.244 road=47.358 wheel=47.393
+  node_541950745_0_2 (1536.69,700.18) raw=46.43 ground=46.43 road=47.429 wheel=47.429
+  node_541950745_0_3 (1541.85,695.97) raw=46.703 ground=46.703 road=47.593 wheel=47.628
+  node_541950745_0_4 (1544.03,694.19) raw=46.818 ground=46.818 road=47.678 wheel=47.713
+  node_541950745_0_5 (1563.26,681.39) raw=48.33 ground=48.33 road=48.751 wheel=48.751
+road_osm_541950739 Avenida Circunvalar w=7 graded=false
+  node_541950739_0_0 (1563.26,681.39) raw=48.33 ground=48.33 road=48.751 wheel=48.751
+  node_541950739_0_1 (1565.68,680.09) raw=48.431 ground=48.431 road=48.767 wheel=48.767
+road_osm_541950742 Avenida Circunvalar w=10.5 graded=false
+  node_541950742_0_0 (1565.68,680.09) raw=48.431 ground=48.431 road=48.767 wheel=48.767
+  node_541950742_0_1 (1620.73,681.57) raw=44.414 ground=44.414 road=44.966 wheel=45.001
+  node_541950742_0_2 (1634.26,681.93) raw=43.91 ground=43.91 road=44.535 wheel=44.57
+  node_541950742_0_3 (1650.25,682.36) raw=43.96 ground=43.96 road=44.6 wheel=44.6
+road_osm_541943812 Avenida Circunvalar w=10.5 graded=false
+  node_541943812_0_0 (1650.25,682.36) raw=43.96 ground=43.96 road=44.6 wheel=44.6
+  node_541943812_0_1 (1658.58,682.45) raw=44.024 ground=44.024 road=44.616 wheel=44.616
+  node_541943812_0_2 (1672.77,682.93) raw=43.713 ground=43.713 road=44.345 wheel=44.345
+  node_541943812_0_3 (1721.44,684.58) raw=43.627 ground=43.627 road=43.92 wheel=43.92
+  node_541943812_0_4 (1728.7,684.83) raw=43.565 ground=43.565 road=43.901 wheel=43.901
+## Juntas (spread > 0.05 m)
+## Transversales (pendiente máx. 2 m a ≤40 m de la junta)
+road_osm_76225289 Calle 6 w=8 11.00%
+road_osm_541943827 Calle 6 w=8 16.00%
+road_osm_76225430 Calle 5 w=8 6.70%
+road_osm_76460046 Calle 5 w=8 23.80%
+road_osm_76459816 Calle 4 Bis w=8 21.80%
+road_osm_76460655 Calle 4 w=7 35.40%
+road_osm_541943819  w=8 20.30%
+road_osm_76460921 Calle 3 Bis w=8 12.60%
+road_osm_76460995 Calle 1 w=8 9.10%
+road_osm_76461094 Carrera 13 w=7 24.30%
+road_osm_76461942 Calle 2 w=8 7.20%
+road_osm_150802115 Calle 3 w=7 29.40%
+road_osm_1125195859 Avenida Circunvalar w=10 24.30%
+road_osm_1125195860 Avenida Juan B. Gutiérrez w=10.5 18.00%
+road_osm_1053712659 Vía Acceso clinica Comfamiliar w=5 6.50%
+road_osm_1053712658  w=5 0.50%
+road_osm_375279945 Avenida Circunvalar w=10.5 3.50%
+road_osm_541951068 Calle 8 w=8 3.30%
+road_osm_1125189754  w=5 25.70%
+road_osm_1008289834 Calle 7 w=8 6.60%
+road_osm_949082605  w=8 19.50%
+road_osm_1053712657  w=5 21.20%
+road_osm_1007914657  w=5 41.20%
+road_osm_1125197500  w=5 1.30%
+road_osm_541950736 Avenida Circunvalar w=7 6.30%
+road_osm_541943834 Calle 8 w=8 52.60%
+road_osm_541943836 Calle 8 w=8 9.20%
+## Invasiones calzada/huella
+road_osm_76225507 Carrera 16 × bld_osm_w949082611 : -2.406 m
+road_osm_76460655 Calle 4 × bld_osm_w806206870 : -0.601 m
+road_osm_76462192 Calle 3A × bld_osm_w806206986 : -1.544 m
+road_osm_76462192 Calle 3A × bld_osm_w1572369217 : -2.435 m
+road_osm_76462192 Calle 3A × bld_osm_w1572369218 : -1.854 m
+road_osm_76462192 Calle 3A × bld_osm_w1575019298 : -0.431 m
+road_osm_76462505 Calle 7 × bld_osm_w806203901 : -0.902 m
+road_osm_76462505 Calle 7 × bld_osm_w806203902 : -0.803 m
+road_osm_76462505 Calle 7 × bld_osm_w806203905 : -0.71 m
+road_osm_76462505 Calle 7 × bld_osm_w806203913 : -1.412 m
+road_osm_76462505 Calle 7 × bld_osm_w806203929 : -0.383 m
+road_osm_76462505 Calle 7 × bld_osm_w806203999 : -1.566 m
+road_osm_76462505 Calle 7 × bld_osm_w806204074 : -1.101 m
+road_osm_76462505 Calle 7 × bld_osm_w1577089595 : -0.371 m
+road_osm_184332175 Vía Acceso clinica Comfamiliar × bld_osm_w1321968722 Urgencias Clinica Comfamiliar: -2.5 m
+road_osm_541943790 Vía Acceso clinica Comfamiliar × bld_osm_w1321968722 Urgencias Clinica Comfamiliar: -2.5 m
+road_osm_541943824 Calle 8 × bld_osm_w949082611 : -2.406 m
+road_osm_541943824 Calle 8 × bld_osm_w1569885515 : -0.011 m
+road_osm_541943836 Calle 8 × bld_osm_w949082609 : -1.581 m
+road_osm_542611455  × bld_osm_w1151968206 : -2.24 m
+road_osm_542611466 Calle 3 Bis × bld_osm_w806206917 : -0.84 m
+road_osm_542611466 Calle 3 Bis × bld_osm_w806206918 : -0.287 m
+road_osm_542611466 Calle 3 Bis × bld_osm_w806206957 : -0.31 m
+road_osm_542611466 Calle 3 Bis × bld_osm_w806207018 : -0.82 m
+road_osm_542611466 Calle 3 Bis × bld_osm_w806207019 : -1.338 m
+road_osm_542611466 Calle 3 Bis × bld_osm_w1575024678 : -0.242 m
+road_osm_542611491 Carrera 12 Bis × bld_osm_w806203813 : -0.246 m
+road_osm_638849410 Carrera 14 × bld_osm_w806203886 : -1.545 m
+road_osm_638849410 Carrera 14 × bld_osm_w806203888 : -0.942 m
+road_osm_769688544 Calle 4 Bis × bld_osm_w1575472987 : -1.975 m
+road_osm_769688544 Calle 4 Bis × bld_osm_w1575472990 : -2.318 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206514 : -0.552 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206515 : -0.249 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206535 : -0.203 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206536 : -0.311 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206539 : -0.095 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206542 : -0.234 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206543 : -0.364 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206544 : -0.639 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206545 : -0.779 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206551 : -0.473 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206552 : -0.156 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206553 : -0.391 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206555 : -0.779 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206557 : -0.519 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206558 : -0.74 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206919 : -1.002 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206920 : -0.918 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206922 : -0.745 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206923 : -0.698 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206970 : -0.635 m
+road_osm_784032684 Carrera 12A × bld_osm_w806206988 : -1.118 m
+road_osm_784032684 Carrera 12A × bld_osm_w806207001 : -0.796 m
+road_osm_784032684 Carrera 12A × bld_osm_w806207002 : -0.865 m
+road_osm_1008277612  × bld_osm_w131705685 Parque Árboleda Centro Comercial: -2.5 m
+road_osm_1008289837  × bld_osm_w1575472987 : -1.086 m
+road_osm_1008289837  × bld_osm_w1575472988 : -1.363 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203781 : -3.189 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203785 : -2.95 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203810 : -3.055 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203825 : -0.335 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203826 : -2.536 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203833 : -2.508 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203834 : -1.796 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203907 : -0.174 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203948 : -2.238 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203959 : -2.013 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203960 : -1.882 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203994 : -2.376 m
+road_osm_1020304761 Calle 6 × bld_osm_w806203995 : -2.132 m
+road_osm_1020304761 Calle 6 × bld_osm_w806204010 : -2.802 m
+road_osm_1020304761 Calle 6 × bld_osm_w806204011 : -2.736 m
+road_osm_1020304761 Calle 6 × bld_osm_w806204012 : -2.595 m
+road_osm_1066484603 Calle 5 × bld_osm_w806206533 : -0.808 m
+road_osm_1066484603 Calle 5 × bld_osm_w806206547 : -0.14 m
+road_osm_1066484603 Calle 5 × bld_osm_w806206556 : -0.855 m
+road_osm_1066484603 Calle 5 × bld_osm_w806206561 : -0.14 m
+road_osm_1066484603 Calle 5 × bld_osm_w806206579 : -0.773 m
+road_osm_1066484603 Calle 5 × bld_osm_w806206582 : -0.9 m
+road_osm_1066484603 Calle 5 × bld_osm_w806206585 : -1.069 m
+road_osm_1066484603 Calle 5 × bld_osm_w806206586 : -0.968 m
+road_osm_1066484603 Calle 5 × bld_osm_w806206588 : -1.007 m
+road_osm_1125189754  × bld_osm_w949082610 Club del Comercio: -1.09 m
+road_osm_1125197500  × bld_osm_w1151968210 : -2.499 m
+road_osm_1513884766  × bld_osm_w131705685 Parque Árboleda Centro Comercial: -2.479 m
+road_osm_1571866981 Carrera 12 Bis × bld_osm_w806206585 : -0.404 m
+road_osm_1571866981 Carrera 12 Bis × bld_osm_w806206587 : -0.651 m
+road_osm_1575084813  × bld_osm_w806203841 : -0.487 m
+## Accesos
+road_osm_1008277612 → bld_osm_w131705685: termina a 20.774 m, piso 26.501 m · pendiente máx. 5 m 19.50% · Calle 5 20.50%
+## Coste: carga 12792 ms · malla 66 ms · 26930 triángulos · consulta 0.458 µs

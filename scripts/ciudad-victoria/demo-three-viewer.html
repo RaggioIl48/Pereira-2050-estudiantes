@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pereira 2050 — Ciudad Victoria Three.js r160 Comparative Viewer</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #bed8ec; }
+    canvas { display: block; width: 100%; height: 100%; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/three/build/three.module.js",
+        "three/addons/": "/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+const params = new URLSearchParams(window.location.search);
+const MODE = params.get("mode") === "before" ? "before" : "after";
+const CAM_ID = params.get("cam") || "aerea-oblicua";
+
+const TEXTURE_MEAN_LUMINANCE = {
+  asphalt_02: 0.105,
+  cobblestone_floor_08: 0.281,
+  concrete_wall_008: 0.242,
+  patterned_paving_02: 0.135,
+  plastered_wall_04: 0.262,
+  red_brick_03: 0.107,
+  roof_tiles_14: 0.087,
+};
+
+const TEXTURED = {
+  Brick: { id: "red_brick_03", metres: 2.4, tintMix: 0.45, albedo: 0.2 },
+  Plaster: { id: "plastered_wall_04", metres: 3.0, tintMix: 1.0, albedo: 0.55 },
+  Concrete: { id: "concrete_wall_008", metres: 3.2, tintMix: 1.0, albedo: 0.45 },
+  Stone: { id: "concrete_wall_008", metres: 2.2, tintMix: 1.0, albedo: 0.55 },
+  Curb: { id: "concrete_wall_008", metres: 2.0, tintMix: 1.0, albedo: 0.4 },
+  Roof: { id: "concrete_wall_008", metres: 4.0, tintMix: 1.0, albedo: 0.3 },
+  RoofTile: { id: "roof_tiles_14", metres: 2.6, tintMix: 0.5, albedo: 0.2 },
+  Paving: { id: "patterned_paving_02", metres: 3.0, tintMix: 0.6, albedo: 0.35 },
+  Sidewalk: { id: "cobblestone_floor_08", metres: 2.6, tintMix: 0.6, albedo: 0.38 },
+  Cobble: { id: "cobblestone_floor_08", metres: 2.0, tintMix: 0.6, albedo: 0.3 },
+  Asphalt: { id: "asphalt_02", metres: 5.0, tintMix: 0.35, albedo: 0.08 },
+};
+
+const FINISH = {
+  Glass: { roughness: 0.08, metalness: 0.35 },
+  GlassLit: { roughness: 0.2, metalness: 0, emissive: 0.55 },
+  GlassStained: { roughness: 0.15, metalness: 0.2, emissive: 0.25 },
+  GlassRail: { roughness: 0.05, metalness: 0, transparent: 0.32, doubleSided: true },
+  Wood: { roughness: 0.68, metalness: 0 },
+  Metal: { roughness: 0.42, metalness: 0.85 },
+  Bronze: { roughness: 0.4, metalness: 1 },
+  CarPaint: { roughness: 0.15, metalness: 0.25 },
+  Paint: { roughness: 0.58, metalness: 0 },
+  Rubber: { roughness: 0.8, metalness: 0 },
+  Marking: { roughness: 0.7, metalness: 0 },
+  Emissive: { roughness: 0.4, metalness: 0, emissive: 1.6 },
+  Leaf: { roughness: 0.88, metalness: 0, doubleSided: true },
+  Grass: { roughness: 0.88, metalness: 0 },
+  Flower: { roughness: 0.85, metalness: 0, doubleSided: true },
+  Frond: { roughness: 0.85, metalness: 0, doubleSided: true },
+  Awning: { roughness: 0.9, metalness: 0, doubleSided: true },
+  Flag: { roughness: 0.9, metalness: 0, doubleSided: true },
+  Bark: { roughness: 0.92, metalness: 0 },
+  Cloth: { roughness: 0.92, metalness: 0 },
+  Hair: { roughness: 0.92, metalness: 0 },
+  Skin: { roughness: 0.7, metalness: 0 },
+};
+
+const texLoader = new THREE.TextureLoader();
+const baseTexCache = new Map();
+const tiledTexCache = new Map();
+const matCache = new Map();
+const textureLoadPromises = [];
+
+function getBaseTexture(id, map) {
+  const key = `${id}/${map}`;
+  let t = baseTexCache.get(key);
+  if (!t) {
+    let resolveLoad;
+    textureLoadPromises.push(new Promise((r) => { resolveLoad = r; }));
+    t = texLoader.load(`/public/textures/${id}/${map}.jpg`, () => resolveLoad(), undefined, () => resolveLoad());
+    t.wrapS = THREE.RepeatWrapping;
+    t.wrapT = THREE.RepeatWrapping;
+    t.anisotropy = 4;
+    if (map === "diff") t.colorSpace = THREE.SRGBColorSpace;
+    baseTexCache.set(key, t);
+  }
+  return t;
+}
+
+function getTiledTexture(id, map, metres) {
+  const key = `${id}/${map}/${metres}`;
+  let t = tiledTexCache.get(key);
+  if (!t) {
+    t = getBaseTexture(id, map).clone();
+    t.repeat.set(1 / metres, 1 / metres);
+    t.needsUpdate = true;
+    tiledTexCache.set(key, t);
+  }
+  return t;
+}
+
+function parseMaterialName(name) {
+  const sep = name.lastIndexOf("_");
+  const kind = sep > 0 ? name.slice(0, sep) : "";
+  const hex = sep > 0 ? name.slice(sep + 1) : "";
+  const tint = /^[0-9a-fA-F]{6}$/.test(hex) ? new THREE.Color(`#${hex}`) : new THREE.Color("#cccccc");
+  return { kind, tint };
+}
+
+function calibratedColour(set, tint) {
+  const c = new THREE.Color(1, 1, 1).lerp(tint, set.tintMix);
+  const mean = TEXTURE_MEAN_LUMINANCE[set.id] ?? 0.25;
+  const lum = 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b;
+  const scale = set.albedo / (mean * Math.max(0.02, lum));
+  return c.multiplyScalar(Math.min(scale, 4.5 / Math.max(c.r, c.g, c.b, 1e-3)));
+}
+
+function surfaceMaterial(name) {
+  let mat = matCache.get(name);
+  if (mat) return mat;
+  const { kind, tint } = parseMaterialName(name);
+  mat = new THREE.MeshStandardMaterial({ name });
+  const set = TEXTURED[kind];
+  if (set) {
+    mat.color.copy(calibratedColour(set, tint));
+    mat.map = getTiledTexture(set.id, "diff", set.metres);
+    mat.normalMap = getTiledTexture(set.id, "normal", set.metres);
+    const arm = getTiledTexture(set.id, "arm", set.metres);
+    mat.aoMap = arm;
+    mat.roughnessMap = arm;
+    mat.metalnessMap = arm;
+    mat.roughness = kind === "Asphalt" ? 0.95 : 1.0;
+    mat.metalness = 1.0;
+  } else {
+    const finish = FINISH[kind] || { roughness: 0.75, metalness: 0 };
+    mat.color.copy(tint);
+    mat.roughness = finish.roughness;
+    mat.metalness = finish.metalness;
+    if (finish.emissive) {
+      mat.emissive.copy(tint);
+      mat.emissiveIntensity = finish.emissive;
+    }
+    if (finish.transparent !== undefined) {
+      mat.transparent = true;
+      mat.opacity = finish.transparent;
+      mat.depthWrite = false;
+    }
+    if (finish.doubleSided) mat.side = THREE.DoubleSide;
+  }
+  matCache.set(name, mat);
+  return mat;
+}
+
+function applySurfaceMaterials(root, preserveEmbeddedMaps = false) {
+  root.traverse((child) => {
+    if (!child.isMesh) return;
+    const swap = (m) => {
+      if (preserveEmbeddedMaps && (m.map || m.emissiveMap)) {
+        return m;
+      }
+      return surfaceMaterial(m?.name || "Paint_cccccc");
+    };
+    child.material = Array.isArray(child.material) ? child.material.map(swap) : swap(child.material);
+    child.castShadow = true;
+    child.receiveShadow = true;
+  });
+}
+
+function centerAndGroundGlb(scene) {
+  const box = new THREE.Box3().setFromObject(scene);
+  const center = box.getCenter(new THREE.Vector3());
+  const pivot = new THREE.Group();
+  const inner = new THREE.Group();
+  inner.position.set(-center.x, -box.min.y, -center.z);
+  inner.add(scene);
+  pivot.add(inner);
+  return pivot;
+}
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(1280, 720);
+renderer.setPixelRatio(1);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color("#b8d4ec");
+scene.fog = new THREE.Fog("#b8d4ec", 450, 1400);
+
+const hemi = new THREE.HemisphereLight("#e6f1fb", "#6b6659", 0.65);
+scene.add(hemi);
+
+const sun = new THREE.DirectionalLight("#fff4df", 2.3);
+sun.position.set(420, 290, 480);
+sun.target.position.set(220, 0, 310);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.near = 20;
+sun.shadow.camera.far = 1100;
+const d = 260;
+sun.shadow.camera.left = -d;
+sun.shadow.camera.right = d;
+sun.shadow.camera.top = d;
+sun.shadow.camera.bottom = -d;
+sun.shadow.bias = -0.0005;
+scene.add(sun, sun.target);
+
+const fillLight = new THREE.DirectionalLight("#b8d2ee", 0.45);
+fillLight.position.set(-140, 160, 120);
+scene.add(fillLight);
+
+// Ground plane (Pereira urban sidewalk/grass base at y = 0)
+const groundMesh = new THREE.Mesh(
+  new THREE.PlaneGeometry(1800, 1800),
+  new THREE.MeshLambertMaterial({ color: "#808c78" })
+);
+groundMesh.rotation.x = -Math.PI / 2;
+groundMesh.position.set(240, -0.04, 330);
+groundMesh.receiveShadow = true;
+scene.add(groundMesh);
+
+function addRoadRibbon(road) {
+  const pts = road.nodes.map((n) => n.position);
+  if (pts.length < 2) return;
+  const hw = (road.width || 7) * 0.5;
+  const pos = [];
+  const idx = [];
+  let vOff = 0;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const a = pts[i], b = pts[i + 1];
+    const dx = b.x - a.x, dz = b.z - a.z;
+    const len = Math.hypot(dx, dz);
+    if (len < 0.1) continue;
+    const nx = (-dz / len) * hw, nz = (dx / len) * hw;
+    pos.push(a.x - nx, 0.02, a.z - nz, a.x + nx, 0.02, a.z + nz, b.x + nx, 0.02, b.z + nz, b.x - nx, 0.02, b.z - nz);
+    idx.push(vOff, vOff + 1, vOff + 2, vOff, vOff + 2, vOff + 3);
+    vOff += 4;
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+  geo.setIndex(idx);
+  geo.computeVertexNormals();
+  const isPed = road.type === "peatonal";
+  const mat = new THREE.MeshLambertMaterial({ color: isPed ? "#938e84" : "#2f343a", side: THREE.DoubleSide });
+  const m = new THREE.Mesh(geo, mat);
+  m.receiveShadow = true;
+  scene.add(m);
+}
+
+function addContextBuilding(b, overrideColor, overrideHeight) {
+  const fp = b.footprint;
+  if (!fp || fp.length < 3) return;
+  const shape = new THREE.Shape();
+  shape.moveTo(fp[0].x, -fp[0].z);
+  for (let i = 1; i < fp.length; i++) shape.lineTo(fp[i].x, -fp[i].z);
+  shape.closePath();
+
+  const h = overrideHeight ?? b.height ?? 9;
+  const geo = new THREE.ExtrudeGeometry(shape, { depth: h, bevelEnabled: false });
+  geo.rotateX(-Math.PI / 2);
+
+  let wallColor = overrideColor || "#cfc5b4";
+  let roofColor = "#a86446";
+  if (!overrideColor) {
+    if (b.type === "comercial") { wallColor = "#d8d0c0"; roofColor = "#8e887e"; }
+    else if (b.type === "institucional") { wallColor = "#d6d4cf"; roofColor = "#7c8085"; }
+    else if (h >= 14) { wallColor = "#d9d2c4"; roofColor = "#8b857b"; }
+  }
+  const mesh = new THREE.Mesh(geo, [
+    new THREE.MeshStandardMaterial({ color: roofColor, roughness: 0.88 }),
+    new THREE.MeshStandardMaterial({ color: wallColor, roughness: 0.85 }),
+  ]);
+  mesh.castShadow = true;
+  mesh.receiveShadow = true;
+  scene.add(mesh);
+}
+
+function addBeforePaintedPlaza(plazaArea) {
+  const canvas = document.createElement("canvas");
+  canvas.width = 512;
+  canvas.height = 512;
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#dfd7c4";
+  ctx.fillRect(0, 0, 512, 512);
+  ctx.fillStyle = "#c7bca5";
+  for (let y = 32; y < 480; y += 44) ctx.fillRect(10, y, 492, 12);
+  ctx.fillStyle = "#e8e1d1";
+  ctx.fillRect(190, 12, 132, 488);
+  ctx.fillStyle = "#4b84ad";
+  ctx.fillRect(218, 92, 76, 92);
+  for (const r of [90, 70, 50, 30]) {
+    ctx.strokeStyle = "#a89d85";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(256, 330, r, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  const plane = new THREE.Mesh(
+    new THREE.PlaneGeometry(88, 132),
+    new THREE.MeshLambertMaterial({ map: tex })
+  );
+  plane.rotation.x = -Math.PI / 2;
+  plane.rotation.z = THREE.MathUtils.degToRad(-7);
+  plane.position.set(243.6, 0.04, 335.8);
+  plane.receiveShadow = true;
+  scene.add(plane);
+}
+
+async function main() {
+  const loader = new GLTFLoader();
+  const [world, manifest] = await Promise.all([
+    fetch("/public/data/pereira-ampliada/world.json").then((r) => r.json()),
+    fetch("/public/models/zones/ciudad-victoria/manifest.json").then((r) => r.json()),
+  ]);
+
+  const cx = 243.6, cz = 335.8;
+  for (const r of world.roads) {
+    if (r.nodes?.some((n) => Math.hypot(n.position.x - cx, n.position.z - cz) < 350)) {
+      if (r.id === "road_osm_1174214229" && MODE === "after") continue;
+      addRoadRibbon(r);
+    }
+  }
+
+  const suppress = new Set([
+    "bld_osm_w483566195",
+    "bld_osm_r7428557",
+    "bld_osm_w511379937",
+    "bld_osm_w132158834",
+    "bld_osm_w806202994",
+  ]);
+  if (MODE === "after") {
+    suppress.add("bld_osm_w483566203");
+    suppress.add("bld_osm_w511379939");
+    suppress.add("bld_osm_w511379938");
+  }
+
+  for (const b of world.buildings) {
+    if (suppress.has(b.id)) continue;
+    const p = b.footprint?.[0];
+    if (!p || Math.hypot(p.x - cx, p.z - cz) > 380) continue;
+    if (b.id === "bld_osm_w483566202" && MODE === "after") {
+      addContextBuilding(b, "#e9dfc8", 8.5);
+    } else {
+      addContextBuilding(b);
+    }
+  }
+
+  const loadedGlbs = new Set();
+  const loadGlb = async (url) => {
+    const gltf = await loader.loadAsync(url);
+    loadedGlbs.add(url);
+    return gltf;
+  };
+
+  // Load preserved landmarks (Exito + San Jose)
+  for (const lm of manifest.landmarks.filter((l) => l.status === "preserved")) {
+    const gltf = await loadGlb(`/public/${lm.glbPath}`);
+    const obj = centerAndGroundGlb(gltf.scene);
+    applySurfaceMaterials(obj);
+    obj.position.set(lm.worldPosition.x, 0, lm.worldPosition.z);
+    obj.rotation.y = THREE.MathUtils.degToRad(lm.rotationDeg);
+    scene.add(obj);
+  }
+
+  // Load 4 primary landmarks (before uses /baseline/ vs after uses /public/)
+  for (const lm of manifest.landmarks.filter((l) => l.status !== "preserved")) {
+    if (MODE === "before" && lm.status === "new") continue;
+    const url = MODE === "before" ? `/baseline/${lm.id}.glb` : `/public/${lm.glbPath}`;
+    const gltf = await loadGlb(url);
+    const obj = centerAndGroundGlb(gltf.scene);
+    applySurfaceMaterials(obj);
+    obj.position.set(lm.worldPosition.x, 0, lm.worldPosition.z);
+    obj.rotation.y = THREE.MathUtils.degToRad(lm.rotationDeg);
+    scene.add(obj);
+  }
+
+  // Public space + reused Antigravity urban-elements + street-props
+  if (MODE === "before") {
+    addBeforePaintedPlaza();
+  } else {
+    const plazaY = -1.2;
+    const plazaGroup = new THREE.Group();
+    plazaGroup.position.set(manifest.publicSpace.worldPosition.x, plazaY, manifest.publicSpace.worldPosition.z);
+    plazaGroup.rotation.y = THREE.MathUtils.degToRad(manifest.publicSpace.rotationDeg);
+    scene.add(plazaGroup);
+
+    const plazaGltf = await loadGlb(`/public/${manifest.publicSpace.glbPath}`);
+    const plazaModel = centerAndGroundGlb(plazaGltf.scene);
+    applySurfaceMaterials(plazaModel);
+    plazaGroup.add(plazaModel);
+
+    // Cache urban-elements & street-props
+    const urbanCache = new Map();
+    const uniqueUrban = [...new Set(
+      manifest.reusedUrbanElements
+        .filter((e) => e.sourceCatalog === "urban-elements")
+        .map((e) => e.glbPath)
+    )];
+    await Promise.all(uniqueUrban.map(async (rel) => {
+      const gltf = await loadGlb(`/public/${rel}`);
+      applySurfaceMaterials(gltf.scene, true);
+      urbanCache.set(rel, gltf.scene);
+    }));
+
+    const propsGltf = await loadGlb("/public/models/props/street-props.glb");
+    applySurfaceMaterials(propsGltf.scene, true);
+    const propMap = new Map();
+    for (const ch of propsGltf.scene.children) {
+      const nm = ch.userData?.name || ch.name;
+      if (nm) propMap.set(nm, ch);
+    }
+
+    for (const inst of manifest.reusedUrbanElements) {
+      let template;
+      if (inst.sourceCatalog === "street-props") {
+        template = propMap.get(inst.elementId);
+      } else {
+        template = urbanCache.get(inst.glbPath);
+      }
+      if (!template) continue;
+      const clone = template.clone(true);
+      clone.position.set(inst.localPlazaOffsetM.x, inst.localPlazaOffsetM.y, inst.localPlazaOffsetM.z);
+      clone.rotation.y = THREE.MathUtils.degToRad(inst.rotationDeg - manifest.publicSpace.rotationDeg);
+      clone.scale.setScalar(inst.scale);
+      plazaGroup.add(clone);
+    }
+
+    // Add vehicles along Carrera 10 & Calle 17 for street scale
+    const vehicleSpots = [
+      { path: "models/vehicles/buseta-urbana.glb", x: 245, z: 266.2, rot: -97 },
+      { path: "models/vehicles/taxi-urbano.glb", x: 230, z: 270.4, rot: 83 },
+      { path: "models/vehicles/compacto-urbano.glb", x: 199, z: 320.0, rot: 173 },
+      { path: "models/vehicles/taxi-urbano.glb", x: 196, z: 356.0, rot: -7 },
+    ];
+    const vehCache = new Map();
+    for (const v of vehicleSpots) {
+      if (!vehCache.has(v.path)) {
+        const g = await loadGlb(`/public/${v.path}`);
+        applySurfaceMaterials(g.scene, true);
+        vehCache.set(v.path, g.scene);
+      }
+      const vc = vehCache.get(v.path).clone(true);
+      vc.position.set(v.x, 0.03, v.z);
+      vc.rotation.y = THREE.MathUtils.degToRad(v.rot);
+      scene.add(vc);
+    }
+  }
+
+  await Promise.all(textureLoadPromises);
+
+  const cameras = {
+    "aerea-oblicua": {
+      pos: [115, 88, 456],
+      target: [226, 8, 305],
+      fov: 44,
+    },
+    "aerea-cenital": {
+      pos: [224, 240, 324],
+      target: [224, 0, 323],
+      fov: 46,
+    },
+    "peatonal-lucy": {
+      pos: [241, MODE === "after" ? 3.25 : 1.75, 358],
+      target: [255, MODE === "after" ? 10.8 : 9.0, 236],
+      fov: 62,
+    },
+    "peatonal-torre-victoria": {
+      pos: [252, MODE === "after" ? 4.75 : 1.75, 314],
+      target: [150, MODE === "after" ? 13.8 : 12.5, 318],
+      fov: 62,
+    },
+  };
+
+  const preset = cameras[CAM_ID] || cameras["aerea-oblicua"];
+  const camera = new THREE.PerspectiveCamera(preset.fov, 1280 / 720, 0.25, 2500);
+  camera.position.set(...preset.pos);
+  camera.lookAt(...preset.target);
+
+  renderer.render(scene, camera);
+  // Render a second frame once all textures finish uploading
+  requestAnimationFrame(() => {
+    renderer.render(scene, camera);
+    window.__CV_DEMO_READY = {
+      mode: MODE,
+      cam: CAM_ID,
+      loadedGlbs: [...loadedGlbs],
+      drawCalls: renderer.info.render.calls,
+      triangles: renderer.info.render.triangles,
+    };
+  });
+}
+
+main().catch((err) => {
+  window.__CV_DEMO_ERROR = String(err?.stack || err);
+  console.error(err);
+});
+</script>
+</body>
+</html>

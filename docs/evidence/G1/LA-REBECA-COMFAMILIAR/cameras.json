@@ -1,0 +1,58 @@
+[
+  {
+    "id": "01-aerea-sector",
+    "name": "01-aerea-sector",
+    "position": [1310, 195, 760],
+    "target": [1545, 42, 745],
+    "fov": 50
+  },
+  {
+    "id": "02-circunvalar-aproximacion-so",
+    "name": "02-circunvalar-aproximacion-so",
+    "position": [1430, 51, 838],
+    "target": [1522, 47, 716],
+    "fov": 52
+  },
+  {
+    "id": "03-circunvalar-aproximacion-ne",
+    "name": "03-circunvalar-aproximacion-ne",
+    "position": [1742, 53, 686],
+    "target": [1540, 48, 684],
+    "fov": 52
+  },
+  {
+    "id": "04-peatonal-la-rebeca",
+    "name": "04-peatonal-la-rebeca",
+    "position": [1513, 47.3, 696],
+    "target": [1526.88, 47.6, 689.39],
+    "fov": 52
+  },
+  {
+    "id": "05-vista-parque-la-rebeca",
+    "name": "05-vista-parque-la-rebeca",
+    "position": [1486, 76, 742],
+    "target": [1530, 46, 686],
+    "fov": 50
+  },
+  {
+    "id": "06-calles-circundantes-modelo",
+    "name": "06-calles-circundantes-modelo",
+    "position": [1405, 58, 585],
+    "target": [1495, 44, 658],
+    "fov": 52
+  },
+  {
+    "id": "07-comfamiliar-frente-accesos",
+    "name": "07-comfamiliar-frente-accesos",
+    "position": [1474, 56, 792],
+    "target": [1528, 44, 855],
+    "fov": 52
+  },
+  {
+    "id": "08-comfamiliar-ladera-sur",
+    "name": "08-comfamiliar-ladera-sur",
+    "position": [1595, 42, 942],
+    "target": [1532, 38, 876],
+    "fov": 52
+  }
+]

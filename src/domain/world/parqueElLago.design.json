@@ -1,0 +1,52 @@
+{
+  "_note": "Design constants shared by the Blender builders (art/zones/parque-el-lago) and src/domain/world/parqueElLago.ts. 'traced' values come from OpenStreetMap geometry; 'estimated' values come from the reference photographs.",
+  "anchor": {
+    "x": -469.55,
+    "z": -50.9,
+    "basis": "traced: centre of the OSM water basin (relation 7423841)"
+  },
+  "lake": {
+    "radiusM": 23.7,
+    "copingWidthM": 0.55,
+    "copingHeightM": 0.4,
+    "basinFloorM": -0.1,
+    "waterSurfaceM": 0.03,
+    "stumpTopM": 0.31,
+    "hedgeRadiusM": 24.95,
+    "hedgeWidthM": 0.75,
+    "hedgeHeightM": 0.62,
+    "promenadeOuterRadiusM": 31.2,
+    "basis": "radius traced; coping (0.4 m over the plaza, lower than the 0.62 m hedge) and jet stumps (tops below the coping) estimated from photographs 1 and 2. The shared terrain mesh cannot be cut and is flat under the basin, so the water sheet sits 3 cm over it (1 cm under the paving) with a polygon offset instead of at its real, lower level: an approximation, not a survey"
+  },
+  "causeway": {
+    "angleDeg": 5.6,
+    "widthM": 2.9,
+    "basis": "traced: edges of the basin run 5.4 to 5.7 degrees from the +x axis"
+  },
+  "hub": {
+    "radiusM": 5.9,
+    "fountainRadiusM": 2.3,
+    "fountainRimHeightM": 0.46,
+    "basis": "traced hub arcs; fountain estimated"
+  },
+  "nozzleRings": [
+    {
+      "radiusM": 12.4,
+      "count": 10,
+      "phaseDeg": 18,
+      "jetHeightM": 1.7
+    },
+    {
+      "radiusM": 18.6,
+      "count": 14,
+      "phaseDeg": 9,
+      "jetHeightM": 1.2
+    }
+  ],
+  "slab": {
+    "thicknessM": 0.16,
+    "topM": 0.04,
+    "curbHeightM": 0.14,
+    "lawnHeightM": 0.12
+  }
+}

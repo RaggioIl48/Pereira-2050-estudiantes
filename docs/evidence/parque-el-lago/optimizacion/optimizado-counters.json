@@ -1,0 +1,106 @@
+{
+  "label": "optimizado",
+  "errors": [],
+  "results": {
+    "general": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -466.55,
+          -5.05,
+          -23.9
+        ]
+      },
+      "info": {
+        "calls": 482,
+        "triangles": 4691826,
+        "points": 0,
+        "lines": 0,
+        "geometries": 470,
+        "textures": 47,
+        "fps": 566.2
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\optimizacion\\optimizado-general.png"
+    },
+    "central": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -447.55,
+          -4.75,
+          -48.55
+        ]
+      },
+      "info": {
+        "calls": 1036,
+        "triangles": 6656290,
+        "points": 0,
+        "lines": 0,
+        "geometries": 790,
+        "textures": 47,
+        "fps": 418.1
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\optimizacion\\optimizado-central.png"
+    },
+    "church": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -467.55,
+          -4.65,
+          -78.4
+        ]
+      },
+      "info": {
+        "calls": 404,
+        "triangles": 4421936,
+        "points": 0,
+        "lines": 0,
+        "geometries": 790,
+        "textures": 47,
+        "fps": 632.8
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\optimizacion\\optimizado-church.png"
+    },
+    "aerial": {
+      "pose": {
+        "ground": -1.2,
+        "position": [
+          -374.55,
+          76.8,
+          69.1
+        ]
+      },
+      "info": {
+        "calls": 690,
+        "triangles": 5357978,
+        "points": 0,
+        "lines": 0,
+        "geometries": 791,
+        "textures": 47,
+        "fps": 538.5
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\optimizacion\\optimizado-aerial.png"
+    },
+    "promenade": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -498.55,
+          -4.65,
+          -36.9
+        ]
+      },
+      "info": {
+        "calls": 1998,
+        "triangles": 8490300,
+        "points": 0,
+        "lines": 144,
+        "geometries": 964,
+        "textures": 49,
+        "fps": 356.8
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\optimizacion\\optimizado-promenade.png"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[
+ {"id":"terminal-front","name":"terminal-front","position":[122,-3,1287],"target":[138,-11,1350],"fov":62},
+ {"id":"terminal-apron","name":"terminal-apron","position":[58,22,1280],"target":[140,-14,1370],"fov":55},
+ {"id":"terminal-aerial","name":"terminal-aerial","position":[150,105,1190],"target":[150,-16,1385],"fov":55},
+ {"id":"la14","name":"la14","position":[45,-6,1340],"target":[-45,-18,1262],"fov":62},
+ {"id":"calle17-peaton","name":"calle17-peaton","position":[119,-31.5,992],"target":[127,-30,900],"fov":65},
+ {"id":"calle17-auto","name":"calle17-auto","position":[111,-31.8,1048],"target":[122,-31,950],"fov":65}
+]

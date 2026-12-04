@@ -1,0 +1,71 @@
+{
+  "label": "antes",
+  "zone": "perfiles-viales",
+  "query": "",
+  "capturedAt": "2026-11-17T21:51:03.141Z",
+  "server": "vite dev server (same protocol as tests/e2e/plaza-bolivar.spec.ts)",
+  "browser": "Chromium 130.0.6723.31",
+  "glArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu-rasterization",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync"
+  ],
+  "gpu": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "views": {
+    "01-calle-4": {
+      "position": [
+        1025,
+        24,
+        -392
+      ],
+      "target": [
+        951,
+        -18,
+        -453
+      ],
+      "fov": 49
+    },
+    "02-carrera-4": {
+      "position": [
+        798,
+        35,
+        -176
+      ],
+      "target": [
+        876,
+        -20,
+        -237
+      ],
+      "fov": 49
+    }
+  },
+  "benchmark": {
+    "warmupSeconds": 10,
+    "runSeconds": 1,
+    "runs": [
+      {
+        "frames": 71,
+        "medianFrameMs": 5.7,
+        "p95FrameMs": 9.7
+      }
+    ],
+    "summary": {
+      "medianFrameMs": 5.7,
+      "p95FrameMs": 9.7,
+      "drawCalls": 522,
+      "triangles": 7620994,
+      "programs": 30,
+      "geometries": 230,
+      "textures": 29
+    },
+    "transferredMB": 45.21
+  },
+  "pageErrors": []
+}

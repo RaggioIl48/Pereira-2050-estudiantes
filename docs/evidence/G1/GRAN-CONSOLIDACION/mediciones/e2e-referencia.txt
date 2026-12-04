@@ -1,0 +1,88 @@
+
+Running 3 tests using 1 worker
+
+(node:60644) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:60644) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 city-exploration.spec.cjs:3:31 ÔÇ║ pans 3D libre with WASD and keeps both landmarks in the walking scene (1.5m)
+(node:57676) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:57676) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  2 city-improvements.spec.cjs:7:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ renders the enriched city and walks through Plaza de Bol├¡var without renderer errors (1.0m)
+(node:50272) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:50272) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  3 city-improvements.spec.cjs:38:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ imports, transforms, saves and reloads a self-contained Blender exterior (2.0m)
+
+
+  1) city-exploration.spec.cjs:3:31 ÔÇ║ pans 3D libre with WASD and keeps both landmarks in the walking scene
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+    [32m- Expected  - 1[39m
+    [31m+ Received  + 3[39m
+
+    [32m- Array [][39m
+    [31m+ Array [[39m
+    [31m+   "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",[39m
+    [31m+ ][39m
+
+      42 |   await page.waitForTimeout(900);
+      43 |   await page.screenshot({ path: info.outputPath("plaza-landmarks.png"), scale: "css" });
+    > 44 |   (0, import_static_fixture.expect)(errors).toEqual([]);
+         |                                             ^
+      45 | });
+      46 |
+
+        at C:\Users\Usuario Admin\Documents\Claude projects\Pereira 3D\.worktrees\pereira-2050-gran-consolidacion\dist\gran-consolidacion\browserqa\specs\city-exploration.spec.cjs:44:45
+
+  2) city-improvements.spec.cjs:7:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ renders the enriched city and walks through Plaza de Bol├¡var without renderer errors
+
+    Error: [31mTimed out 60000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m()[22m
+
+    Locator: getByTestId('attribution')
+    Expected: visible
+    Received: <element(s) not found>
+    Call log:
+      [2m- expect.toBeVisible with timeout 60000ms[22m
+    [2m  - waiting for getByTestId('attribution')[22m
+
+
+      14 |     });
+      15 |     await page.goto("/");
+    > 16 |     await (0, import_static_fixture.expect)(page.getByTestId("attribution")).toBeVisible({ timeout: 6e4 });
+         |                                                                              ^
+      17 |     await (0, import_static_fixture.expect)(page.getByTestId("world-loading")).toHaveCount(0);
+      18 |     await page.getByTestId("toolbox-toggle").click();
+      19 |     await page.getByTestId("place-plaza").click();
+
+        at C:\Users\Usuario Admin\Documents\Claude projects\Pereira 3D\.worktrees\pereira-2050-gran-consolidacion\dist\gran-consolidacion\browserqa\specs\city-improvements.spec.cjs:16:78
+
+  3) city-improvements.spec.cjs:38:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ imports, transforms, saves and reloads a self-contained Blender exterior
+
+    [31mTest timeout of 120000ms exceeded.[39m
+
+    Error: page.waitForFunction: Test timeout of 120000ms exceeded.
+
+       at helpers\editMode.js:24
+
+      22 | module.exports = __toCommonJS(stdin_exports);
+      23 | async function enterEditMode(page) {
+    > 24 |   await page.waitForFunction(() => performance.getEntriesByType("resource").some((r) => r.name.includes("/src/state/editorStore")));
+         |              ^
+      25 |   await page.evaluate(async () => {
+      26 |     const url = performance.getEntriesByType("resource").map((r) => r.name).find((u) => u.includes("/src/state/editorStore"));
+      27 |     const { useEditorStore } = await import(
+
+        at enterEditMode (C:\Users\Usuario Admin\Documents\Claude projects\Pereira 3D\.worktrees\pereira-2050-gran-consolidacion\dist\gran-consolidacion\browserqa\specs\helpers\editMode.js:24:14)
+        at C:\Users\Usuario Admin\Documents\Claude projects\Pereira 3D\.worktrees\pereira-2050-gran-consolidacion\dist\gran-consolidacion\browserqa\specs\city-improvements.spec.cjs:49:44
+
+  Slow test file: city-exploration.spec.cjs (1.5m)
+  Consider splitting slow test files to speed up parallel execution
+  3 failed
+    city-exploration.spec.cjs:3:31 ÔÇ║ pans 3D libre with WASD and keeps both landmarks in the walking scene
+    city-improvements.spec.cjs:7:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ renders the enriched city and walks through Plaza de Bol├¡var without renderer errors
+    city-improvements.spec.cjs:38:33 ÔÇ║ walkable plazas and Blender buildings ÔÇ║ imports, transforms, saves and reloads a self-contained Blender exterior

@@ -1,0 +1,85 @@
+[
+  {
+    "name": "02-frente-occidental-catedral",
+    "position": [
+      -12,
+      6.65,
+      -16
+    ],
+    "pitch": 0.1205,
+    "yaw": 1.4454,
+    "fov": 70
+  },
+  {
+    "name": "03-frente-norte-carrera7",
+    "position": [
+      4,
+      6.65,
+      16
+    ],
+    "pitch": 0.1415,
+    "yaw": -0.0246,
+    "fov": 70
+  },
+  {
+    "name": "04-frente-oriental-calle19",
+    "position": [
+      -14,
+      6.65,
+      14
+    ],
+    "pitch": 0.1205,
+    "yaw": -1.5716,
+    "fov": 70
+  },
+  {
+    "name": "05-frente-sur-carrera8",
+    "position": [
+      -8,
+      6.65,
+      -10
+    ],
+    "pitch": 0.1415,
+    "yaw": 3.1184,
+    "fov": 70
+  },
+  {
+    "name": "06-monumento-y-catedral",
+    "position": [
+      16,
+      6.65,
+      -8
+    ],
+    "pitch": 0.0995,
+    "yaw": 1.3754,
+    "fov": 70
+  },
+  {
+    "name": "norte-lustrabotas",
+    "position": [
+      -2,
+      6.65,
+      -19
+    ],
+    "target": [
+      -2,
+      6.6,
+      -36
+    ],
+    "fov": 55
+  },
+  {
+    "name": "07-plaza-oblicua-benchmark",
+    "position": [
+      55,
+      95,
+      115
+    ],
+    "target": [
+      -8,
+      -2.5,
+      -5
+    ],
+    "fov": 45
+  }
+]

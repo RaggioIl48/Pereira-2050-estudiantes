@@ -1,0 +1,527 @@
+{
+  "schemaVersion": "1.0",
+  "zoneId": "parque-arboleda-circunvalar",
+  "generatedBy": "art/zones/parque-arboleda/build_parque_arboleda_kit.py (Blender 5.2 LTS)",
+  "landmarks": [
+    {
+      "id": "parque-arboleda",
+      "buildingId": "bld_osm_w131705685",
+      "displayName": "Centro Comercial Parque Arboleda",
+      "glbPath": "models/zones/parque-arboleda/parque-arboleda.glb",
+      "blendPath": "art/zones/parque-arboleda/blend/parque-arboleda.blend",
+      "worldPosition": {
+        "x": 1194.935,
+        "z": 761.78
+      },
+      "rotationDeg": 180,
+      "dimensionsGltf": {
+        "width": 96.53,
+        "height": 44.1,
+        "depth": 168.018
+      },
+      "triangleCount": 4064,
+      "vertexCount": 2598,
+      "sha256": "160f23e4ad13537de3816d01b768a650725ee4f94a6406c9ff5509bc94072f23",
+      "sizeBytes": 279596,
+      "nodes": [
+        "ParqueArboledaCentroComercial"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_3d4044",
+        "Concrete_5f5c57",
+        "Concrete_d8d4cc",
+        "Metal_9aa2a8",
+        "Metal_787f86",
+        "Metal_24282c",
+        "Plaster_e2d7c5",
+        "Glass_5a7c8c",
+        "Roof_6e7278",
+        "Paint_b8292e",
+        "GlassLit_f4dc9e",
+        "Wood_9c6234",
+        "Concrete_f0ece4",
+        "Glass_4e8f91",
+        "Leaf_3b6e3a",
+        "Metal_eceae6",
+        "GlassLit_d8e8ec"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "west-torre-malaga",
+      "buildingId": "bld_osm_w806206509",
+      "displayName": "Torre Residencial Calle 6 (Torres de Málaga)",
+      "glbPath": "models/zones/parque-arboleda/west-torre-malaga.glb",
+      "blendPath": "art/zones/parque-arboleda/blend/west-torre-malaga.blend",
+      "worldPosition": {
+        "x": 1143.385,
+        "z": 750.225
+      },
+      "rotationDeg": 180,
+      "dimensionsGltf": {
+        "width": 28.63,
+        "height": 21.4,
+        "depth": 31.39
+      },
+      "triangleCount": 2560,
+      "vertexCount": 1320,
+      "sha256": "eb675606d1c91d2abf773dbc9c6a45a470f0d8421ac5f0c26c1373e062281706",
+      "sizeBytes": 143028,
+      "nodes": [
+        "WestTorreMalagaCalle6"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_5f5c57",
+        "Glass_5a7c8c",
+        "Brick_9e4f36",
+        "Concrete_f0ece4",
+        "Roof_6e7278"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "east-corner-calle5",
+      "buildingId": "bld_osm_w806206945",
+      "displayName": "Edificio Moderno Esquina Calle 5",
+      "glbPath": "models/zones/parque-arboleda/east-corner-calle5.glb",
+      "blendPath": "art/zones/parque-arboleda/blend/east-corner-calle5.blend",
+      "worldPosition": {
+        "x": 1262.855,
+        "z": 841.5
+      },
+      "rotationDeg": 180,
+      "dimensionsGltf": {
+        "width": 13.45,
+        "height": 10.1,
+        "depth": 13.46
+      },
+      "triangleCount": 156,
+      "vertexCount": 104,
+      "sha256": "174b36246ae39dce37ebdb6040ac55385657225aaf71e48225ea97abe1d16788",
+      "sizeBytes": 14876,
+      "nodes": [
+        "EastCornerCalle5White"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_5f5c57",
+        "Glass_5a7c8c",
+        "Plaster_f0ece4",
+        "Roof_6e7278"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "south-circunvalar-plaza",
+      "buildingId": "bld_osm_w1576121840",
+      "displayName": "Frente Gastronómico Sur Circunvalar",
+      "glbPath": "models/zones/parque-arboleda/south-circunvalar-plaza.glb",
+      "blendPath": "art/zones/parque-arboleda/blend/south-circunvalar-plaza.blend",
+      "worldPosition": {
+        "x": 1192.7,
+        "z": 878.2
+      },
+      "rotationDeg": 180,
+      "dimensionsGltf": {
+        "width": 16.08,
+        "height": 8.1,
+        "depth": 15.71
+      },
+      "triangleCount": 96,
+      "vertexCount": 64,
+      "sha256": "4477a1e1547be2e87b79ca69d8c0cc4df1666aabd77d57d87b7f5dc5862244fe",
+      "sizeBytes": 12352,
+      "nodes": [
+        "SouthCircunvalarGastronomia"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_4b4f54",
+        "GlassLit_f4dc9e",
+        "Wood_9c6234",
+        "Awning_a8322d",
+        "Plaster_f0ece4",
+        "Roof_6e7278"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ],
+  "environmentAssets": [
+    {
+      "id": "parque-arboleda-entorno",
+      "displayName": "Plazoleta, Andenes y Zócalo Parque Arboleda",
+      "glbPath": "models/zones/parque-arboleda/parque-arboleda-entorno.glb",
+      "blendPath": "art/zones/parque-arboleda/blend/parque-arboleda-entorno.blend",
+      "anchor": {
+        "x": 1200.0,
+        "y": 0.0,
+        "z": 765.0
+      },
+      "dimensionsGltf": {
+        "width": 91.2,
+        "height": 16.945,
+        "depth": 198.4
+      },
+      "triangleCount": 1372,
+      "vertexCount": 1544,
+      "sha256": "3b9225859306ad4265b9eac4e1c6c75f19d80e80abbbd0880d57960745449e15",
+      "sizeBytes": 98276,
+      "nodes": [
+        "ParqueArboledaEntorno"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_5f5c57",
+        "Sidewalk_c8c3b8",
+        "Paving_a8a39a",
+        "Stone_4b4f54",
+        "Metal_24282c",
+        "Concrete_3d4044",
+        "Marking_e8b41c",
+        "Leaf_3b6e3a",
+        "Concrete_d8d4cc",
+        "Grass_4e7538"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ],
+  "reusedUrbanElements": [
+    {
+      "id": "arboleda-guayacan-nw",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1169.5,
+        "z": 847.2
+      },
+      "rotationDeg": 22.0,
+      "scale": 1.05,
+      "vehicularClearanceM": 3.84,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-alcorque-w1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1181.5,
+        "z": 849.0
+      },
+      "rotationDeg": 68.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.33,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-guayacan-w2",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1189.5,
+        "z": 850.3
+      },
+      "rotationDeg": 130.0,
+      "scale": 1.05,
+      "vehicularClearanceM": 2.89,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-alcorque-portal-w",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1206.5,
+        "z": 851.8
+      },
+      "rotationDeg": 15.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 3.21,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-guayacan-portal-e",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1223.5,
+        "z": 853.2
+      },
+      "rotationDeg": 210.0,
+      "scale": 1.08,
+      "vehicularClearanceM": 3.64,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-alcorque-se",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1236.0,
+        "z": 854.6
+      },
+      "rotationDeg": 305.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.58,
+      "worldY": 26.85
+    },
+    {
+      "id": "circunvalar-sur-guayacan-1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1172.0,
+        "z": 867.2
+      },
+      "rotationDeg": 48.0,
+      "scale": 1.1,
+      "vehicularClearanceM": 5.28,
+      "worldY": 28.95
+    },
+    {
+      "id": "circunvalar-sur-guayacan-2",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1196.0,
+        "z": 869.6
+      },
+      "rotationDeg": 155.0,
+      "scale": 1.08,
+      "vehicularClearanceM": 5.11,
+      "worldY": 28.95
+    },
+    {
+      "id": "circunvalar-sur-alcorque-3",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1218.0,
+        "z": 871.8
+      },
+      "rotationDeg": 250.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.94,
+      "worldY": 28.95
+    },
+    {
+      "id": "circunvalar-sur-guayacan-4",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1234.0,
+        "z": 873.4
+      },
+      "rotationDeg": 80.0,
+      "scale": 1.05,
+      "vehicularClearanceM": 4.82,
+      "worldY": 28.95
+    },
+    {
+      "id": "cra12bis-tree-1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1164.0,
+        "z": 678.5
+      },
+      "rotationDeg": 30.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 5.5,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "cra12bis-tree-2",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1184.0,
+        "z": 679.8
+      },
+      "rotationDeg": 120.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.47,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "cra12bis-tree-3",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1205.0,
+        "z": 681.2
+      },
+      "rotationDeg": 215.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 5.74,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "cra12bis-tree-4",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1226.0,
+        "z": 682.8
+      },
+      "rotationDeg": 305.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 8.12,
+      "localLiftM": 0.0
+    },
+    {
+      "id": "arboleda-paradero-1",
+      "role": "transit_shelter",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "worldPosition": {
+        "x": 1186.5,
+        "z": 849.2
+      },
+      "rotationDeg": -96.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.66,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-semaforo-calle5",
+      "role": "pedestrian_signal",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "worldPosition": {
+        "x": 1241.0,
+        "z": 855.6
+      },
+      "rotationDeg": -96.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.13,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-semaforo-calle6",
+      "role": "pedestrian_signal",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "worldPosition": {
+        "x": 1166.5,
+        "z": 847.2
+      },
+      "rotationDeg": 83.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.52,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-reciclaje-1",
+      "role": "recycling_station",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "worldPosition": {
+        "x": 1219.8,
+        "z": 847.5
+      },
+      "rotationDeg": -6.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 8.91,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-lamp-1",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1176.0,
+        "z": 848.4
+      },
+      "rotationDeg": -6.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.34,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-lamp-2",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1201.0,
+        "z": 851.0
+      },
+      "rotationDeg": -6.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.42,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-lamp-3",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1229.0,
+        "z": 853.8
+      },
+      "rotationDeg": -6.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.63,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-lamp-sur-1",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1184.0,
+        "z": 868.4
+      },
+      "rotationDeg": 173.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 5.19,
+      "worldY": 28.95
+    },
+    {
+      "id": "arboleda-lamp-sur-2",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1212.0,
+        "z": 871.2
+      },
+      "rotationDeg": 173.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.99,
+      "worldY": 28.95
+    },
+    {
+      "id": "arboleda-baranda-1",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 1191.5,
+        "z": 849.8
+      },
+      "rotationDeg": -6.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.6,
+      "worldY": 26.85
+    },
+    {
+      "id": "arboleda-baranda-2",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 1231.5,
+        "z": 853.8
+      },
+      "rotationDeg": -6.5,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.9,
+      "worldY": 26.85
+    }
+  ]
+}

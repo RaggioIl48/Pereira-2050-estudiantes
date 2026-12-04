@@ -1,0 +1,293 @@
+{
+  "capturedAt": "2026-12-03T18:08:59.850Z",
+  "mode": "before",
+  "url": "http://127.0.0.1:5301/?perf=1&modo=avanzado",
+  "server": "vite preview (production build, port 5301)",
+  "browser": "Chromium 130.0.6723.31",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timerQuery": true,
+    "devicePixelRatio": 1.5,
+    "drawingBuffer": [
+      1920,
+      1020
+    ]
+  },
+  "load": {
+    "worldReadyMs": 26971,
+    "cityCompleteMs": 28853
+  },
+  "capturedViews": [
+    {
+      "id": "01-parque-la-rebeca-interior-peaton",
+      "file": "01-parque-la-rebeca-interior-peaton.png",
+      "position": [
+        1514.5,
+        47.4,
+        695.5
+      ],
+      "target": [
+        1545,
+        47.2,
+        670
+      ],
+      "fov": 56
+    },
+    {
+      "id": "02-circunvalar-hacia-rebeca-auto",
+      "file": "02-circunvalar-hacia-rebeca-auto.png",
+      "position": [
+        1488,
+        49.5,
+        765
+      ],
+      "target": [
+        1536,
+        48,
+        704
+      ],
+      "fov": 54
+    },
+    {
+      "id": "03-circunvalar-este-rebeca-mall-auto",
+      "file": "03-circunvalar-este-rebeca-mall-auto.png",
+      "position": [
+        1562,
+        50,
+        682
+      ],
+      "target": [
+        1675,
+        47.5,
+        684
+      ],
+      "fov": 54
+    },
+    {
+      "id": "04-comfamiliar-entorno-circunvalar-auto",
+      "file": "04-comfamiliar-entorno-circunvalar-auto.png",
+      "position": [
+        1478,
+        47.8,
+        798
+      ],
+      "target": [
+        1532,
+        44,
+        872
+      ],
+      "fov": 54
+    },
+    {
+      "id": "05-corredor-arboleda-calle4-comfamiliar-auto",
+      "file": "05-corredor-arboleda-calle4-comfamiliar-auto.png",
+      "position": [
+        1348,
+        47.4,
+        874
+      ],
+      "target": [
+        1450,
+        46,
+        818
+      ],
+      "fov": 54
+    },
+    {
+      "id": "06-corredor-la-rebeca-comfamiliar-aerea",
+      "file": "06-corredor-la-rebeca-comfamiliar-aerea.png",
+      "position": [
+        1305,
+        195,
+        1020
+      ],
+      "target": [
+        1545,
+        42,
+        735
+      ],
+      "fov": 50
+    }
+  ],
+  "views": {
+    "01-parque-la-rebeca-interior-peaton": {
+      "pose": {
+        "position": [
+          1514.5,
+          47.4,
+          695.5
+        ],
+        "target": [
+          1545,
+          47.2,
+          670
+        ],
+        "fov": 56
+      },
+      "frames": 295,
+      "fps": 42.1,
+      "frameMs": {
+        "n": 295,
+        "mean": 23.74,
+        "median": 22.1,
+        "p95": 35.3
+      },
+      "cpuMs": {
+        "n": 295,
+        "mean": 22.33,
+        "median": 20.7,
+        "p95": 33.9
+      },
+      "gpuMs": {
+        "n": 43,
+        "mean": 30.72,
+        "median": 23.76,
+        "p95": 73.47
+      },
+      "glInfo": {
+        "drawCalls": 464,
+        "triangles": 1112973,
+        "geometries": 984,
+        "textures": 52,
+        "programs": 47
+      },
+      "jsHeapMB": 1315.8
+    },
+    "02-circunvalar-hacia-rebeca-auto": {
+      "pose": {
+        "position": [
+          1488,
+          49.5,
+          765
+        ],
+        "target": [
+          1536,
+          48,
+          704
+        ],
+        "fov": 54
+      },
+      "frames": 271,
+      "fps": 38.6,
+      "frameMs": {
+        "n": 271,
+        "mean": 25.91,
+        "median": 25.5,
+        "p95": 31.8
+      },
+      "cpuMs": {
+        "n": 271,
+        "mean": 24.63,
+        "median": 24.2,
+        "p95": 30.4
+      },
+      "gpuMs": {
+        "n": 271,
+        "mean": 23.24,
+        "median": 23.06,
+        "p95": 30.33
+      },
+      "glInfo": {
+        "drawCalls": 586,
+        "triangles": 1275852,
+        "geometries": 984,
+        "textures": 52,
+        "programs": 47
+      },
+      "jsHeapMB": 1319.2
+    },
+    "03-circunvalar-este-rebeca-mall-auto": {
+      "pose": {
+        "position": [
+          1562,
+          50,
+          682
+        ],
+        "target": [
+          1675,
+          47.5,
+          684
+        ],
+        "fov": 54
+      },
+      "frames": 356,
+      "fps": 50.8,
+      "frameMs": {
+        "n": 356,
+        "mean": 19.67,
+        "median": 19.5,
+        "p95": 29.9
+      },
+      "cpuMs": {
+        "n": 356,
+        "mean": 18.15,
+        "median": 18.1,
+        "p95": 27.7
+      },
+      "gpuMs": {
+        "n": 212,
+        "mean": 20.96,
+        "median": 19.48,
+        "p95": 29.06
+      },
+      "glInfo": {
+        "drawCalls": 399,
+        "triangles": 863514,
+        "geometries": 984,
+        "textures": 52,
+        "programs": 47
+      },
+      "jsHeapMB": 1315.5
+    },
+    "04-comfamiliar-entorno-circunvalar-auto": {
+      "pose": {
+        "position": [
+          1478,
+          47.8,
+          798
+        ],
+        "target": [
+          1532,
+          44,
+          872
+        ],
+        "fov": 54
+      },
+      "frames": 401,
+      "fps": 57.2,
+      "frameMs": {
+        "n": 401,
+        "mean": 17.49,
+        "median": 14.3,
+        "p95": 21.9
+      },
+      "cpuMs": {
+        "n": 401,
+        "mean": 16.24,
+        "median": 13,
+        "p95": 20.2
+      },
+      "gpuMs": {
+        "n": 21,
+        "mean": 23.79,
+        "median": 19.58,
+        "p95": 66.72
+      },
+      "glInfo": {
+        "drawCalls": 224,
+        "triangles": 342840,
+        "geometries": 984,
+        "textures": 52,
+        "programs": 47
+      },
+      "jsHeapMB": 1320.6
+    }
+  },
+  "pageErrors": [],
+  "consoleErrors": []
+}

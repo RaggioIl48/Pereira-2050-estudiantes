@@ -1,0 +1,27 @@
+{
+  "capturedAt": "2026-12-03T00:37:25.320Z",
+  "summary": {
+    "landmarksTotal": 1,
+    "landmarksGroundedOk": 1
+  },
+  "landmarks": [
+    {
+      "id": "sede-comfamiliar-ensenanza",
+      "buildingId": "bld_osm_w1151968210",
+      "boxMinY": 42.813,
+      "boxMaxY": 51.813,
+      "size": [
+        34.893,
+        9,
+        39.495
+      ],
+      "centerXZ": [
+        1707.475,
+        714.605
+      ],
+      "effectiveMinGroundY": 43.004,
+      "deltaAboveMinGroundM": -0.191,
+      "groundedOk": true
+    }
+  ]
+}

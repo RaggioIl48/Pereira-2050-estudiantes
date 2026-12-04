@@ -1,0 +1,360 @@
+{
+  "withStreets": false,
+  "gradedStreets": [
+    {
+      "roadId": "road_osm_755997615",
+      "label": "Calle 20",
+      "gradedM": 60.4,
+      "carriagewayM": 8,
+      "sidewalksM": [
+        2,
+        2
+      ],
+      "sectionRecorded": false,
+      "grade5mPercent": 0,
+      "grade20mPercent": 0,
+      "gradeChangePercentPoints": 0,
+      "terrainAbovePavementM": -0.25,
+      "pinned": 2
+    },
+    {
+      "roadId": "road_osm_402784713",
+      "label": "Carrera 8",
+      "gradedM": 23.5,
+      "carriagewayM": 7,
+      "sidewalksM": [
+        2,
+        2
+      ],
+      "sectionRecorded": false,
+      "grade5mPercent": 0,
+      "grade20mPercent": 0,
+      "gradeChangePercentPoints": 0,
+      "terrainAbovePavementM": -0.25,
+      "pinned": 2
+    },
+    {
+      "roadId": "road_osm_756011332",
+      "label": "Carrera 8",
+      "gradedM": 37.9,
+      "carriagewayM": 7,
+      "sidewalksM": [
+        2,
+        2
+      ],
+      "sectionRecorded": false,
+      "grade5mPercent": 0,
+      "grade20mPercent": 0,
+      "gradeChangePercentPoints": 0,
+      "terrainAbovePavementM": -0.25,
+      "pinned": 2
+    },
+    {
+      "roadId": "road_osm_756011331",
+      "label": "Carrera 8",
+      "gradedM": 29.2,
+      "carriagewayM": 7,
+      "sidewalksM": [
+        2,
+        2
+      ],
+      "sectionRecorded": false,
+      "grade5mPercent": 0,
+      "grade20mPercent": 0,
+      "gradeChangePercentPoints": 0,
+      "terrainAbovePavementM": -0.25,
+      "pinned": 2
+    },
+    {
+      "roadId": "road_osm_402784719",
+      "label": "Carrera 8",
+      "gradedM": 187.7,
+      "carriagewayM": 5,
+      "sidewalksM": [
+        2.5,
+        2
+      ],
+      "sectionRecorded": true,
+      "grade5mPercent": 16.7,
+      "grade20mPercent": 15.5,
+      "gradeChangePercentPoints": 8.1,
+      "terrainAbovePavementM": 0.173,
+      "pinned": 3
+    },
+    {
+      "roadId": "road_osm_543034162",
+      "label": "Calle 17",
+      "gradedM": 96,
+      "carriagewayM": 4,
+      "sidewalksM": [
+        1.6,
+        1.4
+      ],
+      "sectionRecorded": true,
+      "grade5mPercent": 33.5,
+      "grade20mPercent": 31.8,
+      "gradeChangePercentPoints": 9.6,
+      "terrainAbovePavementM": -0.109,
+      "pinned": 2
+    },
+    {
+      "roadId": "road_osm_511380725",
+      "label": "Calle 17",
+      "gradedM": 90.8,
+      "carriagewayM": 10,
+      "sidewalksM": [
+        2,
+        2
+      ],
+      "sectionRecorded": false,
+      "grade5mPercent": 0,
+      "grade20mPercent": 0,
+      "gradeChangePercentPoints": 0,
+      "terrainAbovePavementM": -0.25,
+      "pinned": 2
+    },
+    {
+      "roadId": "road_osm_511380733",
+      "label": "Calle 17",
+      "gradedM": 3.2,
+      "carriagewayM": 10,
+      "sidewalksM": [
+        2,
+        2
+      ],
+      "sectionRecorded": false,
+      "grade5mPercent": 0,
+      "grade20mPercent": 0,
+      "gradeChangePercentPoints": 0,
+      "terrainAbovePavementM": -0.25,
+      "pinned": 2
+    },
+    {
+      "roadId": "road_osm_402788005",
+      "label": "Calle 17",
+      "gradedM": 51,
+      "carriagewayM": 10,
+      "sidewalksM": [
+        2,
+        2
+      ],
+      "sectionRecorded": false,
+      "grade5mPercent": 0,
+      "grade20mPercent": 0,
+      "gradeChangePercentPoints": 0,
+      "terrainAbovePavementM": -0.25,
+      "pinned": 3
+    },
+    {
+      "roadId": "road_osm_540861347",
+      "gradedM": 16,
+      "carriagewayM": 5,
+      "sidewalksM": [
+        2,
+        2
+      ],
+      "sectionRecorded": false,
+      "grade5mPercent": 0,
+      "grade20mPercent": 0,
+      "gradeChangePercentPoints": 0,
+      "terrainAbovePavementM": -0.25,
+      "pinned": 1
+    }
+  ],
+  "sampleM": 5,
+  "slices": 111563,
+  "over30": 2060,
+  "over50": 214,
+  "changed20": 549,
+  "viaductMaxima": {
+    "road_osm_75563672": {
+      "rawPercent": 142.34250891472578,
+      "conditionedPercent": 138.5020077725251
+    },
+    "road_osm_532101575": {
+      "rawPercent": 72.49657870268692,
+      "conditionedPercent": 66.61792747972115
+    },
+    "road_osm_540455149": {
+      "rawPercent": 68.1019375718293,
+      "conditionedPercent": 54.38550679916987
+    },
+    "road_osm_552692355": {
+      "rawPercent": 23.790961344831512,
+      "conditionedPercent": 36.86787873799348
+    }
+  },
+  "worst": [
+    {
+      "road": "road_osm_1217423676",
+      "label": "Vía Pereira - Marsella",
+      "x": -4874.625792767928,
+      "z": -650.0658800847359,
+      "rawPercent": 11.889857559085044,
+      "conditionedPercent": 356.7390087992226,
+      "addedPercentagePoints": 344.84915124013753
+    },
+    {
+      "road": "road_osm_1055798925",
+      "x": -4860.376469477612,
+      "z": -692.0459435308652,
+      "rawPercent": 6.5851943910683985,
+      "conditionedPercent": 316.50428040789905,
+      "addedPercentagePoints": 309.91908601683065
+    },
+    {
+      "road": "road_osm_817289324",
+      "x": -1951.588886743223,
+      "z": 2915.4279645678816,
+      "rawPercent": 11.591074479570267,
+      "conditionedPercent": 257.67086904170253,
+      "addedPercentagePoints": 246.07979456213226
+    },
+    {
+      "road": "road_osm_1011678729",
+      "x": -4879.948117192574,
+      "z": -647.1135752900626,
+      "rawPercent": 5.277114075980762,
+      "conditionedPercent": 219.8139406556248,
+      "addedPercentagePoints": 214.53682657964404
+    },
+    {
+      "road": "road_osm_633127606",
+      "label": "Vía Pereira - Marsella",
+      "x": -4869.148102715127,
+      "z": -690.2461957338085,
+      "rawPercent": 0.5912030649835742,
+      "conditionedPercent": 189.67877882412324,
+      "addedPercentagePoints": 189.08757575913967
+    },
+    {
+      "road": "road_osm_1069476398",
+      "x": -4861.463015409122,
+      "z": -697.7536212240738,
+      "rawPercent": 5.0677105500710695,
+      "conditionedPercent": 174.2869758238703,
+      "addedPercentagePoints": 169.21926527379924
+    },
+    {
+      "road": "road_osm_546853922",
+      "label": "Vía Pereira - Marsella",
+      "x": -4868.33037915252,
+      "z": -696.2165078773843,
+      "rawPercent": 7.863099742760369,
+      "conditionedPercent": 175.97633731148392,
+      "addedPercentagePoints": 168.11323756872355
+    },
+    {
+      "road": "road_osm_1069133912",
+      "x": -4888.107522382245,
+      "z": -714.5886186581566,
+      "rawPercent": 5.54656073463434,
+      "conditionedPercent": 129.36399250522527,
+      "addedPercentagePoints": 123.81743177059093
+    },
+    {
+      "road": "road_osm_1056006750",
+      "label": "Carrera 21",
+      "x": 1271.469777084506,
+      "z": -54.06638573029316,
+      "rawPercent": 8.973072004312712,
+      "conditionedPercent": 107.71118677716886,
+      "addedPercentagePoints": 98.73811477285615
+    },
+    {
+      "road": "road_osm_1314728269",
+      "label": "Conexión vial Álamos – Pinares",
+      "x": 679.5087291597758,
+      "z": 1587.2546322995756,
+      "rawPercent": 6.74512459403374,
+      "conditionedPercent": 73.91971948185919,
+      "addedPercentagePoints": 67.17459488782545
+    },
+    {
+      "road": "road_osm_530526234",
+      "label": "Variante Condina",
+      "x": -5186.166583509747,
+      "z": 3000.931138830084,
+      "rawPercent": 22.768389502705872,
+      "conditionedPercent": 82.58738595128591,
+      "addedPercentagePoints": 59.81899644858004
+    },
+    {
+      "road": "road_osm_172098703",
+      "label": "Vía nueva Parque industrial",
+      "x": -2400.593698749721,
+      "z": -552.5968475133733,
+      "rawPercent": 20.746080141080938,
+      "conditionedPercent": 80.37059100891611,
+      "addedPercentagePoints": 59.62451086783517
+    },
+    {
+      "road": "road_osm_75565795",
+      "x": 198.39960257278793,
+      "z": 1287.1130405756026,
+      "rawPercent": 2.379121726810922,
+      "conditionedPercent": 60.69625807187954,
+      "addedPercentagePoints": 58.31713634506862
+    },
+    {
+      "road": "road_osm_78777496",
+      "x": -4332.530998365752,
+      "z": 816.8725685120788,
+      "rawPercent": 11.898890422664863,
+      "conditionedPercent": 70.1473685599774,
+      "addedPercentagePoints": 58.24847813731253
+    },
+    {
+      "road": "road_osm_79519012",
+      "x": -5390.512439049115,
+      "z": 939.9802213371092,
+      "rawPercent": 0.03626156691950655,
+      "conditionedPercent": 55.41701100129899,
+      "addedPercentagePoints": 55.38074943437948
+    },
+    {
+      "road": "road_osm_74583355",
+      "label": "Vía Pereira Armenia",
+      "x": 42.33394659433665,
+      "z": 3003.2554506193005,
+      "rawPercent": 21.857553626069404,
+      "conditionedPercent": 77.10951276885055,
+      "addedPercentagePoints": 55.251959142781146
+    },
+    {
+      "road": "road_osm_75563977",
+      "label": "Carrera 16",
+      "x": 1362.66560040847,
+      "z": 1037.8926888138535,
+      "rawPercent": 14.761646836251074,
+      "conditionedPercent": 69.04538694349156,
+      "addedPercentagePoints": 54.28374010724049
+    },
+    {
+      "road": "road_osm_459677298",
+      "label": "Avenida Juan B. Gutiérrez",
+      "x": 857.4850953017059,
+      "z": 1559.523832005023,
+      "rawPercent": 12.129407395769505,
+      "conditionedPercent": 66.2692356689238,
+      "addedPercentagePoints": 54.13982827315429
+    },
+    {
+      "road": "road_osm_186157605",
+      "x": -706.6626366327703,
+      "z": 962.9339694036532,
+      "rawPercent": 13.660284047697928,
+      "conditionedPercent": 67.48396990849557,
+      "addedPercentagePoints": 53.82368586079764
+    },
+    {
+      "road": "road_osm_1314728268",
+      "label": "Conexión vial Álamos – Pinares",
+      "x": 848.2138407607011,
+      "z": 1529.0380275757805,
+      "rawPercent": 4.607733262738307,
+      "conditionedPercent": 55.77747015172271,
+      "addedPercentagePoints": 51.1697368889844
+    }
+  ]
+}

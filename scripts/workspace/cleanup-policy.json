@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "note": "Politica de p2050 cleanup. Solo se borran carpetas ignoradas por Git, sin archivos versionados, sin enlaces y regenerables, dentro de worktrees inactivos y limpios. Nunca se borran worktrees ni repositorios completos.",
+  "inactiveDays": 2,
+  "warnFreePercent": 15,
+  "warnFreeGB": 60,
+  "protectedWorktrees": [
+    "pereira-2050-san-jose",
+    "corredor-terminal",
+    "antigravity-pinares-alamos-utp"
+  ],
+  "classes": {
+    "build": {
+      "description": "Builds de Vite (dist, dist-*). Se regeneran con npm run build.",
+      "names": ["dist", "dist-*", "dist_*"],
+      "regenerate": "npm run build"
+    },
+    "test-output": {
+      "description": "Resultados temporales de Playwright y Vitest.",
+      "names": ["test-results", "playwright-report", "blob-report"],
+      "regenerate": "npm run test:e2e"
+    },
+    "tool-cache": {
+      "description": "Caches de herramientas de desarrollo.",
+      "names": [".vite", "node_modules\\.vite", "node_modules\\.cache"],
+      "regenerate": "se recrean solas al ejecutar Vite o las pruebas"
+    },
+    "deps": {
+      "description": "Dependencias instaladas (node_modules) de worktrees inactivos. Se regeneran con npm ci desde package-lock.json.",
+      "names": ["node_modules"],
+      "requires": "package-lock.json",
+      "regenerate": "npm ci"
+    }
+  },
+  "defaultClasses": ["build", "test-output", "tool-cache"],
+  "neverTouch": ["docs\\evidence", ".git", ".cache", "public", "art", "experiments", "backups", "local-data"]
+}

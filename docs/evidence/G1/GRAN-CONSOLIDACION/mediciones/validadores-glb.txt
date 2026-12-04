@@ -1,0 +1,66 @@
+Resultados de los scripts GLB en 804774c
+
+validate-circunvalar
+SUMMARY: ERRORS=1, WARNINGS=0
+  FAIL: Protected baseline files modified vs e4d928d:
+VERDICT: FAIL
+
+validate-ciudad-victoria
+SUMMARY: ERRORS=1, WARNINGS=0
+  FAIL: Reserved files modified vs a624352:
+VERDICT: FAIL
+
+validate-corridor-glbs
+ERRORS=0, WARNINGS=0
+
+validate-gobernacion
+SUMMARY: ERRORS=0, WARNINGS=0
+VERDICT: PASS
+
+validate-la-rebeca
+SUMMARY: ERRORS=0, WARNINGS=0
+VERDICT: PASS
+
+validate-modular-catalog
+ERRORS: 0
+VERDICT: PASS
+
+validate-parque-arboleda
+SUMMARY: ERRORS=0, WARNINGS=0
+VERDICT: PASS
+
+validate-street-kit
+ERRORS (1):
+  [FAIL] Protected paths modified vs a624352:
+VERDICT: FAIL
+
+validate-urban-elements
+ERRORS (1):
+  [FAIL] Reserved paths modified vs 892f9cb:
+VERDICT: FAIL
+
+validate-vehicle-library
+ERRORS: 0
+VERDICT: PASS
+
+Verificación de las mismas guardas de Git en la base 1213dca
+
+base-validate-circunvalar
+SUMMARY: ERRORS=1, WARNINGS=0
+  FAIL: Protected baseline files modified vs e4d928d:
+VERDICT: FAIL
+
+base-validate-ciudad-victoria
+SUMMARY: ERRORS=1, WARNINGS=0
+  FAIL: Reserved files modified vs a624352:
+VERDICT: FAIL
+
+base-validate-street-kit
+ERRORS (1):
+  [FAIL] Protected paths modified vs a624352:
+VERDICT: FAIL
+
+base-validate-urban-elements
+ERRORS (1):
+  [FAIL] Reserved paths modified vs 892f9cb:
+VERDICT: FAIL

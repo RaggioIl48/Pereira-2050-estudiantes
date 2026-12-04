@@ -1,0 +1,87 @@
+{
+  "capturedAt": "2026-11-17T03:42:04.169Z",
+  "zone": "plaza-bolivar",
+  "rounds": 3,
+  "runSeconds": 30,
+  "assetsGate": true,
+  "summary": {
+    "antes": {
+      "roundMedianFrameMs": [
+        7.2,
+        9.2,
+        6
+      ],
+      "roundP95FrameMs": [
+        15.2,
+        43.5,
+        11.9
+      ],
+      "medianFrameMs": 7.2,
+      "p95FrameMs": 15.2,
+      "drawCalls": 922,
+      "triangles": 7832852,
+      "roundRenderer": [
+        {
+          "drawCalls": 1026,
+          "triangles": 7967514,
+          "geometries": 206,
+          "textures": 29,
+          "programs": 31
+        },
+        {
+          "drawCalls": 922,
+          "triangles": 7832852,
+          "geometries": 161,
+          "textures": 29,
+          "programs": 30
+        },
+        {
+          "drawCalls": 922,
+          "triangles": 7832852,
+          "geometries": 161,
+          "textures": 29,
+          "programs": 30
+        }
+      ]
+    },
+    "despues": {
+      "roundMedianFrameMs": [
+        6.2,
+        5,
+        5.4
+      ],
+      "roundP95FrameMs": [
+        10.8,
+        9,
+        9.7
+      ],
+      "medianFrameMs": 5.4,
+      "p95FrameMs": 9.7,
+      "drawCalls": 922,
+      "triangles": 7832852,
+      "roundRenderer": [
+        {
+          "drawCalls": 922,
+          "triangles": 7832852,
+          "geometries": 161,
+          "textures": 29,
+          "programs": 30
+        },
+        {
+          "drawCalls": 922,
+          "triangles": 7832852,
+          "geometries": 161,
+          "textures": 29,
+          "programs": 30
+        },
+        {
+          "drawCalls": 922,
+          "triangles": 7832852,
+          "geometries": 161,
+          "textures": 29,
+          "programs": 30
+        }
+      ]
+    }
+  }
+}

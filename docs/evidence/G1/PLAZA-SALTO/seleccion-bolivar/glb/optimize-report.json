@@ -1,0 +1,88 @@
+[
+  {
+    "file": "ag-contract-25k.glb",
+    "bytes": 1056444,
+    "parts": {
+      "Antorcha_Llama": {
+        "before": 14000,
+        "after": 2600
+      },
+      "Banderas_Escultoricas": {
+        "before": 34000,
+        "after": 7400
+      },
+      "Bolivar_Desnudo": {
+        "before": 28000,
+        "after": 6800
+      },
+      "Caballo": {
+        "before": 32000,
+        "after": 7200
+      },
+      "Pedestal": {
+        "before": 516,
+        "after": 516
+      }
+    },
+    "materials": {
+      "Mat_Bronce_Envejecido": "Bronze_6e6046",
+      "Mat_Pedestal_Granito": "Stone_b5b7bb"
+    }
+  },
+  {
+    "file": "ag-contract-50k.glb",
+    "bytes": 1835976,
+    "parts": {
+      "Antorcha_Llama": {
+        "before": 14000,
+        "after": 5200
+      },
+      "Banderas_Escultoricas": {
+        "before": 34000,
+        "after": 14799
+      },
+      "Bolivar_Desnudo": {
+        "before": 28000,
+        "after": 13599
+      },
+      "Caballo": {
+        "before": 32000,
+        "after": 14399
+      },
+      "Pedestal": {
+        "before": 516,
+        "after": 516
+      }
+    },
+    "materials": {
+      "Mat_Bronce_Envejecido": "Bronze_6e6046",
+      "Mat_Pedestal_Granito": "Stone_b5b7bb"
+    }
+  },
+  {
+    "file": "ag-pbr-25k-1k.glb",
+    "bytes": 2199136,
+    "parts": {
+      "Antorcha_Llama": {
+        "before": 14000,
+        "after": 2600
+      },
+      "Banderas_Escultoricas": {
+        "before": 34000,
+        "after": 7400
+      },
+      "Bolivar_Desnudo": {
+        "before": 28000,
+        "after": 6800
+      },
+      "Caballo": {
+        "before": 32000,
+        "after": 7200
+      },
+      "Pedestal": {
+        "before": 516,
+        "after": 516
+      }
+    }
+  }
+]

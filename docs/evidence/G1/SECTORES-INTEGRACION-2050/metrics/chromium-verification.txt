@@ -1,0 +1,22 @@
+[e2e-gpu]
+  ok 1 [chromium] › g1-persistence.spec.ts:25:3 › Pereira 3D — G1-T10 Persistencia y Autoguardado (ciudad real) › edita una altura, exporta, autoguarda a los 2.5s, recarga conservando cambios, restaura y reimporta (3.4m)
+  ok 2 [chromium] › g1-road-editing.spec.ts:15:3 › Edición de carreteras, deshacer y capas (G1-T11) › trazar carretera, editar anchura a 12 en panel, deshacer con btn-undo a 8, apagar capa y verificar no selección (6.9s)
+  ok 3 [chromium] › g1-road-editing.spec.ts:72:3 › Edición de carreteras, deshacer y capas (G1-T11) › seleccionar nodo de carretera, editar coordenada X/Z en el inspector y deshacer con btn-undo (4.6s)
+upperDrive: {"startPos":[135.23638087322155,-17.285209993643967,651.4897675646605],"endPos":[138.40150875595774,-17.10218294497825,649.9621537601454],"minY":-17.285209993643967,"maxY":-17.10218294497825,"maxStepY":0.013676336604817152,"movedM":3.5144897851351327}
+lowerDrive: {"startPos":[151.22459283860962,-22.498411413404618,608.0003345054217],"endPos":[151.1761883768612,-22.50102293000937,611.559030533171],"minY":-22.50102293000937,"maxY":-22.498411413404618,"maxStepY":0.0001693852321977829,"movedM":3.5590252050014826}
+  ok 4 [chromium] › gobernacion-bridges.spec.ts:98:1 › Gobernación, Parque Olaya y Puentes Complejo 1: carga, lugares, conducción arriba/abajo y tráfico (56.1s)
+  ok 6 [chromium] › perf-motor-instanced.spec.ts:131:1 › un edificio de catálogo instanciado se elige, arrastra, cambia de altura, se demuele y se recupera (2.1m)
+  ok 7 [chromium] › storage-commit.spec.ts:3:1 › a transaction aborted after put success cannot report a saved city (3.2s)
+
+[e2e-east]
+  ok 1 [chromium] › integration-2050.spec.ts:75:1 › integration: the eastern sector on slopes, dressed, edited and saved (2.3m)
+  1 passed (2.4m)
+
+[e2e-student]
+  ok 1 [chromium] › student-editor.spec.ts:83:3 › Pereira 2050 — editor educativo › cambia una fachada, planta tres árboles, guarda y recupera todo tras recargar (2.6m)
+  ok 2 [chromium] › student-editor.spec.ts:170:3 › Pereira 2050 — editor educativo › el modo avanzado sigue disponible y se puede volver al sencillo (1.0m)
+  2 passed (3.7m)
+
+[e2e-motion]
+  ok 1 [chromium] › road-sector-visibility.spec.ts:4:1 › camera movement keeps road sectors visible as soon as they enter sight through fog (1.2m)
+  1 passed (1.3m)

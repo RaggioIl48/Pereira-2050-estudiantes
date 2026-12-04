@@ -1,0 +1,68 @@
+{
+  "label": "despues-r3",
+  "zone": "plaza-bolivar",
+  "query": "",
+  "capturedAt": "2026-11-18T21:37:13.952Z",
+  "server": "vite dev server (same protocol as tests/e2e/plaza-bolivar.spec.ts)",
+  "browser": "Chromium 130.0.6723.31",
+  "glArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu-rasterization",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync"
+  ],
+  "gpu": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "views": {
+    "06-aerea-corredor": {
+      "position": [
+        120,
+        520,
+        170
+      ],
+      "target": [
+        120,
+        -5,
+        169.9
+      ],
+      "fov": 45
+    }
+  },
+  "benchmark": {
+    "warmupSeconds": 10,
+    "runSeconds": 30,
+    "runs": [
+      {
+        "frames": 1171,
+        "medianFrameMs": 6.9,
+        "p95FrameMs": 14
+      },
+      {
+        "frames": 1209,
+        "medianFrameMs": 6.6,
+        "p95FrameMs": 13.4
+      },
+      {
+        "frames": 1148,
+        "medianFrameMs": 7.8,
+        "p95FrameMs": 16.4
+      }
+    ],
+    "summary": {
+      "medianFrameMs": 6.9,
+      "p95FrameMs": 14,
+      "drawCalls": 1144,
+      "triangles": 8638578,
+      "programs": 31,
+      "geometries": 214,
+      "textures": 32
+    },
+    "transferredMB": 45.94
+  },
+  "pageErrors": []
+}

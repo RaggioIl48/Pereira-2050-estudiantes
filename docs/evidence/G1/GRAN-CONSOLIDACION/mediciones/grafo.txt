@@ -1,0 +1,21 @@
+*   804774c merge: preserve ArboledaÔÇôPinares alongside Parque de la Libertad
+|\
+| * a3ae1e7 docs(perf): reproduce Arboleda Pinares frame timings
+| * 2b010c6 feat(pinares): reconstruct the Circunvalar frontage
+* |   a29b051 merge: integrate Neon Circunvalar facades and Parque de la Libertad
+|\ \
+| * | d1a9c29 test(parque-libertad): add integration tests, Chromium E2E captures, and verification report
+| * | f2dfbde feat(parque-libertad): add Iglesia La Valvanera landmark, Megabus station, and 12 priority FacadeSpec facades
+| * | 75d1e9b feat(parque-libertad): add Parque de la Libertad public space, walkways, Monumento al Estudiante, and canopy
+| * | e703f10 docs(evidence): add Wave 2 comparisons, benchmarks, and Codex integration handoff
+| * | ae2030c feat(la-rebeca): add Wave 2 Block 6 facades closing Parque La Rebeca north rim and Popular Modelo
+| * | 98476dd feat(circunvalar): add Wave 2 Block 5 facades along NW Av. Circunvalar
+| * | 20654ad feat(circunvalar): add Wave 2 Block 4 facades along Calle 4-5 corridor
+| * | 5959969 docs(evidence): add Circunvalar facade expansion comparisons, benchmarks, and Codex handoff
+| * | b037787 feat(circunvalar): add 15 recognizable FacadeSpec facades across 3 connected blocks
+| * | 61a004f feat(la-rebeca): refine Parque La Rebeca fountain, lawns, benches, and canopy
+| |/
+* | 845c7c9 docs(perf): record Radeon 760M profiling and integration handoff
+* | fcb0664 perf(scene): cull terrain and trees by cell and reuse camera render targets
+|/
+o 1213dca docs(integration): include the verification logs referenced by the report

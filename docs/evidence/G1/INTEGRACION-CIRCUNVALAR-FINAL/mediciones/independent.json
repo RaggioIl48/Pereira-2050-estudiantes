@@ -1,0 +1,466 @@
+{
+  "unchanged": 57,
+  "removed": 0,
+  "seamDeltas": [
+    {
+      "junction": "jct_osm_899431115",
+      "members": [
+        "road_osm_76225782",
+        "road_osm_78604349",
+        "road_osm_1008274147",
+        "road_osm_1057382267"
+      ],
+      "areaM2": 1,
+      "outside": true,
+      "roadId": "road_osm_78604349",
+      "y": -22.5,
+      "corners": [
+        {
+          "x": 153.03,
+          "z": 714.74
+        },
+        {
+          "x": 158.2498005140715,
+          "z": 715.3023011588989
+        },
+        {
+          "x": 156.5299944196562,
+          "z": 714.7337500099649
+        }
+      ]
+    },
+    {
+      "junction": "jct_osm_881216783",
+      "members": [
+        "road_osm_76460655",
+        "road_osm_541943811",
+        "road_osm_541943819",
+        "road_osm_541950712"
+      ],
+      "areaM2": 0.616,
+      "outside": false,
+      "roadId": "road_osm_541943811",
+      "y": 42.90912128851633,
+      "corners": [
+        {
+          "x": 1416.05,
+          "z": 853.88
+        },
+        {
+          "x": 1418.5324836585874,
+          "z": 856.3472403378768
+        },
+        {
+          "x": 1420.0134499026872,
+          "z": 857.3229006475484
+        }
+      ]
+    },
+    {
+      "junction": "jct_osm_881197967",
+      "members": [
+        "road_osm_76461094",
+        "road_osm_76461942",
+        "road_osm_541950739",
+        "road_osm_541950742"
+      ],
+      "areaM2": 4.564,
+      "outside": false,
+      "roadId": "road_osm_541950739",
+      "y": 48.76713300066636,
+      "corners": [
+        {
+          "x": 1565.68,
+          "z": 680.09
+        },
+        {
+          "x": 1565.8210934333115,
+          "z": 674.8418962812196
+        },
+        {
+          "x": 1564.0236905262516,
+          "z": 677.0067162104064
+        }
+      ]
+    },
+    {
+      "junction": "jct_osm_881260557",
+      "members": [
+        "road_osm_150802115",
+        "road_osm_541943801",
+        "road_osm_541950744"
+      ],
+      "areaM2": 0.339,
+      "outside": false,
+      "roadId": "road_osm_541943801",
+      "y": 46.65515226844077,
+      "corners": [
+        {
+          "x": 1511.06,
+          "z": 734.54
+        },
+        {
+          "x": 1515.2442366944395,
+          "z": 737.7109089051731
+        },
+        {
+          "x": 1513.9255035668755,
+          "z": 736.5496988103254
+        }
+      ]
+    },
+    {
+      "junction": "jct_osm_5239960341",
+      "members": [
+        "road_osm_541943801",
+        "road_osm_541950745"
+      ],
+      "areaM2": 0.36,
+      "outside": false,
+      "roadId": "road_osm_541943801",
+      "y": 47.338809876346815,
+      "corners": [
+        {
+          "x": 1525.24,
+          "z": 714.16
+        },
+        {
+          "x": 1520.9663389654183,
+          "z": 711.1106850996498
+        },
+        {
+          "x": 1522.3134967577498,
+          "z": 712.2402138730838
+        }
+      ]
+    },
+    {
+      "junction": "jct_osm_5240013381",
+      "members": [
+        "road_osm_541950739",
+        "road_osm_541950745"
+      ],
+      "areaM2": 0.865,
+      "outside": false,
+      "roadId": "road_osm_541950739",
+      "y": 48.751465658289575,
+      "corners": [
+        {
+          "x": 1563.26,
+          "z": 681.39
+        },
+        {
+          "x": 1561.6036905262515,
+          "z": 678.3067162104063
+        },
+        {
+          "x": 1560.350971511064,
+          "z": 677.019639231075
+        }
+      ]
+    }
+  ],
+  "outsideSeamCoverage": [
+    {
+      "junction": "jct_osm_899431115",
+      "x": 155.93659831124256,
+      "z": 714.9253503896213,
+      "seamY": -22.5,
+      "drawnHeights": [
+        -22.484337109364464,
+        -22.44877837371883,
+        -22.5
+      ]
+    }
+  ],
+  "unchangedRoadsClipping": {
+    "removed": [],
+    "added": []
+  },
+  "notches": [
+    {
+      "x": 1393,
+      "z": 871,
+      "pavement": [],
+      "terrain": 41.999
+    },
+    {
+      "x": 1565,
+      "z": 685,
+      "pavement": [
+        48.73628339515716
+      ],
+      "terrain": 48.459
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "bld_osm_w131705685",
+      "model": "models/zones/parque-arboleda/parque-arboleda.glb",
+      "size": [
+        96.53,
+        44.1,
+        168.018
+      ],
+      "before": {
+        "baseY": 16.544,
+        "entrance": 16.544,
+        "centre": 17.974,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 26.501,
+        "terrainAboveVisualBase": 10.358,
+        "maxFloatM": -0.61,
+        "kind": "stepped"
+      },
+      "after": {
+        "baseY": 16.544,
+        "entrance": 16.544,
+        "centre": 17.974,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 26.647,
+        "terrainAboveVisualBase": 10.504,
+        "maxFloatM": -0.602,
+        "kind": "stepped"
+      }
+    },
+    {
+      "id": "bld_osm_w806206509",
+      "model": "models/zones/parque-arboleda/west-torre-malaga.glb",
+      "size": [
+        28.63,
+        21.4,
+        31.39
+      ],
+      "before": {
+        "baseY": 20.749,
+        "entrance": 22.531,
+        "centre": 20.749,
+        "entranceMinusVisualBase": 1.782,
+        "groundFloor": 22.13,
+        "terrainAboveVisualBase": 1.782,
+        "maxFloatM": -0.666,
+        "kind": "stepped"
+      },
+      "after": {
+        "baseY": 20.749,
+        "entrance": 22.531,
+        "centre": 20.749,
+        "entranceMinusVisualBase": 1.782,
+        "groundFloor": 22.13,
+        "terrainAboveVisualBase": 1.782,
+        "maxFloatM": -0.666,
+        "kind": "stepped"
+      }
+    },
+    {
+      "id": "bld_osm_w806206945",
+      "model": "models/zones/parque-arboleda/east-corner-calle5.glb",
+      "size": [
+        13.45,
+        10.1,
+        13.46
+      ],
+      "before": {
+        "baseY": 30.839,
+        "entrance": 30.839,
+        "centre": 31.518,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 32.695,
+        "terrainAboveVisualBase": 2.256,
+        "maxFloatM": -0.741,
+        "kind": "stepped"
+      },
+      "after": {
+        "baseY": 30.839,
+        "entrance": 30.839,
+        "centre": 31.518,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 33.138,
+        "terrainAboveVisualBase": 2.699,
+        "maxFloatM": -0.713,
+        "kind": "stepped"
+      }
+    },
+    {
+      "id": "bld_osm_w1576121840",
+      "model": "models/zones/parque-arboleda/south-circunvalar-plaza.glb",
+      "size": [
+        16.08,
+        8.1,
+        15.72
+      ],
+      "before": {
+        "baseY": 28.14,
+        "entrance": 28.14,
+        "centre": 28.723,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 29.142,
+        "terrainAboveVisualBase": 1.401,
+        "maxFloatM": -0.6,
+        "kind": "plinth"
+      },
+      "after": {
+        "baseY": 28.102,
+        "entrance": 28.102,
+        "centre": 28.533,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 29.142,
+        "terrainAboveVisualBase": 1.439,
+        "maxFloatM": -0.6,
+        "kind": "plinth"
+      }
+    },
+    {
+      "id": "bld_osm_w184332174",
+      "model": "models/zones/la-rebeca/clinica-comfamiliar.glb",
+      "size": [
+        85.29,
+        30.8,
+        89.6
+      ],
+      "before": {
+        "baseY": 28.343,
+        "entrance": 28.343,
+        "centre": 41.696,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 42.818,
+        "terrainAboveVisualBase": 14.875,
+        "maxFloatM": -0.614,
+        "kind": "stepped"
+      },
+      "after": {
+        "baseY": 28.343,
+        "entrance": 28.343,
+        "centre": 41.696,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 42.818,
+        "terrainAboveVisualBase": 14.875,
+        "maxFloatM": -0.614,
+        "kind": "stepped"
+      }
+    },
+    {
+      "id": "bld_osm_w1321968722",
+      "model": "models/zones/la-rebeca/urgencias-comfamiliar.glb",
+      "size": [
+        15.39,
+        11.2,
+        16.5
+      ],
+      "before": {
+        "baseY": 37.321,
+        "entrance": 37.321,
+        "centre": 39.216,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 40.407,
+        "terrainAboveVisualBase": 3.487,
+        "maxFloatM": -0.887,
+        "kind": "stepped"
+      },
+      "after": {
+        "baseY": 37.321,
+        "entrance": 37.321,
+        "centre": 39.216,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 40.407,
+        "terrainAboveVisualBase": 3.487,
+        "maxFloatM": -0.887,
+        "kind": "stepped"
+      }
+    },
+    {
+      "id": "bld_osm_w1125209970",
+      "model": "models/zones/la-rebeca/la-rebeca-mall-plaza.glb",
+      "size": [
+        25.54,
+        19,
+        27.76
+      ],
+      "before": {
+        "baseY": 43.06,
+        "entrance": 43.06,
+        "centre": 43.548,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 43.261,
+        "terrainAboveVisualBase": 0.601,
+        "maxFloatM": -0.6,
+        "kind": "plinth"
+      },
+      "after": {
+        "baseY": 43.06,
+        "entrance": 43.06,
+        "centre": 43.548,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 43.259,
+        "terrainAboveVisualBase": 0.599,
+        "maxFloatM": -0.6,
+        "kind": "plinth"
+      }
+    },
+    {
+      "id": "bld_osm_w1151968210",
+      "model": "models/zones/la-rebeca-corridor/sede-comfamiliar-ensenanza.glb",
+      "size": [
+        39.495,
+        9,
+        34.893
+      ],
+      "before": {
+        "baseY": 42.813,
+        "entrance": 42.813,
+        "centre": 44.034,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 44.455,
+        "terrainAboveVisualBase": 2.042,
+        "maxFloatM": -0.623,
+        "kind": "stepped"
+      },
+      "after": {
+        "baseY": 42.813,
+        "entrance": 42.813,
+        "centre": 44.034,
+        "entranceMinusVisualBase": 0,
+        "groundFloor": 44.455,
+        "terrainAboveVisualBase": 2.042,
+        "maxFloatM": -0.622,
+        "kind": "stepped"
+      }
+    }
+  ],
+  "foundations": [
+    {
+      "id": "bld_osm_w806206873",
+      "before": {
+        "floorY": 45.821,
+        "maxFloatM": -0.634,
+        "maxPenetrationM": 0.4,
+        "kind": "stepped",
+        "clearanceM": 5.533
+      },
+      "after": {
+        "floorY": 45.192,
+        "maxFloatM": -0.678,
+        "maxPenetrationM": 0.4,
+        "kind": "stepped",
+        "clearanceM": 4.903
+      }
+    },
+    {
+      "id": "bld_osm_w806203944",
+      "before": {
+        "floorY": 22.338,
+        "maxFloatM": -0.627,
+        "maxPenetrationM": 0.4,
+        "kind": "stepped",
+        "clearanceM": 3.412
+      },
+      "after": {
+        "floorY": 24.928,
+        "maxFloatM": -0.602,
+        "maxPenetrationM": 0.4,
+        "kind": "stepped",
+        "clearanceM": 6.002
+      }
+    }
+  ]
+}

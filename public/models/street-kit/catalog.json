@@ -1,0 +1,480 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "Pereira 2050 — Kit Visual Modular de Calles",
+  "authoringEnvironment": {
+    "tool": "Blender 5.2.2 LTS",
+    "mode": "headless bpy pipeline (Blender MCP server was not active in session)"
+  },
+  "conventions": {
+    "units": "meters",
+    "forwardAxis": "+Z",
+    "upAxis": "+Y",
+    "materialContract": "Kind_RRGGBB (compatible with surfaceMaterials.ts and standalone GLTFLoader)",
+    "compression": "none (Core glTF 2.0, zero extensions)",
+    "kerbHeightM": 0.15
+  },
+  "applicationParameters": {
+    "roadPlacementOffsetY": 0.008,
+    "markingPolygonOffsetFactor": -3,
+    "tilingScalesM": {
+      "pereira_asphalt_urban": 6.0,
+      "pereira_asphalt_aged": 8.0,
+      "pereira_pavement_residential": 6.0,
+      "pereira_sidewalk_concrete": 2.4,
+      "pereira_curb_gutter": 2.0
+    },
+    "recommendedInstancing": [
+      "bordillo-recto-2m",
+      "bordillo-recto-amarillo-2m",
+      "bordillo-curvo-r4-45deg",
+      "paso-cebra-modulo-3m",
+      "sumidero-rejilla-cuneta",
+      "tapa-alcantarilla-circular"
+    ],
+    "integrationNote": "Preservar materiales que ya poseen .map al aplicar applySurfaceMaterials() para no sobrescribir las franjas podotáctiles ni el relieve de alcantarilla."
+  },
+  "texturesManifest": "textures/street-kit/textures-manifest.json",
+  "pbrMaterialCount": 5,
+  "decalCount": 6,
+  "materialsLibrary": "models/street-kit/materials-library.json",
+  "materialsBlend": "art/street-kit/blend/pereira_street_materials.blend",
+  "materialsRender": "docs/evidence/G1/STREET-KIT-1/01-materiales-pbr-muestrario.png",
+  "lineupBlend": "art/street-kit/blend/pereira_street_kit_lineup.blend",
+  "lineupRender": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+  "elementCount": 12,
+  "totalTriangles": 1154,
+  "totalGlbBytes": 418524,
+  "elements": [
+    {
+      "id": "bordillo-recto-2m",
+      "displayName": "Bordillo Recto con Cuneta (2.0 m)",
+      "category": "bordillos",
+      "glbPath": "models/street-kit/bordillo-recto-2m.glb",
+      "blendPath": "art/street-kit/blend/bordillo-recto-2m.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "curb_face_center",
+        "minY": 0.0,
+        "description": "Centrado en X [-1, +1]; cara del sardinel en Z=0.000 m, cuneta hacia +Z (+0.37 m) y sardinel hacia -Z (-0.18 m); min.y=0.000 m."
+      },
+      "dimensionsM": {
+        "width": 2.0,
+        "height": 0.15,
+        "depth": 0.55
+      },
+      "triangleCount": 78,
+      "vertexCount": 43,
+      "sizeBytes": 7092,
+      "sha256": "5b76572772d2326679af78241b074e4077c14a20fbc327c1d83193a620799ced",
+      "nodeCount": 1,
+      "nodes": [
+        "bordillo-recto-2m"
+      ],
+      "materials": [
+        "Curb_c4c0b6",
+        "Concrete_8e8b84"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Sardinel prefabricado de concreto con bisel superior, junta constructiva cada 1.0 m y cuneta integrada."
+    },
+    {
+      "id": "bordillo-recto-amarillo-2m",
+      "displayName": "Bordillo Recto Amarillo Prohibido Parquear (2.0 m)",
+      "category": "bordillos",
+      "glbPath": "models/street-kit/bordillo-recto-amarillo-2m.glb",
+      "blendPath": "art/street-kit/blend/bordillo-recto-amarillo-2m.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "curb_face_center",
+        "minY": 0.0,
+        "description": "Centrado en X [-1, +1]; cara del sardinel en Z=0.000 m, cuneta hacia +Z (+0.37 m) y sardinel hacia -Z (-0.18 m); min.y=0.000 m."
+      },
+      "dimensionsM": {
+        "width": 2.0,
+        "height": 0.15,
+        "depth": 0.55
+      },
+      "triangleCount": 78,
+      "vertexCount": 43,
+      "sizeBytes": 7112,
+      "sha256": "420017e4333de685bf2a00729d88af9a7b692e3c4c743c1bb37fabe3150fc2e1",
+      "nodeCount": 1,
+      "nodes": [
+        "bordillo-recto-amarillo-2m"
+      ],
+      "materials": [
+        "Paint_e6a817",
+        "Concrete_8e8b84"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Sardinel de 0.15 m pintado en amarillo tráfico colombiano para zonas de prohibición de estacionamiento."
+    },
+    {
+      "id": "bordillo-curvo-r4-45deg",
+      "displayName": "Bordillo Curvo de Esquina R=4.0 m (45°)",
+      "category": "bordillos",
+      "glbPath": "models/street-kit/bordillo-curvo-r4-45deg.glb",
+      "blendPath": "art/street-kit/blend/bordillo-curvo-r4-45deg.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "arc_start_curb_face",
+        "minY": 0.0,
+        "description": "Inicio del arco en cara del sardinel (0, 0, 0) tangente a +X girando 45° hacia -Z (andén); dos piezas encajan a 90°."
+      },
+      "dimensionsM": {
+        "width": 3.0901,
+        "height": 0.15,
+        "depth": 1.6689
+      },
+      "triangleCount": 154,
+      "vertexCount": 171,
+      "sizeBytes": 8472,
+      "sha256": "049ca8e0c17779a69fbc0d5e6c0e99d3b16446d0b31b93a60daf1ec5201ee0b0",
+      "nodeCount": 1,
+      "nodes": [
+        "bordillo-curvo-r4-45deg"
+      ],
+      "materials": [
+        "Curb_c4c0b6",
+        "Concrete_8e8b84"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Arco de 45° con radio de cara R=4.0 m, altura 0.15 m y cuneta integrada de 0.37 m."
+    },
+    {
+      "id": "bordillo-transicion-rebaje-1m",
+      "displayName": "Bordillo Transición Rebaje (1.0 m)",
+      "category": "bordillos",
+      "glbPath": "models/street-kit/bordillo-transicion-rebaje-1m.glb",
+      "blendPath": "art/street-kit/blend/bordillo-transicion-rebaje-1m.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "curb_face_center",
+        "minY": 0.0,
+        "description": "Centrado en X [-0.5, +0.5]; desciende linealmente de 0.150 m (en X=-0.5) a 0.022 m (en X=+0.5); min.y=0.000 m."
+      },
+      "dimensionsM": {
+        "width": 1.0,
+        "height": 0.15,
+        "depth": 0.55
+      },
+      "triangleCount": 28,
+      "vertexCount": 18,
+      "sizeBytes": 3932,
+      "sha256": "76885120413f08e7f33fb3e4313592f697271754565028e0f10920fcb17c46f3",
+      "nodeCount": 1,
+      "nodes": [
+        "bordillo-transicion-rebaje-1m"
+      ],
+      "materials": [
+        "Curb_c4c0b6",
+        "Concrete_8e8b84"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Pieza de transición suave entre sardinel estándar y vado o rampa peatonal."
+    },
+    {
+      "id": "rampa-peatonal-cruce",
+      "displayName": "Rampa Peatonal de Cruce con Franja Podotáctil",
+      "category": "rampas",
+      "glbPath": "models/street-kit/rampa-peatonal-cruce.glb",
+      "blendPath": "art/street-kit/blend/rampa-peatonal-cruce.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_front_center",
+        "minY": 0.0,
+        "description": "Centrada en X; borde inferior en Z=0.000 m mirando a la calzada (+Z), proyecta 1.50 m hacia -Z (andén); min.y=0.000 m."
+      },
+      "dimensionsM": {
+        "width": 2.2,
+        "height": 0.153,
+        "depth": 1.5
+      },
+      "triangleCount": 60,
+      "vertexCount": 38,
+      "sizeBytes": 68752,
+      "sha256": "6611a563c256ecb0ad0549e67800ce5ee1fd36ecba46d019eb46ccbdf0f4e003",
+      "nodeCount": 1,
+      "nodes": [
+        "rampa-peatonal-cruce"
+      ],
+      "materials": [
+        "Concrete_a8a49c",
+        "Curb_c4c0b6",
+        "Paint_eab01e"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Vado accesible con alas laterales en concreto, pendiente central antideslizante y banda podotáctil amarilla."
+    },
+    {
+      "id": "rampa-peatonal-esquina",
+      "displayName": "Rampa Peatonal en Abanico de Esquina (90°)",
+      "category": "rampas",
+      "glbPath": "models/street-kit/rampa-peatonal-esquina.glb",
+      "blendPath": "art/street-kit/blend/rampa-peatonal-esquina.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Módulo cuadrado de 2.60 x 2.60 m centrado en X/Z; abanico orientado hacia esquina +Z/-X; min.y=0.000 m, max.y=0.150 m."
+      },
+      "dimensionsM": {
+        "width": 2.6,
+        "height": 0.153,
+        "depth": 2.6
+      },
+      "triangleCount": 256,
+      "vertexCount": 176,
+      "sizeBytes": 83292,
+      "sha256": "781cb4ce387d838cce399cbd614df314859c66af150ff781beafd11fa2ad2c8a",
+      "nodeCount": 1,
+      "nodes": [
+        "rampa-peatonal-esquina"
+      ],
+      "materials": [
+        "Concrete_a8a49c",
+        "Paint_eab01e",
+        "Sidewalk_c2bdb4"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Vado peatonal diagonal de esquina con arco podotáctil amarillo y remate de andén a 0.150 m."
+    },
+    {
+      "id": "paso-cebra-modulo-3m",
+      "displayName": "Paso Peatonal Tipo Cebra (Módulo 3.50 x 3.00 m)",
+      "category": "senalizacion",
+      "glbPath": "models/street-kit/paso-cebra-modulo-3m.glb",
+      "blendPath": "art/street-kit/blend/paso-cebra-modulo-3m.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Centrado en X/Z; franjas paralelas al flujo vehicular (eje Z) repetibles lateralmente cada 3.50 m; min.y=0.000 m."
+      },
+      "dimensionsM": {
+        "width": 3.075,
+        "height": 0.006,
+        "depth": 3.0
+      },
+      "triangleCount": 48,
+      "vertexCount": 32,
+      "sizeBytes": 44916,
+      "sha256": "953611e43425f3193e34fea309946e6ee807f0d786455db9b3637a6d5d6b2cea",
+      "nodeCount": 1,
+      "nodes": [
+        "paso-cebra-modulo-3m"
+      ],
+      "materials": [
+        "Marking_eef0f2"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "4 franjas termoplásticas blancas de 0.45 m x 3.00 m con espesor de 6 mm según Manual de Señalización Vial."
+    },
+    {
+      "id": "linea-pare-modulo-3m",
+      "displayName": "Línea Transversal de Pare (3.50 x 0.45 m)",
+      "category": "senalizacion",
+      "glbPath": "models/street-kit/linea-pare-modulo-3m.glb",
+      "blendPath": "art/street-kit/blend/linea-pare-modulo-3m.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Centrada en X/Z; banda transversal de 0.45 m perpendicular al carril; min.y=0.000 m."
+      },
+      "dimensionsM": {
+        "width": 3.5,
+        "height": 0.006,
+        "depth": 0.45
+      },
+      "triangleCount": 12,
+      "vertexCount": 8,
+      "sizeBytes": 42396,
+      "sha256": "4ee3ef6271d21f0f860afa80012ff5805f5997fc73fc1b190f822370e90cee1d",
+      "nodeCount": 1,
+      "nodes": [
+        "linea-pare-modulo-3m"
+      ],
+      "materials": [
+        "Marking_eef0f2"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Línea de detención termoplástica blanca de 0.45 m compatible en ancho con paso-cebra-modulo-3m."
+    },
+    {
+      "id": "flecha-carril-recta",
+      "displayName": "Flecha Direccional Recta de Carril (1.20 x 4.00 m)",
+      "category": "senalizacion",
+      "glbPath": "models/street-kit/flecha-carril-recta.glb",
+      "blendPath": "art/street-kit/blend/flecha-carril-recta.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Centrada en X/Z; punta orientada hacia +Z (sentido de marcha); min.y=0.000 m."
+      },
+      "dimensionsM": {
+        "width": 1.2,
+        "height": 0.006,
+        "depth": 4.0
+      },
+      "triangleCount": 24,
+      "vertexCount": 14,
+      "sizeBytes": 43100,
+      "sha256": "8dfba09e3df6b85b5ef70209d40cdf33a8d73dec1275caec7df390b33d69107d",
+      "nodeCount": 1,
+      "nodes": [
+        "flecha-carril-recta"
+      ],
+      "materials": [
+        "Marking_eef0f2"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Polígono limpio de 6 mm de espesor sin sangrado alfa para señalización de flujo recto."
+    },
+    {
+      "id": "flecha-carril-giro",
+      "displayName": "Flecha Direccional Recta y Giro Derecho (1.85 x 4.20 m)",
+      "category": "senalizacion",
+      "glbPath": "models/street-kit/flecha-carril-giro.glb",
+      "blendPath": "art/street-kit/blend/flecha-carril-giro.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Centrada en X/Z; flujo principal hacia +Z y desvío derecho hacia -X (espejable en X=-1 para giro izquierdo); min.y=0.000 m."
+      },
+      "dimensionsM": {
+        "width": 1.84,
+        "height": 0.006,
+        "depth": 4.2
+      },
+      "triangleCount": 40,
+      "vertexCount": 28,
+      "sizeBytes": 44512,
+      "sha256": "8e3ca5e3e67ef359f99aea1af5675b5268645f8f09aa17f9e5af6f36075ee018",
+      "nodeCount": 1,
+      "nodes": [
+        "flecha-carril-giro"
+      ],
+      "materials": [
+        "Marking_eef0f2"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Señalización horizontal combinada recto/giro de 6 mm de espesor con desgaste termoplástico sutil."
+    },
+    {
+      "id": "tapa-alcantarilla-circular",
+      "displayName": "Tapa de Alcantarilla Circular con Brocal",
+      "category": "drenaje",
+      "glbPath": "models/street-kit/tapa-alcantarilla-circular.glb",
+      "blendPath": "art/street-kit/blend/tapa-alcantarilla-circular.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Centrada en X/Z a nivel de calzada; min.y=0.000 m, perfil total 0.026 m."
+      },
+      "dimensionsM": {
+        "width": 0.84,
+        "height": 0.026,
+        "depth": 0.84
+      },
+      "triangleCount": 184,
+      "vertexCount": 168,
+      "sizeBytes": 48452,
+      "sha256": "6eec703cb60e8696e0c61942b815d30f90ff92306c253d00e8eb234004823cec",
+      "nodeCount": 1,
+      "nodes": [
+        "tapa-alcantarilla-circular"
+      ],
+      "materials": [
+        "Concrete_96948d",
+        "Metal_34383e"
+      ],
+      "embeddedImages": 1,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Tapa de hierro fundido antideslizante genérica (sin logos) rodeada por brocal biselado de concreto."
+    },
+    {
+      "id": "sumidero-rejilla-cuneta",
+      "displayName": "Sumidero de Rejilla para Cuneta (0.80 x 0.50 m)",
+      "category": "drenaje",
+      "glbPath": "models/street-kit/sumidero-rejilla-cuneta.glb",
+      "blendPath": "art/street-kit/blend/sumidero-rejilla-cuneta.blend",
+      "forwardAxis": "+Z",
+      "upAxis": "+Y",
+      "pivot": {
+        "type": "ground_center",
+        "minY": 0.0,
+        "description": "Centrado en X/Z para asentarse en cuneta junto al sardinel; min.y=0.000 m, altura 0.032 m."
+      },
+      "dimensionsM": {
+        "width": 0.8,
+        "height": 0.032,
+        "depth": 0.5
+      },
+      "triangleCount": 192,
+      "vertexCount": 128,
+      "sizeBytes": 16496,
+      "sha256": "a894b2513dbeb1e97cf7600d338cd292487b93ca5ab3839c1f29f7e6f66ca42e",
+      "nodeCount": 1,
+      "nodes": [
+        "sumidero-rejilla-cuneta"
+      ],
+      "materials": [
+        "Concrete_96948d",
+        "Asphalt_1c1e21",
+        "Metal_5a626b"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "render": "docs/evidence/G1/STREET-KIT-1/02-elementos-modulares-lineup.png",
+      "notes": "Rejilla pluvial de hierro dúctil con 9 barrotes, garganta oscura y marco de concreto prefabricado."
+    }
+  ]
+}

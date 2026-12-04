@@ -1,0 +1,17 @@
+{
+  "gpu": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "body": {
+    "x": 1541.3699999999926,
+    "z": 822.3999999999978,
+    "y": 44.29039999999958,
+    "heading": 0,
+    "vy": 0,
+    "stepBudget": 0.45,
+    "support": {
+      "y": 44.29039999999958,
+      "kind": "sidewalk"
+    }
+  },
+  "contacts": [],
+  "platforms": 15
+}

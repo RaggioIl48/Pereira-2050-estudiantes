@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "branch": "claude/integracion-total-2026-12-04",
+  "approval": "pending-user-visual-review",
+  "approvedBase": "967b573",
+  "previousCandidate": "656c11d",
+  "integratedSnapshot": "cc9c1c3",
+  "deliveries": [
+    {
+      "id": "base-consolidada",
+      "sourceCommits": ["d0f48e3", "ae38544"],
+      "integrationCommit": "1213dca",
+      "method": "inherited",
+      "sectors": ["Pereira ampliada", "Plaza de Bolívar", "Ciudad Victoria", "Gobernación", "La Rebeca", "Viaducto"],
+      "scope": ["Editor educativo", "Propuestas y persistencia v3", "Conducción, tráfico y biblioteca de vehículos", "Colisiones"]
+    },
+    {
+      "id": "parque-arboleda",
+      "sourceCommits": ["dd1d40b", "7e50f15", "92fba23", "0a1d9d8", "1c5dd5e"],
+      "integrationCommit": "1213dca",
+      "method": "inherited",
+      "sectors": ["Parque Arboleda", "Avenida Circunvalar"],
+      "scope": ["Modelos del centro comercial y fachadas", "Terreno, mobiliario y colisionadores"]
+    },
+    {
+      "id": "corredor-rebeca-comfamiliar",
+      "sourceCommits": ["abad47b", "b6b54e2", "1abe0ab", "1090cd7", "7406ee2"],
+      "integrationCommit": "1213dca",
+      "method": "inherited",
+      "sectors": ["La Rebeca", "Clínica Comfamiliar", "Sede Comfamiliar La Enseñanza"],
+      "scope": ["Perfiles FacadeSpec", "Landmark La Enseñanza y fachadas reconocibles iniciales"]
+    },
+    {
+      "id": "rasante-y-camaras",
+      "sourceCommits": ["76142a2", "17c4901", "f3a4428"],
+      "integrationCommit": "1213dca",
+      "method": "inherited",
+      "sectors": ["Circunvalar Arboleda–La Rebeca", "Pereira ampliada"],
+      "scope": ["Rasante y empalmes", "Cámaras orbital, peatonal y de conducción"]
+    },
+    {
+      "id": "rendimiento",
+      "sourceCommits": ["fcb0664", "845c7c9"],
+      "integrationCommit": "845c7c9",
+      "method": "fast-forward",
+      "sectors": ["Pereira ampliada"],
+      "scope": ["Teselas de terreno y arbolado", "Reutilización de buffers de posprocesado"]
+    },
+    {
+      "id": "neon-ola-1",
+      "sourceCommits": ["61a004f", "b037787", "5959969"],
+      "integrationCommit": "a29b051",
+      "method": "merge",
+      "sectors": ["La Rebeca", "Calle 4–Calle 5", "Popular Modelo", "Comfamiliar sur"],
+      "scope": ["Fuente, prados y mobiliario de La Rebeca", "15 fachadas en las manzanas 1–3"]
+    },
+    {
+      "id": "neon-ola-2",
+      "sourceCommits": ["20654ad", "98476dd", "ae2030c", "e703f10"],
+      "integrationCommit": "a29b051",
+      "method": "merge",
+      "sectors": ["Calle 4–Calle 5", "Comfamiliar noroeste", "La Rebeca norte", "Popular Modelo"],
+      "scope": ["15 fachadas en las manzanas 4–6"]
+    },
+    {
+      "id": "parque-libertad",
+      "sourceCommits": ["75d1e9b", "f2dfbde", "d1a9c29"],
+      "integrationCommit": "a29b051",
+      "method": "merge",
+      "sectors": ["Parque de la Libertad", "Carrera 7", "Iglesia La Valvanera", "Estación Libertad"],
+      "scope": ["Parque, Monumento al Estudiante y 12 fachadas editables"]
+    },
+    {
+      "id": "arboleda-pinares",
+      "sourceCommits": ["2b010c6", "a3ae1e7"],
+      "integrationCommit": "804774c",
+      "method": "merge",
+      "sectors": ["Arboleda–Pinares", "Calles 6 y 7", "Avenida Circunvalar"],
+      "scope": ["Villa Italia, Pin Bar, Club del Comercio y 11 huellas editables"]
+    },
+    {
+      "id": "parque-el-lago",
+      "sourceCommits": ["1ef9c22", "7342c81", "8b4aff3"],
+      "integrationCommit": "bbe3529",
+      "method": "selective-port",
+      "sectors": ["Parque El Lago Uribe Uribe", "Iglesia San Antonio María Claret", "Estaciones El Lago y Claret"],
+      "scope": ["Parque y modelos de referencia", "Agua optimizada y tesela de fachadas editable"]
+    },
+    {
+      "id": "neon-la-rebeca-densificacion",
+      "sourceCommits": ["b382a7f", "68bb0e5"],
+      "integrationCommit": "654a723",
+      "method": "cherry-pick",
+      "sectors": ["La Rebeca", "Comfamiliar", "Circunvalar–Calle 4"],
+      "scope": ["82 huellas AMCO editables", "116 FacadeSpec", "Andenes, colisionadores y mobiliario"],
+      "followUpCommits": ["e1227ce"]
+    },
+    {
+      "id": "pinares-alamos-utp",
+      "sourceCommits": ["daaac14", "2715085", "385f3f2"],
+      "integrationCommit": "385f3f2",
+      "method": "fast-forward",
+      "sectors": ["Pinares", "Álamos", "UTP"],
+      "scope": ["Manzanas conectadas de Pinares y Álamos, Torre OKO y paisaje urbano", "Acceso principal UTP, Edificio 1, eje académico y plazas", "E2E, evidencias y rendimiento de la entrega"]
+    },
+    {
+      "id": "san-jose-pereira-plaza",
+      "sourceCommits": ["c6edee1", "4a42797", "3e8a0a0"],
+      "integrationCommit": "64a2aed",
+      "method": "merge",
+      "sectors": ["San José", "Pereira Plaza", "Hotel Movich", "Circunvalar"],
+      "scope": ["Iglesia San José, Pereira Plaza, Hotel Movich y esquina McDonalds con fuentes Blender", "Fachadas de contexto, con Invico en estado anterior al sismo", "E2E del sector, capturas base y handoff recuperados sin confirmar del worktree original"],
+      "followUpCommits": ["cc9c1c3"]
+    },
+    {
+      "id": "corredor-terminal-a",
+      "sourceCommits": [],
+      "sourceWorktree": "Pereira 3D-worktrees/corredor-terminal (cambios sin confirmar sobre 656c11d, última edición 2026-12-03 22:11)",
+      "integrationCommit": "1f53c1a",
+      "method": "port-uncommitted",
+      "sectors": ["Terminal de Transportes", "Antigua La 14"],
+      "scope": ["Edificio y plataforma de la Terminal con fuentes Blender", "Colisionadores de la plataforma y lugares Terminal y Antigua La 14", "Pruebas unitarias y E2E del sector"]
+    }
+  ],
+  "pendingDeliveries": [
+    {
+      "id": "corredor-terminal-calle-17",
+      "lastObservedCommit": "656c11d",
+      "reason": "T3–T5 de su documento ODD siguen abiertas: manzanas prioritarias de Calle 17, Ciudad Victoria, San Luis–Gaviotas y handoff de cierre"
+    },
+    {
+      "id": "parque-olaya-avenida-30-de-agosto",
+      "reason": "Verificado el 2026-12-04: sin rama, commit, etiqueta ni handoff en el repositorio canónico ni en los worktrees; «Olaya» solo aparece como nombre OSM en los datos del mundo"
+    }
+  ],
+  "densificationFacadeOsmIds": [
+    "bld_osm_w806207022", "bld_osm_w806206882", "bld_osm_w806206932", "bld_osm_w806206881",
+    "bld_osm_w806206892", "bld_osm_w806206817", "bld_osm_w806206820", "bld_osm_w806206814",
+    "bld_osm_w806206810", "bld_osm_w1576372352", "bld_osm_w1575472986", "bld_osm_w1576373783",
+    "bld_osm_w1574729331", "bld_osm_w806207012", "bld_osm_w806206927", "bld_osm_w806206880",
+    "bld_osm_w806206893", "bld_osm_w806206894", "bld_osm_w806206946", "bld_osm_w806206986",
+    "bld_osm_w806207008", "bld_osm_w806206911", "bld_osm_w806206912", "bld_osm_w806206947",
+    "bld_osm_w806206910", "bld_osm_w806206864", "bld_osm_w806206839", "bld_osm_w806206841",
+    "bld_osm_w806206913", "bld_osm_w806207026", "bld_osm_w806207019", "bld_osm_w806206868",
+    "bld_osm_w806206915", "bld_osm_w806206959"
+  ],
+  "facadeBlocks": [
+    {
+      "wave": 1, "block": 1, "sector": "Arboleda–Calle 4–Calle 5",
+      "walls": {
+        "bld_osm_w806206853": "Brick_9e4f36",
+        "bld_osm_w806206850": "Concrete_e8e3d9",
+        "bld_osm_w806206851": "Plaster_ebe5d9",
+        "bld_osm_w806206903": "Plaster_f0ece4",
+        "bld_osm_w1574728295": "Plaster_f0ece4",
+        "bld_osm_w806206939": "Plaster_f4f2ec",
+        "bld_osm_w1576372350": "Plaster_eae5db",
+        "bld_osm_w806206871": "Plaster_eeeae1"
+      }
+    },
+    {
+      "wave": 1, "block": 2, "sector": "Popular Modelo y Carrera 13",
+      "walls": {
+        "bld_osm_w806206985": "Plaster_f0ece4",
+        "bld_osm_w806206917": "Plaster_ebe6dc",
+        "bld_osm_w806206859": "Plaster_f4f2ec",
+        "bld_osm_w1572369219": "Plaster_ebe9e4"
+      }
+    },
+    {
+      "wave": 1, "block": 3, "sector": "Comfamiliar sur",
+      "walls": {
+        "bld_osm_w1151968204": "Brick_b55e3c",
+        "bld_osm_w1151968206": "Plaster_eeeae1",
+        "bld_osm_w806206949": "Plaster_e8e2d6"
+      }
+    },
+    {
+      "wave": 2, "block": 4, "sector": "Calle 4–Calle 5, frente oriental",
+      "walls": {
+        "bld_osm_w1576373790": "Plaster_f0ece4",
+        "bld_osm_w1576373789": "Plaster_ebe9e4",
+        "bld_osm_w1576372355": "Plaster_f4f2ec",
+        "bld_osm_w1576372354": "Brick_9e4f36",
+        "bld_osm_w1576372349": "Plaster_eeeae1"
+      }
+    },
+    {
+      "wave": 2, "block": 5, "sector": "Comfamiliar noroeste",
+      "walls": {
+        "bld_osm_w806207024": "Plaster_ebe6dc",
+        "bld_osm_w806206895": "Plaster_f0ece4",
+        "bld_osm_w806206950": "Plaster_f4f2ec",
+        "bld_osm_w806206821": "Plaster_f4f2ec",
+        "bld_osm_w806206815": "Plaster_e8e2d6"
+      }
+    },
+    {
+      "wave": 2, "block": 6, "sector": "La Rebeca norte y Popular Modelo",
+      "walls": {
+        "bld_osm_w806206884": "Plaster_f4f2ec",
+        "bld_osm_w806206857": "Plaster_ebe6dc",
+        "bld_osm_w806206987": "Plaster_f0ece4",
+        "bld_osm_w806206957": "Plaster_e8e2d6",
+        "bld_osm_w806207020": "Plaster_f4f2ec"
+      }
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "capturedAt": "2026-11-12",
+  "phase": "despues",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "browser": "Chromium (130.0.6723.31)",
+  "glArgs": [
+    "--use-gl=angle",
+    "--use-angle=swiftshader",
+    "--no-sandbox"
+  ],
+  "views": {
+    "01-despues-plaza-cenital.png": {
+      "mode": "top",
+      "position": [
+        -10,
+        2500,
+        0
+      ],
+      "target": [
+        -10,
+        -2.6,
+        0
+      ],
+      "zoom": 3.2,
+      "render": {
+        "calls": 362,
+        "triangles": 3244588
+      }
+    },
+    "02-despues-frente-occidental-catedral.png": {
+      "position": [
+        -12,
+        6.65,
+        -16
+      ],
+      "rotation": [
+        0.1205,
+        1.4454,
+        0
+      ],
+      "fov": 70,
+      "render": {
+        "calls": 122,
+        "triangles": 2973369
+      },
+      "walkOrigin": [
+        -12,
+        -16
+      ],
+      "targetLookAt": [
+        -75,
+        -24
+      ]
+    },
+    "03-despues-frente-norte-carrera7.png": {
+      "position": [
+        4,
+        6.65,
+        16
+      ],
+      "rotation": [
+        0.1415,
+        -0.0246,
+        0
+      ],
+      "fov": 70,
+      "render": {
+        "calls": 50,
+        "triangles": 2869329
+      },
+      "walkOrigin": [
+        4,
+        16
+      ],
+      "targetLookAt": [
+        6,
+        -66
+      ]
+    },
+    "04-despues-frente-oriental-calle19.png": {
+      "position": [
+        -14,
+        6.65,
+        14
+      ],
+      "rotation": [
+        0.1205,
+        -1.5716,
+        0
+      ],
+      "fov": 70,
+      "render": {
+        "calls": 97,
+        "triangles": 2942041
+      },
+      "walkOrigin": [
+        -14,
+        14
+      ],
+      "targetLookAt": [
+        62,
+        14
+      ]
+    },
+    "05-despues-frente-sur-carrera8.png": {
+      "position": [
+        -8,
+        6.65,
+        -10
+      ],
+      "rotation": [
+        0.1415,
+        3.1184,
+        0
+      ],
+      "fov": 70,
+      "render": {
+        "calls": 143,
+        "triangles": 2912462
+      },
+      "walkOrigin": [
+        -8,
+        -10
+      ],
+      "targetLookAt": [
+        -10,
+        80
+      ]
+    },
+    "06-despues-monumento-y-catedral.png": {
+      "position": [
+        16,
+        6.65,
+        -8
+      ],
+      "rotation": [
+        0.0995,
+        1.3754,
+        0
+      ],
+      "fov": 70,
+      "render": {
+        "calls": 122,
+        "triangles": 2979754
+      },
+      "walkOrigin": [
+        16,
+        -8
+      ],
+      "targetLookAt": [
+        -75,
+        -26
+      ]
+    }
+  },
+  "benchmark": {
+    "camera": {
+      "position": [
+        55,
+        95,
+        115
+      ],
+      "target": [
+        -8,
+        -2.5,
+        -5
+      ]
+    },
+    "warmupSeconds": 10,
+    "runSeconds": 30,
+    "runs": [
+      {
+        "frames": 50,
+        "medianFrameMs": 600.4,
+        "p95FrameMs": 682.7,
+        "drawCalls": 33,
+        "triangles": 2871284
+      },
+      {
+        "frames": 46,
+        "medianFrameMs": 649.3,
+        "p95FrameMs": 757.4,
+        "drawCalls": 33,
+        "triangles": 2871284
+      },
+      {
+        "frames": 47,
+        "medianFrameMs": 636.7,
+        "p95FrameMs": 688.5,
+        "drawCalls": 33,
+        "triangles": 2871284
+      }
+    ],
+    "summary": {
+      "medianFrameMs": 636.7,
+      "p95FrameMs": 688.5,
+      "drawCalls": 33,
+      "triangles": 2871284
+    }
+  }
+}

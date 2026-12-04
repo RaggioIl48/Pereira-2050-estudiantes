@@ -1,0 +1,25 @@
+{
+  "scene": "circunvalar-drive",
+  "durationMs": 5659.947,
+  "sampleCount": 4442,
+  "exclusiveMs": {
+    "program": 2679.61,
+    "otros": 464.14,
+    "colisiones": 63.07,
+    "three-posprocesado": 2369.71,
+    "react": 5.13,
+    "idle": 12.56,
+    "trafico": 56.78,
+    "conduccion": 6.52
+  },
+  "inclusiveMs": {
+    "program": 2679.61,
+    "otros": 5657.53,
+    "colisiones": 146.36,
+    "conduccion": 127.86,
+    "trafico": 134.32,
+    "three-posprocesado": 2538.64,
+    "react": 8.24,
+    "idle": 12.56
+  }
+}

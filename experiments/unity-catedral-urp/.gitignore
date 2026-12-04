@@ -1,0 +1,38 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# IDE and build artifacts
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.pdb
+*.mdb
+/.vs/
+/.vscode/
+/.idea/
+
+# Blender backups
+*.blend1
+
+# Regenerable experiment outputs (see README.md)
+/Assets/Models/Generated/
+/Assets/Models/Generated.meta
+/Assets/Materials/Generated/
+/Assets/Materials/Generated.meta
+/Assets/ThirdParty/PolyHaven/Textures/
+/Assets/ThirdParty/PolyHaven/Textures.meta
+/Assets/ThirdParty/PolyHaven/HDRI/
+/Assets/ThirdParty/PolyHaven/HDRI.meta
+__pycache__/
+/pipeline/generated/*.log
+/pipeline/generated/layout.json

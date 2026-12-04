@@ -1,0 +1,82 @@
+{
+  "bld_osm_w806202994": {
+    "slug": "iglesia-san-jose",
+    "referenceWidth": 55.77,
+    "referenceDepth": 36.97,
+    "referenceHeight": 3,
+    "offset": {
+      "x": 0.056,
+      "z": 0.0
+    },
+    "baseDropM": 2.547,
+    "sizeM": [
+      55.88,
+      30.9,
+      36.97
+    ],
+    "triangles": 10052,
+    "bytes": 678864,
+    "materials": 7,
+    "sha256": "7167f0bcd4f32bf9b76e02372292034575f899572d42dba97756cf4b8393bc5d"
+  },
+  "bld_osm_w128799666": {
+    "slug": "movich-pereira",
+    "referenceWidth": 67.86,
+    "referenceDepth": 43.96,
+    "referenceHeight": 30,
+    "offset": {
+      "x": 0.0,
+      "z": 0.0
+    },
+    "baseDropM": 4.161,
+    "sizeM": [
+      69.05,
+      42.2,
+      45.15
+    ],
+    "triangles": 8798,
+    "bytes": 617944,
+    "materials": 8,
+    "sha256": "da50ae333bcebbcabb0f1a45d7c3a667ab15e35acfcfc6cc9e1a7a2b9f5e9d6f"
+  },
+  "bld_osm_w128799665": {
+    "slug": "pereira-plaza",
+    "referenceWidth": 107.8,
+    "referenceDepth": 101.8,
+    "referenceHeight": 16,
+    "offset": {
+      "x": 1.156,
+      "z": 0.377
+    },
+    "baseDropM": 8.654,
+    "sizeM": [
+      110.61,
+      30.5,
+      103.05
+    ],
+    "triangles": 6614,
+    "bytes": 469236,
+    "materials": 9,
+    "sha256": "52890005ed27f7027746f97d4d5f731fa404e76f3c55eb44261f33ff4be91a84"
+  },
+  "bld_osm_w652498901": {
+    "slug": "esquina-mcdonalds",
+    "referenceWidth": 18.26,
+    "referenceDepth": 22.74,
+    "referenceHeight": 9,
+    "offset": {
+      "x": -0.0,
+      "z": 3.084
+    },
+    "baseDropM": 1.25,
+    "sizeM": [
+      18.86,
+      17.0,
+      29.5
+    ],
+    "triangles": 2403,
+    "bytes": 164352,
+    "materials": 9,
+    "sha256": "d90ef9c88f23b9b4c4e143625cb809f81f94302d64393e9d6f7817450d910578"
+  }
+}

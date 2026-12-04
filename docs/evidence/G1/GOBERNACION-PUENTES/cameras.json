@@ -1,0 +1,50 @@
+[
+  {
+    "name": "01-panoramica-gobernacion-olaya",
+    "position": [-160, 75, 430],
+    "target": [70, -18, 630],
+    "fov": 52
+  },
+  {
+    "name": "02-gobernacion-fachada-calle19",
+    "position": [-28, -9, 642],
+    "target": [24, -6, 607],
+    "fov": 50
+  },
+  {
+    "name": "03-instituto-movilidad-calle18",
+    "position": [48, -16, 735],
+    "target": [94, -21, 697],
+    "fov": 50
+  },
+  {
+    "name": "04-complejo1-puente-arriba",
+    "position": [115, -8, 668],
+    "target": [175, -17, 605],
+    "fov": 52
+  },
+  {
+    "name": "05-complejo1-calle17-abajo",
+    "position": [151, -18, 602],
+    "target": [145, -18, 650],
+    "fov": 55
+  },
+  {
+    "name": "06-complejo2-calle17-arriba",
+    "position": [146, -24, 780],
+    "target": [136, -34, 835],
+    "fov": 52
+  },
+  {
+    "name": "07-complejo2-belalcazar-abajo",
+    "position": [95, -35, 836],
+    "target": [145, -35, 826],
+    "fov": 55
+  },
+  {
+    "name": "08-puente-peatonal-ferrocarril",
+    "position": [235, -7, 470],
+    "target": [278, -14, 435],
+    "fov": 50
+  }
+]

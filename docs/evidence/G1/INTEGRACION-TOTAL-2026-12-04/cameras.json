@@ -1,0 +1,86 @@
+[
+ {
+  "id": "san-jose-aerea",
+  "position": [
+   230,
+   150,
+   840
+  ],
+  "target": [
+   390,
+   0,
+   630
+  ],
+  "fov": 50
+ },
+ {
+  "id": "san-jose-calle",
+  "position": [
+   300,
+   16,
+   700
+  ],
+  "target": [
+   400,
+   9,
+   610
+  ],
+  "fov": 60
+ },
+ {
+  "id": "terminal-front",
+  "position": [
+   122,
+   -3,
+   1287
+  ],
+  "target": [
+   138,
+   -11,
+   1350
+  ],
+  "fov": 62
+ },
+ {
+  "id": "terminal-aerial",
+  "position": [
+   150,
+   105,
+   1190
+  ],
+  "target": [
+   150,
+   -16,
+   1385
+  ],
+  "fov": 55
+ },
+ {
+  "id": "03-entrada-utp",
+  "position": [
+   650,
+   38.5,
+   2028
+  ],
+  "target": [
+   696,
+   41,
+   2088
+  ],
+  "fov": 54
+ },
+ {
+  "id": "05-aerea-conjunto-pinares-alamos-utp",
+  "position": [
+   1240,
+   320,
+   1280
+  ],
+  "target": [
+   680,
+   25,
+   1650
+  ],
+  "fov": 48
+ }
+]

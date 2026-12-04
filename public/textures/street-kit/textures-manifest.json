@@ -1,0 +1,258 @@
+{
+    "schemaVersion":  "1.0.0",
+    "project":  "Pereira 2050 - Kit Visual de Calles (Materiales PBR y Decals)",
+    "license":  "CC0 1.0 / Proyecto Pereira 2050 (100% procedural, sin marcas ni fotografias protegidas)",
+    "totalWebBytes":  1720485,
+    "pbrSets":  [
+                    {
+                        "id":  "pereira_asphalt_urban",
+                        "labelEs":  "Asfalto urbano estándar",
+                        "usage":  "Arterias y avenidas principales (Circunvalar, Av. 30 de Agosto)",
+                        "tileSizeM":  6.0,
+                        "isotropic":  true,
+                        "channelLayout":  {
+                                              "diff":  "sRGB albedo",
+                                              "normal":  "OpenGL tangent normal (+Y up)",
+                                              "arm":  "R=AO, G=Roughness, B=Metalness (0)"
+                                          },
+                        "maps":  {
+                                     "diff":  {
+                                                  "path":  "textures/street-kit/pereira_asphalt_urban/diff.jpg",
+                                                  "resolution":  "1024x1024",
+                                                  "sizeBytes":  103038
+                                              },
+                                     "normal":  {
+                                                    "path":  "textures/street-kit/pereira_asphalt_urban/normal.jpg",
+                                                    "resolution":  "1024x1024",
+                                                    "sizeBytes":  178984
+                                                },
+                                     "arm":  {
+                                                 "path":  "textures/street-kit/pereira_asphalt_urban/arm.jpg",
+                                                 "resolution":  "512x512",
+                                                 "sizeBytes":  38274
+                                             }
+                                 },
+                        "meanLuminanceLinear":  0.0548,
+                        "seamErrorMaxDiff":  1.1243,
+                        "surfaceMaterialsKind":  "Asphalt",
+                        "recommendedTintMix":  0.35,
+                        "recommendedAlbedo":  0.08
+                    },
+                    {
+                        "id":  "pereira_asphalt_aged",
+                        "labelEs":  "Asfalto envejecido con fisuras selladas",
+                        "usage":  "Tramos de tráfico pesado e intersecciones (Centro, ejes antiguos)",
+                        "tileSizeM":  8.0,
+                        "isotropic":  true,
+                        "channelLayout":  {
+                                              "diff":  "sRGB albedo",
+                                              "normal":  "OpenGL tangent normal (+Y up)",
+                                              "arm":  "R=AO, G=Roughness, B=Metalness (0)"
+                                          },
+                        "maps":  {
+                                     "diff":  {
+                                                  "path":  "textures/street-kit/pereira_asphalt_aged/diff.jpg",
+                                                  "resolution":  "1024x1024",
+                                                  "sizeBytes":  109279
+                                              },
+                                     "normal":  {
+                                                    "path":  "textures/street-kit/pereira_asphalt_aged/normal.jpg",
+                                                    "resolution":  "1024x1024",
+                                                    "sizeBytes":  139274
+                                                },
+                                     "arm":  {
+                                                 "path":  "textures/street-kit/pereira_asphalt_aged/arm.jpg",
+                                                 "resolution":  "512x512",
+                                                 "sizeBytes":  32276
+                                             }
+                                 },
+                        "meanLuminanceLinear":  0.0896,
+                        "seamErrorMaxDiff":  1.2064,
+                        "surfaceMaterialsKind":  "AsphaltAged",
+                        "recommendedTintMix":  0.35,
+                        "recommendedAlbedo":  0.095
+                    },
+                    {
+                        "id":  "pereira_pavement_residential",
+                        "labelEs":  "Pavimento rígido residencial",
+                        "usage":  "Calles locales y barriales en losas de concreto (Pinares, Álamos)",
+                        "tileSizeM":  6.0,
+                        "isotropic":  true,
+                        "channelLayout":  {
+                                              "diff":  "sRGB albedo",
+                                              "normal":  "OpenGL tangent normal (+Y up)",
+                                              "arm":  "R=AO, G=Roughness, B=Metalness (0)"
+                                          },
+                        "maps":  {
+                                     "diff":  {
+                                                  "path":  "textures/street-kit/pereira_pavement_residential/diff.jpg",
+                                                  "resolution":  "1024x1024",
+                                                  "sizeBytes":  79123
+                                              },
+                                     "normal":  {
+                                                    "path":  "textures/street-kit/pereira_pavement_residential/normal.jpg",
+                                                    "resolution":  "1024x1024",
+                                                    "sizeBytes":  164858
+                                                },
+                                     "arm":  {
+                                                 "path":  "textures/street-kit/pereira_pavement_residential/arm.jpg",
+                                                 "resolution":  "512x512",
+                                                 "sizeBytes":  30867
+                                             }
+                                 },
+                        "meanLuminanceLinear":  0.2751,
+                        "seamErrorMaxDiff":  1.0889,
+                        "surfaceMaterialsKind":  "PavingResidential",
+                        "recommendedTintMix":  0.4,
+                        "recommendedAlbedo":  0.26
+                    },
+                    {
+                        "id":  "pereira_sidewalk_concrete",
+                        "labelEs":  "Concreto modular para aceras (losetas 40x40 cm)",
+                        "usage":  "Andenes urbanos (Circunvalar, Centro, Ciudad Victoria)",
+                        "tileSizeM":  2.4,
+                        "isotropic":  true,
+                        "channelLayout":  {
+                                              "diff":  "sRGB albedo",
+                                              "normal":  "OpenGL tangent normal (+Y up)",
+                                              "arm":  "R=AO, G=Roughness, B=Metalness (0)"
+                                          },
+                        "maps":  {
+                                     "diff":  {
+                                                  "path":  "textures/street-kit/pereira_sidewalk_concrete/diff.jpg",
+                                                  "resolution":  "1024x1024",
+                                                  "sizeBytes":  95747
+                                              },
+                                     "normal":  {
+                                                    "path":  "textures/street-kit/pereira_sidewalk_concrete/normal.jpg",
+                                                    "resolution":  "1024x1024",
+                                                    "sizeBytes":  192458
+                                                },
+                                     "arm":  {
+                                                 "path":  "textures/street-kit/pereira_sidewalk_concrete/arm.jpg",
+                                                 "resolution":  "512x512",
+                                                 "sizeBytes":  34450
+                                             }
+                                 },
+                        "meanLuminanceLinear":  0.4248,
+                        "seamErrorMaxDiff":  1.2354,
+                        "surfaceMaterialsKind":  "Sidewalk",
+                        "recommendedTintMix":  0.45,
+                        "recommendedAlbedo":  0.4
+                    },
+                    {
+                        "id":  "pereira_curb_gutter",
+                        "labelEs":  "Concreto prefabricado para bordillos y cunetas",
+                        "usage":  "Sardineles y cunetas de escorrentía cada 1.0 m",
+                        "tileSizeM":  2.0,
+                        "isotropic":  true,
+                        "channelLayout":  {
+                                              "diff":  "sRGB albedo",
+                                              "normal":  "OpenGL tangent normal (+Y up)",
+                                              "arm":  "R=AO, G=Roughness, B=Metalness (0)"
+                                          },
+                        "maps":  {
+                                     "diff":  {
+                                                  "path":  "textures/street-kit/pereira_curb_gutter/diff.jpg",
+                                                  "resolution":  "1024x1024",
+                                                  "sizeBytes":  83968
+                                              },
+                                     "normal":  {
+                                                    "path":  "textures/street-kit/pereira_curb_gutter/normal.jpg",
+                                                    "resolution":  "1024x1024",
+                                                    "sizeBytes":  115280
+                                                },
+                                     "arm":  {
+                                                 "path":  "textures/street-kit/pereira_curb_gutter/arm.jpg",
+                                                 "resolution":  "512x512",
+                                                 "sizeBytes":  31219
+                                             }
+                                 },
+                        "meanLuminanceLinear":  0.4448,
+                        "seamErrorMaxDiff":  0.9229,
+                        "surfaceMaterialsKind":  "Curb",
+                        "recommendedTintMix":  0.55,
+                        "recommendedAlbedo":  0.42
+                    }
+                ],
+    "decals":  [
+                   {
+                       "id":  "decal_paso_cebra",
+                       "labelEs":  "Paso peatonal tipo cebra (modulo 3.50 x 3.00 m)",
+                       "path":  "textures/street-kit/decals/decal_paso_cebra.png",
+                       "resolution":  "512x512",
+                       "sizeBytes":  117987,
+                       "dimensionsM":  {
+                                           "length":  3,
+                                           "width":  3.5
+                                       },
+                       "tileable":  false,
+                       "placement":  "Overlay/decal mesh at roadSurfaceY + 0.008 m with polygonOffset"
+                   },
+                   {
+                       "id":  "decal_linea_pare",
+                       "labelEs":  "Linea transversal de pare (3.50 x 0.45 m)",
+                       "path":  "textures/street-kit/decals/decal_linea_pare.png",
+                       "resolution":  "512x128",
+                       "sizeBytes":  50942,
+                       "dimensionsM":  {
+                                           "length":  0.45,
+                                           "width":  3.5
+                                       },
+                       "tileable":  false,
+                       "placement":  "Overlay/decal mesh at roadSurfaceY + 0.008 m with polygonOffset"
+                   },
+                   {
+                       "id":  "decal_flecha_recta",
+                       "labelEs":  "Flecha direccional recta de carril (1.20 x 4.00 m)",
+                       "path":  "textures/street-kit/decals/decal_flecha_recta.png",
+                       "resolution":  "256x512",
+                       "sizeBytes":  30180,
+                       "dimensionsM":  {
+                                           "length":  4,
+                                           "width":  1.2
+                                       },
+                       "tileable":  false,
+                       "placement":  "Overlay/decal mesh at roadSurfaceY + 0.008 m with polygonOffset"
+                   },
+                   {
+                       "id":  "decal_flecha_giro",
+                       "labelEs":  "Flecha direccional recta y giro derecho (1.85 x 4.20 m)",
+                       "path":  "textures/street-kit/decals/decal_flecha_giro.png",
+                       "resolution":  "512x512",
+                       "sizeBytes":  48349,
+                       "dimensionsM":  {
+                                           "length":  4.2,
+                                           "width":  1.85
+                                       },
+                       "tileable":  false,
+                       "placement":  "Overlay/decal mesh at roadSurfaceY + 0.008 m with polygonOffset"
+                   },
+                   {
+                       "id":  "decal_linea_doble_amarilla",
+                       "labelEs":  "Linea central doble amarilla continua (0.48 x 4.00 m)",
+                       "path":  "textures/street-kit/decals/decal_linea_doble_amarilla.png",
+                       "resolution":  "128x512",
+                       "sizeBytes":  30991,
+                       "dimensionsM":  {
+                                           "length":  4,
+                                           "width":  0.48
+                                       },
+                       "tileable":  true,
+                       "placement":  "Overlay/decal mesh at roadSurfaceY + 0.008 m with polygonOffset"
+                   },
+                   {
+                       "id":  "decal_linea_carril_blanca_discontinua",
+                       "labelEs":  "Linea discontinua blanca separadora de carril (0.24 x 8.00 m)",
+                       "path":  "textures/street-kit/decals/decal_linea_carril_blanca_discontinua.png",
+                       "resolution":  "128x512",
+                       "sizeBytes":  12941,
+                       "dimensionsM":  {
+                                           "length":  8,
+                                           "width":  0.24
+                                       },
+                       "tileable":  true,
+                       "placement":  "Overlay/decal mesh at roadSurfaceY + 0.008 m with polygonOffset"
+                   }
+               ]
+}

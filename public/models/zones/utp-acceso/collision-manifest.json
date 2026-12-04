@@ -1,0 +1,554 @@
+{
+  "schemaVersion": "1.0",
+  "zoneId": "utp-acceso",
+  "coveredByProjectBuildings": [
+    "bld_osm_w161733482",
+    "bld_osm_w150917953",
+    "bld_osm_w1071777521"
+  ],
+  "structureColliders": {
+    "zoneId": "utp-acceso",
+    "chunkM": 3,
+    "assets": [
+      {
+        "assetId": "utp-acceso-entorno",
+        "glbPath": "models/zones/utp-acceso/utp-acceso-entorno.glb",
+        "sha256": "005c393cbe865c2393c8aa995b85984f880556e24baf4ec3804be8e7b3cfcf25",
+        "bridgeIds": [],
+        "halfThickness": 0.35,
+        "walls": [
+          652.8,
+          2075.8,
+          655.2,
+          2077.2,
+          34.5,
+          39,
+          727.8,
+          2101.9,
+          733,
+          2101.9,
+          38.2,
+          40
+        ]
+      }
+    ]
+  },
+  "furnitureObstacles": [
+    {
+      "id": "utp-access-furniture#0",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_paradero_cra27",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 655.1,
+            "z": 2044.6
+          },
+          {
+            "x": 657.9,
+            "z": 2044.6
+          },
+          {
+            "x": 657.9,
+            "z": 2047.4
+          },
+          {
+            "x": 655.1,
+            "z": 2047.4
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#1",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_bici_1",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 677.9,
+            "z": 2075.9
+          },
+          {
+            "x": 680.1,
+            "z": 2075.9
+          },
+          {
+            "x": 680.1,
+            "z": 2078.1
+          },
+          {
+            "x": 677.9,
+            "z": 2078.1
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#2",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_bici_2",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 684.4,
+            "z": 2075.9
+          },
+          {
+            "x": 686.6,
+            "z": 2075.9
+          },
+          {
+            "x": 686.6,
+            "z": 2078.1
+          },
+          {
+            "x": 684.4,
+            "z": 2078.1
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#3",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_reciclaje_1",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 706.35,
+            "z": 2105.35
+          },
+          {
+            "x": 707.65,
+            "z": 2105.35
+          },
+          {
+            "x": 707.65,
+            "z": 2106.65
+          },
+          {
+            "x": 706.35,
+            "z": 2106.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#4",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_reciclaje_2",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 743.35,
+            "z": 2115.35
+          },
+          {
+            "x": 744.65,
+            "z": 2115.35
+          },
+          {
+            "x": 744.65,
+            "z": 2116.65
+          },
+          {
+            "x": 743.35,
+            "z": 2116.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#5",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_guayacan_1",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 650.85,
+            "z": 2087.35
+          },
+          {
+            "x": 652.15,
+            "z": 2087.35
+          },
+          {
+            "x": 652.15,
+            "z": 2088.65
+          },
+          {
+            "x": 650.85,
+            "z": 2088.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#6",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_guayacan_2",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 642.35,
+            "z": 2102.35
+          },
+          {
+            "x": 643.65,
+            "z": 2102.35
+          },
+          {
+            "x": 643.65,
+            "z": 2103.65
+          },
+          {
+            "x": 642.35,
+            "z": 2103.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#7",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_guayacan_3",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 687.35,
+            "z": 2077.35
+          },
+          {
+            "x": 688.65,
+            "z": 2077.35
+          },
+          {
+            "x": 688.65,
+            "z": 2078.65
+          },
+          {
+            "x": 687.35,
+            "z": 2078.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#8",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_guayacan_4",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 701.35,
+            "z": 2123.35
+          },
+          {
+            "x": 702.65,
+            "z": 2123.35
+          },
+          {
+            "x": 702.65,
+            "z": 2124.65
+          },
+          {
+            "x": 701.35,
+            "z": 2124.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#9",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_guayacan_5",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 743.85,
+            "z": 2123.35
+          },
+          {
+            "x": 745.15,
+            "z": 2123.35
+          },
+          {
+            "x": 745.15,
+            "z": 2124.65
+          },
+          {
+            "x": 743.85,
+            "z": 2124.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#10",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_guayacan_6",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 741.85,
+            "z": 2139.35
+          },
+          {
+            "x": 743.15,
+            "z": 2139.35
+          },
+          {
+            "x": 743.15,
+            "z": 2140.65
+          },
+          {
+            "x": 741.85,
+            "z": 2140.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#11",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_guayacan_7",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 701.85,
+            "z": 2139.35
+          },
+          {
+            "x": 703.15,
+            "z": 2139.35
+          },
+          {
+            "x": 703.15,
+            "z": 2140.65
+          },
+          {
+            "x": 701.85,
+            "z": 2140.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#12",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_urb_tree_1",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 659.85,
+            "z": 2027.35
+          },
+          {
+            "x": 661.15,
+            "z": 2027.35
+          },
+          {
+            "x": 661.15,
+            "z": 2028.65
+          },
+          {
+            "x": 659.85,
+            "z": 2028.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#13",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_urb_tree_2",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 634.35,
+            "z": 2059.35
+          },
+          {
+            "x": 635.65,
+            "z": 2059.35
+          },
+          {
+            "x": 635.65,
+            "z": 2060.65
+          },
+          {
+            "x": 634.35,
+            "z": 2060.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#14",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_urb_tree_3",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 715.35,
+            "z": 2191.35
+          },
+          {
+            "x": 716.65,
+            "z": 2191.35
+          },
+          {
+            "x": 716.65,
+            "z": 2192.65
+          },
+          {
+            "x": 715.35,
+            "z": 2192.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#15",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_planter_1",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 663.85,
+            "z": 2078.35
+          },
+          {
+            "x": 665.15,
+            "z": 2078.35
+          },
+          {
+            "x": 665.15,
+            "z": 2079.65
+          },
+          {
+            "x": 663.85,
+            "z": 2079.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    },
+    {
+      "id": "utp-access-furniture#16",
+      "source": "utp-access-furniture",
+      "kind": "structure",
+      "elementId": "utp_planter_2",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 671.35,
+            "z": 2083.35
+          },
+          {
+            "x": 672.65,
+            "z": 2083.35
+          },
+          {
+            "x": 672.65,
+            "z": 2084.65
+          },
+          {
+            "x": 671.35,
+            "z": 2084.65
+          }
+        ]
+      },
+      "yMin": 36,
+      "yMax": 39.5
+    }
+  ],
+  "walkableSurfaces": [
+    {
+      "polygon": [
+        {
+          "x": 716,
+          "z": 2101.9
+        },
+        {
+          "x": 730.4,
+          "z": 2116.5
+        },
+        {
+          "x": 744.8,
+          "z": 2101.9
+        },
+        {
+          "x": 730.4,
+          "z": 2087.3
+        }
+      ],
+      "yMin": 38.52
+    }
+  ]
+}

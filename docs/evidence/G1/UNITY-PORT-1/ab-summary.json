@@ -1,0 +1,58 @@
+{
+  "capturedAt": "2026-11-13T15:31:13.695Z",
+  "rounds": 3,
+  "runSeconds": 30,
+  "summary": {
+    "antes": {
+      "roundMedianFrameMs": [
+        1.8,
+        1.7,
+        2.1
+      ],
+      "roundP95FrameMs": [
+        3,
+        2.8,
+        41.8
+      ],
+      "medianFrameMs": 1.8,
+      "p95FrameMs": 3,
+      "drawCalls": 88,
+      "triangles": 5762604,
+      "transferredMB": 38.69
+    },
+    "despues": {
+      "roundMedianFrameMs": [
+        4.4,
+        5.6,
+        4.5
+      ],
+      "roundP95FrameMs": [
+        7.4,
+        9.9,
+        7.4
+      ],
+      "medianFrameMs": 4.5,
+      "p95FrameMs": 7.4,
+      "drawCalls": 922,
+      "triangles": 7832852,
+      "transferredMB": 44.82
+    },
+    "despues-calidad-baja": {
+      "roundMedianFrameMs": [
+        2.6,
+        1.9,
+        2.5
+      ],
+      "roundP95FrameMs": [
+        38.5,
+        5.3,
+        43.2
+      ],
+      "medianFrameMs": 2.5,
+      "p95FrameMs": 38.5,
+      "drawCalls": 96,
+      "triangles": 5786392,
+      "transferredMB": 43.19
+    }
+  }
+}

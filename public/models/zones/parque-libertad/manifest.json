@@ -1,0 +1,492 @@
+{
+  "schemaVersion": "1.0",
+  "zoneId": "parque-libertad",
+  "label": "Parque de la Libertad, Iglesia La Valvanera y entorno (Pereira 2050)",
+  "coordinateContract": {
+    "units": "m",
+    "upAxis": "+Y",
+    "frontAxis": "+Z",
+    "landmarksPivot": "centered X/Z at 0.000 m, min.y = 0.000 m (for loadBundledBuildingModel + swapFootprintAxes=true)",
+    "environmentPivot": "fixed world anchor (anchor.x, 0, anchor.z); Y calibrated to flattenPlazas plateau (-0.7179 m)",
+    "materialConvention": "Kind_RRGGBB (compatible with src/scene/materials/surfaceMaterials.ts)",
+    "gltfExtensionsRequired": []
+  },
+  "totalTriangles": 5152,
+  "sharedMaterialsUsed": [
+    "Bark_7b634b",
+    "Bronze_8c6b3f",
+    "Cobble_9a948a",
+    "Concrete_b5b0a6",
+    "Concrete_d8d4cc",
+    "Concrete_e4dfd5",
+    "Curb_b8b2a8",
+    "Emissive_fff2d6",
+    "Flower_c96a5b",
+    "Frond_2d6a4f",
+    "GlassRail_9db3ba",
+    "GlassStained_5886a8",
+    "Grass_4e7538",
+    "Marking_e8b41c",
+    "Metal_3b4249",
+    "Paint_1b5ca8",
+    "Paint_c82828",
+    "Paving_b8aea0",
+    "Paving_c47b63",
+    "Plaster_efeae0",
+    "Plaster_f4f0e6",
+    "RoofTile_a84c34",
+    "Roof_6e7278",
+    "Sidewalk_cfc9be",
+    "Stone_8b857b",
+    "Stone_c6bfb2",
+    "Wood_8b5e3c"
+  ],
+  "landmarks": [
+    {
+      "id": "iglesia-la-valvanera",
+      "displayName": "Iglesia Nuestra Señora de la Valvanera",
+      "buildingId": "bld_osm_w1571643720",
+      "glbPath": "models/zones/parque-libertad/iglesia-la-valvanera.glb",
+      "blendPath": "art/zones/parque-libertad/blend/iglesia-la-valvanera.blend",
+      "landmarkModelSpec": {
+        "referenceWidth": 15.56,
+        "referenceDepth": 55.91,
+        "referenceHeight": 9.0,
+        "rotationDeg": -6.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "dimensionsGltf": {
+        "width": 10.501,
+        "height": 27.525,
+        "depth": 55.4
+      },
+      "triangleCount": 1200,
+      "vertexCount": 832,
+      "sha256": "ab6cb3711ccc2cf044b90508bd55c5066fc87eb774f8b01aa5ef71db8b26a21a",
+      "sizeBytes": 91488,
+      "nodes": [
+        "IglesiaLaValvanera"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_8b857b",
+        "Stone_c6bfb2",
+        "Plaster_f4f0e6",
+        "RoofTile_a84c34",
+        "Concrete_e4dfd5",
+        "Metal_3b4249",
+        "GlassStained_5886a8",
+        "Plaster_efeae0",
+        "Concrete_d8d4cc",
+        "Wood_8b5e3c",
+        "Bronze_8c6b3f"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "estacion-libertad",
+      "displayName": "Estación Megabús Libertad CL 13-K8",
+      "buildingId": "bld_osm_r7736584",
+      "glbPath": "models/zones/parque-libertad/estacion-libertad.glb",
+      "blendPath": "art/zones/parque-libertad/blend/estacion-libertad.blend",
+      "landmarkModelSpec": {
+        "referenceWidth": 8.64,
+        "referenceDepth": 26.44,
+        "referenceHeight": 12.0,
+        "rotationDeg": -6.7,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "dimensionsGltf": {
+        "width": 6.48,
+        "height": 4.44,
+        "depth": 25.8
+      },
+      "triangleCount": 336,
+      "vertexCount": 224,
+      "sha256": "66f4c6a351d1e0c09e63e3999a6c31245217d8aae4ebfd9d97a64a355e357ef9",
+      "sizeBytes": 31096,
+      "nodes": [
+        "EstacionLibertad"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_b5b0a6",
+        "Sidewalk_cfc9be",
+        "Marking_e8b41c",
+        "Concrete_d8d4cc",
+        "Metal_3b4249",
+        "GlassRail_9db3ba",
+        "Roof_6e7278",
+        "Paint_1b5ca8",
+        "Emissive_fff2d6"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ],
+  "environmentAssets": [
+    {
+      "id": "parque-la-libertad",
+      "displayName": "Parque de la Libertad y Monumento al Estudiante",
+      "areaId": "area_osm_r6038746",
+      "glbPath": "models/zones/parque-libertad/parque-la-libertad.glb",
+      "blendPath": "art/zones/parque-libertad/blend/parque-la-libertad.blend",
+      "anchor": {
+        "x": 552.61,
+        "y": 0.0,
+        "z": 66.38
+      },
+      "plateauWy": -0.7179,
+      "dimensionsGltf": {
+        "width": 84.411,
+        "height": 12.306,
+        "depth": 92.208
+      },
+      "triangleCount": 3616,
+      "vertexCount": 2456,
+      "sha256": "92be849c05312e25f5ca50def659d8af509e62b05b752db471a0dbdba104bc65",
+      "sizeBytes": 239900,
+      "nodes": [
+        "ParqueLaLibertad"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Sidewalk_cfc9be",
+        "Curb_b8b2a8",
+        "Paving_b8aea0",
+        "Concrete_d8d4cc",
+        "Grass_4e7538",
+        "Flower_c96a5b",
+        "Cobble_9a948a",
+        "Paving_c47b63",
+        "Stone_c6bfb2",
+        "Concrete_e4dfd5",
+        "Stone_8b857b",
+        "Paint_1b5ca8",
+        "Paint_c82828",
+        "Plaster_f4f0e6",
+        "Wood_8b5e3c",
+        "Marking_e8b41c",
+        "Bronze_8c6b3f",
+        "Bark_7b634b",
+        "Frond_2d6a4f"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ],
+  "reusedUrbanElements": [
+    {
+      "id": "libertad-guayacan-nw1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 536.408,
+        "z": 46.733
+      },
+      "rotationDeg": 22.0,
+      "scale": 1.05,
+      "worldY": -0.278
+    },
+    {
+      "id": "libertad-urbano-nw2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 529.403,
+        "z": 50.398
+      },
+      "rotationDeg": 115.0,
+      "scale": 1.3,
+      "worldY": -0.278
+    },
+    {
+      "id": "libertad-guayacan-ne1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 570.149,
+        "z": 50.924
+      },
+      "rotationDeg": 48.0,
+      "scale": 1.05,
+      "worldY": -0.278
+    },
+    {
+      "id": "libertad-urbano-ne2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 575.052,
+        "z": 56.067
+      },
+      "rotationDeg": 200.0,
+      "scale": 1.25,
+      "worldY": -0.278
+    },
+    {
+      "id": "libertad-guayacan-sw1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 531.971,
+        "z": 82.459
+      },
+      "rotationDeg": 80.0,
+      "scale": 1.05,
+      "worldY": -0.278
+    },
+    {
+      "id": "libertad-urbano-sw2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 526.137,
+        "z": 76.696
+      },
+      "rotationDeg": 160.0,
+      "scale": 1.3,
+      "worldY": -0.278
+    },
+    {
+      "id": "libertad-guayacan-se1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 565.712,
+        "z": 86.649
+      },
+      "rotationDeg": 140.0,
+      "scale": 1.05,
+      "worldY": -0.278
+    },
+    {
+      "id": "libertad-urbano-se2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 571.786,
+        "z": 82.365
+      },
+      "rotationDeg": 290.0,
+      "scale": 1.25,
+      "worldY": -0.278
+    },
+    {
+      "id": "libertad-lamp-n1",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 549.737,
+        "z": 40.831
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-lamp-n2",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 561.646,
+        "z": 42.31
+      },
+      "rotationDeg": 180.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-lamp-s1",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 543.574,
+        "z": 90.45
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-lamp-s2",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 555.483,
+        "z": 91.929
+      },
+      "rotationDeg": 180.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-lamp-w1",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 525.415,
+        "z": 58.165
+      },
+      "rotationDeg": -90.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-lamp-w2",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 524.232,
+        "z": 67.692
+      },
+      "rotationDeg": -90.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-lamp-e1",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 580.492,
+        "z": 65.006
+      },
+      "rotationDeg": 90.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-lamp-e2",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-residencial-brazo.glb",
+      "worldPosition": {
+        "x": 579.309,
+        "z": 74.533
+      },
+      "rotationDeg": 90.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-lamp-c1",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 542.492,
+        "z": 54.543
+      },
+      "rotationDeg": -45.0,
+      "scale": 0.9,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-lamp-c2",
+      "role": "park_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 562.728,
+        "z": 78.217
+      },
+      "rotationDeg": 135.0,
+      "scale": 0.9,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-reciclaje-n",
+      "role": "recycling_station",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "worldPosition": {
+        "x": 563.268,
+        "z": 38.985
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-reciclaje-s",
+      "role": "recycling_station",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "worldPosition": {
+        "x": 541.952,
+        "z": 93.775
+      },
+      "rotationDeg": 173.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-jardinera-mon-w",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 548.625,
+        "z": 45.731
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-jardinera-mon-e",
+      "role": "planter",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 558.548,
+        "z": 46.964
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-semaforo-nw",
+      "role": "pedestrian_signal",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "worldPosition": {
+        "x": 524.737,
+        "z": 31.176
+      },
+      "rotationDeg": -7.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-semaforo-sw",
+      "role": "pedestrian_signal",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "worldPosition": {
+        "x": 516.971,
+        "z": 93.696
+      },
+      "rotationDeg": 173.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    },
+    {
+      "id": "libertad-hidrante-1",
+      "role": "hydrant",
+      "glbPath": "models/urban-elements/hidrante-urbano.glb",
+      "worldPosition": {
+        "x": 521.344,
+        "z": 54.435
+      },
+      "rotationDeg": 0.0,
+      "scale": 1.0,
+      "worldY": -0.638
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Pereira 2050 — Street Visual Kit Three.js r160 Demo</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #8cb2d8; }
+    canvas { display: block; width: 100%; height: 100%; }
+    #hud {
+      position: fixed; top: 12px; left: 12px;
+      background: rgba(18, 24, 32, 0.82); color: #eef2f6;
+      font: 12px/1.45 system-ui, -apple-system, sans-serif;
+      padding: 8px 12px; border-radius: 8px; pointer-events: none;
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/three/build/three.module.js",
+        "three/addons/": "/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="hud">Pereira 2050 · Street Visual Kit (Three.js r160 WebGL)</div>
+  <script type="module">
+    import * as THREE from "three";
+    import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+    const errors = [];
+    window.addEventListener("error", (e) => errors.push(String(e.message || e.error)));
+    window.addEventListener("unhandledrejection", (e) => errors.push(String(e.reason)));
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.05;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    document.body.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color("#a8c4df");
+    scene.fog = new THREE.Fog("#a8c4df", 55, 160);
+
+    const camera = new THREE.PerspectiveCamera(38, window.innerWidth / window.innerHeight, 0.2, 300);
+    camera.position.set(-16.5, 7.6, 15.8);
+    camera.lookAt(1.0, 0.2, -1.2);
+
+    // Lighting matched to src/scene/rendering/SunLight.tsx
+    const hemi = new THREE.HemisphereLight("#cfe4fa", "#596350", 0.95);
+    scene.add(hemi);
+
+    const sunDir = new THREE.Vector3(0.7, 0.64, -0.32).normalize();
+    const sun = new THREE.DirectionalLight("#fff1d6", 2.6);
+    sun.position.copy(sunDir).multiplyScalar(60);
+    sun.castShadow = true;
+    sun.shadow.mapSize.set(2048, 2048);
+    sun.shadow.camera.left = -28;
+    sun.shadow.camera.right = 28;
+    sun.shadow.camera.top = 28;
+    sun.shadow.camera.bottom = -28;
+    sun.shadow.camera.near = 10;
+    sun.shadow.camera.far = 140;
+    sun.shadow.bias = -0.0004;
+    sun.shadow.normalBias = 0.04;
+    scene.add(sun);
+
+    const texLoader = new THREE.TextureLoader();
+    let loadedTextures = 0;
+
+    function loadTex(url, srgb, rx, ry) {
+      return new Promise((resolve, reject) => {
+        texLoader.load(
+          url,
+          (t) => {
+            loadedTextures += 1;
+            t.wrapS = THREE.RepeatWrapping;
+            t.wrapT = THREE.RepeatWrapping;
+            t.anisotropy = 8;
+            t.repeat.set(rx, ry);
+            if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+            resolve(t);
+          },
+          undefined,
+          (err) => reject(new Error(`Texture failed: ${url} (${err})`))
+        );
+      });
+    }
+
+    async function makePbrMaterial(setId, wM, dM, tileSizeM, normalScale = 0.85) {
+      const rx = wM / tileSizeM;
+      const ry = dM / tileSizeM;
+      const base = `/public/textures/street-kit/${setId}`;
+      const [diff, normal, arm] = await Promise.all([
+        loadTex(`${base}/diff.jpg`, true, rx, ry),
+        loadTex(`${base}/normal.jpg`, false, rx, ry),
+        loadTex(`${base}/arm.jpg`, false, rx, ry),
+      ]);
+      return new THREE.MeshStandardMaterial({
+        name: setId,
+        map: diff,
+        normalMap: normal,
+        normalScale: new THREE.Vector2(normalScale, normalScale),
+        aoMap: arm,
+        aoMapIntensity: 0.6,
+        roughnessMap: arm,
+        metalnessMap: arm,
+        roughness: 1.0,
+        metalness: 1.0,
+      });
+    }
+
+    function makeDecalTex(url, rx, ry) {
+      return new Promise((resolve, reject) => {
+        texLoader.load(
+          url,
+          (t) => {
+            t.wrapS = THREE.RepeatWrapping;
+            t.wrapT = THREE.RepeatWrapping;
+            t.anisotropy = 8;
+            t.repeat.set(rx, ry);
+            t.colorSpace = THREE.SRGBColorSpace;
+            resolve(t);
+          },
+          undefined,
+          (err) => reject(new Error(`Decal failed: ${url} (${err})`))
+        );
+      });
+    }
+
+    function addPlane(w, d, mat, x, y, z) {
+      const geo = new THREE.PlaneGeometry(w, d);
+      geo.rotateX(-Math.PI / 2);
+      const mesh = new THREE.Mesh(geo, mat);
+      mesh.position.set(x, y, z);
+      mesh.receiveShadow = true;
+      scene.add(mesh);
+      return mesh;
+    }
+
+    function addSlab(w, h, d, mat, x, z) {
+      const geo = new THREE.BoxGeometry(w, h, d);
+      // Planar world UVs in metres on top face
+      const pos = geo.attributes.position;
+      const nrm = geo.attributes.normal;
+      const uv = geo.attributes.uv;
+      for (let i = 0; i < pos.count; i++) {
+        const ny = Math.abs(nrm.getY(i));
+        if (ny > 0.5) {
+          uv.setXY(i, (pos.getX(i) + w / 2) / 2.4, (pos.getZ(i) + d / 2) / 2.4);
+        }
+      }
+      const mesh = new THREE.Mesh(geo, mat);
+      mesh.position.set(x, h / 2, z);
+      mesh.castShadow = true;
+      mesh.receiveShadow = true;
+      scene.add(mesh);
+      return mesh;
+    }
+
+    async function run() {
+      const [texManifest, catalog] = await Promise.all([
+        fetch("/public/textures/street-kit/textures-manifest.json").then((r) => r.json()),
+        fetch("/public/models/street-kit/catalog.json").then((r) => r.json()),
+      ]);
+
+      const [mUrban, mAged, mRes, mSidewalk, mCurbDemo] = await Promise.all([
+        makePbrMaterial("pereira_asphalt_urban", 48, 10.5, 6.0),
+        makePbrMaterial("pereira_asphalt_aged", 16, 10.5, 8.0),
+        makePbrMaterial("pereira_pavement_residential", 14, 18, 6.0),
+        makePbrMaterial("pereira_sidewalk_concrete", 2.4, 2.4, 2.4),
+        makePbrMaterial("pereira_curb_gutter", 2.0, 2.0, 2.0),
+      ]);
+      // Sidewalk mesh uses per-vertex metre UVs / 2.4, so keep repeat=1 on shared mSidewalk
+      mSidewalk.map.repeat.set(1, 1);
+      mSidewalk.normalMap.repeat.set(1, 1);
+      mSidewalk.aoMap.repeat.set(1, 1);
+
+      const [tDblYel, tDashW] = await Promise.all([
+        makeDecalTex("/public/textures/street-kit/decals/decal_linea_doble_amarilla.png", 1, 5),
+        makeDecalTex("/public/textures/street-kit/decals/decal_linea_carril_blanca_discontinua.png", 1, 2.5),
+      ]);
+
+      // Base park terrain
+      addPlane(140, 120, new THREE.MeshStandardMaterial({ color: "#4d6b38", roughness: 0.92 }), 0, -0.02, 0);
+
+      // Carriageways: West/East urban asphalt + central aged crossing apron + North residential street
+      addPlane(18, 10.5, mUrban, -17, 0.0, 0.0);
+      addPlane(16, 10.5, mAged, 0, 0.001, 0.0);
+      addPlane(18, 10.5, mUrban, 17, 0.0, 0.0);
+      addPlane(14, 18.0, mRes, 0, -0.002, -14.25);
+
+      // Raised 0.15 m concrete tile sidewalks (cleanly clear ramp footprints so slopes & tactile pads remain crisp)
+      addSlab(18.0, 0.15, 3.0, mSidewalk, -16.5, -6.75);
+      addSlab(18.0, 0.15, 3.0, mSidewalk, 16.5, -6.75);
+      addSlab(18.0, 0.15, 3.0, mSidewalk, -16.5, 6.75);
+      addSlab(10.0, 0.15, 3.0, mSidewalk, -0.3, 6.75);
+      addSlab(2.7, 0.15, 3.0, mSidewalk, 11.65, 6.75);
+      addSlab(16.0, 0.15, 3.0, mSidewalk, 18.3, 6.75);
+
+      // Display plinth using pereira_curb_gutter texture set so all 5 PBR sets are rendered live
+      addSlab(2.0, 0.15, 0.8, mCurbDemo, 14.0, 5.65);
+
+      // Decal line strips at y = 0.008 m with polygonOffset
+      const lineMatY = new THREE.MeshStandardMaterial({
+        map: tDblYel, transparent: true, roughness: 0.72, depthWrite: false,
+        polygonOffset: true, polygonOffsetFactor: -3,
+      });
+      const lineMatW = new THREE.MeshStandardMaterial({
+        map: tDashW, transparent: true, roughness: 0.72, depthWrite: false,
+        polygonOffset: true, polygonOffsetFactor: -3,
+      });
+      const dblGeo = new THREE.PlaneGeometry(0.48, 16);
+      dblGeo.rotateX(-Math.PI / 2);
+      dblGeo.rotateY(Math.PI / 2);
+      const dblW = new THREE.Mesh(dblGeo, lineMatY);
+      dblW.position.set(-16, 0.008, -1.75);
+      scene.add(dblW);
+
+      const dashGeo = new THREE.PlaneGeometry(0.24, 16);
+      dashGeo.rotateX(-Math.PI / 2);
+      dashGeo.rotateY(Math.PI / 2);
+      const dashW = new THREE.Mesh(dashGeo, lineMatW);
+      dashW.position.set(-16, 0.008, 1.75);
+      scene.add(dashW);
+
+      // Load all 12 modular GLBs via GLTFLoader
+      const gltfLoader = new GLTFLoader();
+      const templates = new Map();
+      await Promise.all(
+        catalog.elements.map(async (el) => {
+          const gltf = await gltfLoader.loadAsync(`/public/${el.glbPath}`);
+          gltf.scene.traverse((c) => {
+            if (c.isMesh) {
+              c.castShadow = true;
+              c.receiveShadow = true;
+            }
+          });
+          templates.set(el.id, gltf.scene);
+        })
+      );
+
+      function spawn(id, x, y, z, rotYDeg = 0) {
+        const tpl = templates.get(id);
+        if (!tpl) throw new Error(`Missing template ${id}`);
+        const obj = tpl.clone(true);
+        obj.position.set(x, y, z);
+        obj.rotation.y = THREE.MathUtils.degToRad(rotYDeg);
+        scene.add(obj);
+        return obj;
+      }
+
+      // Place all 12 modular assets across the Circunvalar intersection
+      for (const cx of [-21, -19, -17, -15, -13, -11, 13, 15, 17]) {
+        spawn("bordillo-recto-2m", cx, 0, 5.25, 180);
+      }
+      for (const cx of [-9, 9, 11]) {
+        spawn("bordillo-recto-amarillo-2m", cx, 0, 5.25, 180);
+      }
+      for (const cx of [-21, -19, -17, -15, -13, 13, 15]) {
+        spawn("bordillo-recto-2m", cx, 0, -5.25, 0);
+      }
+      spawn("bordillo-recto-amarillo-2m", -9, 0, -5.25, 0);
+      spawn("bordillo-curvo-r4-45deg", -7.5, 0, -5.25, 0);
+      spawn("bordillo-curvo-r4-45deg", -4.6716, 0, -6.4216, 45);
+      spawn("bordillo-curvo-r4-45deg", 3.5, 0, -9.25, -90);
+      spawn("bordillo-curvo-r4-45deg", 4.6716, 0, -6.4216, -45);
+      spawn("bordillo-transicion-rebaje-1m", 18.5, 0, 5.25, 180);
+
+      spawn("rampa-peatonal-cruce", -6.4, 0, 5.25, 180);
+      spawn("rampa-peatonal-esquina", 9.0, 0, 6.55, 0);
+
+      for (const cz of [-3.5, 0.0, 3.5]) {
+        spawn("paso-cebra-modulo-3m", -6.4, 0.004, cz, 90);
+      }
+      for (const cz of [0.0, 3.5]) {
+        spawn("linea-pare-modulo-3m", -9.6, 0.004, cz, 90);
+      }
+      spawn("flecha-carril-recta", -15.0, 0.004, 3.5, 90);
+      spawn("flecha-carril-giro", 12.0, 0.004, -3.5, -90);
+
+      spawn("tapa-alcantarilla-circular", -2.5, 0.002, 1.2, 20);
+      spawn("sumidero-rejilla-cuneta", -11.5, 0.002, 5.01, 180);
+      spawn("sumidero-rejilla-cuneta", -11.5, 0.002, -5.01, 0);
+
+      renderer.render(scene, camera);
+      const info = renderer.info;
+      document.getElementById("hud").textContent =
+        `Pereira 2050 · Street Visual Kit (Three.js r${THREE.REVISION}) · ` +
+        `GLBs: ${templates.size}/12 · PBR Maps: ${loadedTextures}/15 · ` +
+        `Tris: ${info.render.triangles} · DrawCalls: ${info.render.calls}`;
+
+      window.__STREET_KIT_DEMO_READY = {
+        threeRevision: THREE.REVISION,
+        loadedGlbs: templates.size,
+        loadedTextures,
+        pbrSetsExpected: texManifest.pbrSets.length,
+        triangles: info.render.triangles,
+        drawCalls: info.render.calls,
+        errors,
+      };
+    }
+
+    run().catch((err) => {
+      errors.push(String(err));
+      window.__STREET_KIT_DEMO_READY = {
+        loadedGlbs: 0,
+        loadedTextures,
+        errors,
+      };
+    });
+  </script>
+</body>
+</html>

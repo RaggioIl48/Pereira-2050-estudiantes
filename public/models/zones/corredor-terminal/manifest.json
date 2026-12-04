@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0",
+  "zone": "corredor-terminal",
+  "assets": [
+    {
+      "id": "terminal-pereira",
+      "glbPath": "models/zones/corredor-terminal/terminal-pereira.glb",
+      "kind": "landmark",
+      "buildingId": "bld_osm_w458348885",
+      "dimensionsGltf": {
+        "width": 116.887,
+        "height": 14.696,
+        "depth": 131.865
+      },
+      "triangleCount": 2090,
+      "vertexCount": 4170,
+      "sha256": "750b39af43abba676d7c327b61171307460ed15f71ac20e178d261aa005048c0",
+      "sizeBytes": 154572,
+      "nodes": [
+        "TerminalTransportesPereira"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Paint_eceeec",
+        "Concrete_9a958a",
+        "Paint_dde0df",
+        "Metal_9ea3a6",
+        "Plaster_ebe7dc",
+        "Paint_2f8a4c",
+        "Glass_4d6f80",
+        "Glass_1b2744",
+        "Paint_37a89c"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "terminal-apron",
+      "glbPath": "models/zones/corredor-terminal/terminal-apron.glb",
+      "kind": "anchored",
+      "anchor": {
+        "x": 150,
+        "y": 0,
+        "z": 1390
+      },
+      "dimensionsGltf": {
+        "width": 150.686,
+        "height": 27.36,
+        "depth": 216.089
+      },
+      "triangleCount": 4155,
+      "vertexCount": 8291,
+      "sha256": "8d6dc19a3e39439154e6f0ea92808cde0053bc9f5df6ff045c6c5deec01e46b0",
+      "sizeBytes": 298560,
+      "nodes": [
+        "TerminalApron"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_77746d",
+        "Concrete_c9c4b8",
+        "Curb_9d998f",
+        "Metal_3b4249",
+        "Metal_9ea3a6",
+        "Paint_2f8a4c",
+        "Marking_ecebe4",
+        "Plaster_ebe7dc",
+        "Paint_1f64b4",
+        "Concrete_9a958a"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ]
+}

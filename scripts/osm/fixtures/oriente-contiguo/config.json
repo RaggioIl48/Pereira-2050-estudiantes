@@ -1,0 +1,10 @@
+{
+  "id": "oriente-contiguo",
+  "seed": 2050,
+  "west": -75.670,
+  "east": -75.666,
+  "south": 4.809,
+  "north": 4.814,
+  "extract": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-75.6705,4.8085,-75.6655,4.8145",
+  "date": "2026-11-22"
+}

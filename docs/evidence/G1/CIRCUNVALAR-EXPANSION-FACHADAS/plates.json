@@ -1,0 +1,32 @@
+[
+  {
+    "out": "comp-01-parque-la-rebeca-entorno.png",
+    "title": "01 · Parque La Rebeca · Fuente, Prados con Pasos Peatonales, Bancas y Dosel",
+    "subtitle": "Espejo de agua octogonal bajo, plato ancho, figura de La Rebeca, borde este rebajado y copas verdes sobre Carrera 13",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-02-parque-la-rebeca-wikimedia.jpg",
+    "realCredit": "Wikimedia Commons (2018)",
+    "sim": "01-parque-la-rebeca-fuente-entorno.png",
+    "beforeLabel": "Base 1213dca",
+    "afterLabel": "Expansión Circunvalar"
+  },
+  {
+    "out": "comp-02-manzanas-superiores-torres.png",
+    "title": "02 · Manzanas Superiores Calle 4–Calle 5 · Torres 8 Pisos y Bloques de Conexión",
+    "subtitle": "Nivel B FacadeSpec: w806206853, w806206850, w806206851 (24 m), w1576372350 y w806206949 en conexión hacia Arboleda",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-03-smpereira-parques.jpg",
+    "realCredit": "Sociedad de Mejoras de Pereira (Jun 2023)",
+    "sim": "03-manzana-superior-torres-8p.png",
+    "beforeLabel": "Base 1213dca",
+    "afterLabel": "Expansión Circunvalar"
+  },
+  {
+    "out": "comp-03-comfamiliar-entorno-sur.png",
+    "title": "03 · Entorno Clínica Comfamiliar · Costado Sur y Conexión Circunvalar",
+    "subtitle": "Nivel B FacadeSpec: w1151968204 (ladrillo y acento institucional azul) y w1151968206 junto a Clínica Comfamiliar",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-04-clinica-comfamiliar-circunvalar.png",
+    "realCredit": "Comfamiliar Risaralda (Ago 2025)",
+    "sim": "05-comfamiliar-entorno-sur-circunvalar.png",
+    "beforeLabel": "Base 1213dca",
+    "afterLabel": "Expansión Circunvalar"
+  }
+]

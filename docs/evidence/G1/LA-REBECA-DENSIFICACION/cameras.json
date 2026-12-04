@@ -1,0 +1,44 @@
+[
+  {
+    "id": "01-parque-la-rebeca-interior-peaton",
+    "name": "01-parque-la-rebeca-interior-peaton",
+    "position": [1514.5, 47.4, 695.5],
+    "target": [1545.0, 47.2, 670.0],
+    "fov": 56
+  },
+  {
+    "id": "02-circunvalar-hacia-rebeca-auto",
+    "name": "02-circunvalar-hacia-rebeca-auto",
+    "position": [1488.0, 49.5, 765.0],
+    "target": [1536.0, 48.0, 704.0],
+    "fov": 54
+  },
+  {
+    "id": "03-circunvalar-este-rebeca-mall-auto",
+    "name": "03-circunvalar-este-rebeca-mall-auto",
+    "position": [1562.0, 50.0, 682.0],
+    "target": [1675.0, 47.5, 684.0],
+    "fov": 54
+  },
+  {
+    "id": "04-comfamiliar-entorno-circunvalar-auto",
+    "name": "04-comfamiliar-entorno-circunvalar-auto",
+    "position": [1478.0, 47.8, 798.0],
+    "target": [1532.0, 44.0, 872.0],
+    "fov": 54
+  },
+  {
+    "id": "05-corredor-arboleda-calle4-comfamiliar-auto",
+    "name": "05-corredor-arboleda-calle4-comfamiliar-auto",
+    "position": [1348.0, 47.4, 874.0],
+    "target": [1450.0, 46.0, 818.0],
+    "fov": 54
+  },
+  {
+    "id": "06-corredor-la-rebeca-comfamiliar-aerea",
+    "name": "06-corredor-la-rebeca-comfamiliar-aerea",
+    "position": [1305.0, 195.0, 1020.0],
+    "target": [1545.0, 42.0, 735.0],
+    "fov": 50
+  }
+]

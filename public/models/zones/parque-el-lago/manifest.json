@@ -1,0 +1,384 @@
+{
+  "schemaVersion": "1.0",
+  "zoneId": "parque-el-lago",
+  "label": "Parque El Lago Uribe Uribe (Pereira 2050)",
+  "authoringEnvironment": {
+    "tool": "Blender 5.2.2 LTS",
+    "mode": "headless bpy pipeline"
+  },
+  "coordinateContract": {
+    "units": "m",
+    "upAxis": "+Y",
+    "frontAxis": "+Z",
+    "parkPivot": "fixed world anchor (anchor.x, groundAt(anchor), anchor.z); y = 0 is the plaza level",
+    "landmarksPivot": "centered X/Z at 0.000 m, min.y = 0.000 m (for loadBundledBuildingModel)",
+    "materialConvention": "Kind_RRGGBB (src/scene/materials/surfaceMaterials.ts)",
+    "gltfExtensionsRequired": []
+  },
+  "design": {
+    "_note": "Design constants shared by the Blender builders (art/zones/parque-el-lago) and src/domain/world/parqueElLago.ts. 'traced' values come from OpenStreetMap geometry; 'estimated' values come from the reference photographs.",
+    "anchor": {
+      "x": -469.55,
+      "z": -50.9,
+      "basis": "traced: centre of the OSM water basin (relation 7423841)"
+    },
+    "lake": {
+      "radiusM": 23.7,
+      "copingWidthM": 0.55,
+      "copingHeightM": 0.4,
+      "basinFloorM": -0.1,
+      "waterSurfaceM": 0.03,
+      "stumpTopM": 0.31,
+      "hedgeRadiusM": 24.95,
+      "hedgeWidthM": 0.75,
+      "hedgeHeightM": 0.62,
+      "promenadeOuterRadiusM": 31.2,
+      "basis": "radius traced; coping (0.4 m over the plaza, lower than the 0.62 m hedge) and jet stumps (tops below the coping) estimated from photographs 1 and 2. The shared terrain mesh cannot be cut and is flat under the basin, so the water sheet sits 3 cm over it (1 cm under the paving) with a polygon offset instead of at its real, lower level: an approximation, not a survey"
+    },
+    "causeway": {
+      "angleDeg": 5.6,
+      "widthM": 2.9,
+      "basis": "traced: edges of the basin run 5.4 to 5.7 degrees from the +x axis"
+    },
+    "hub": {
+      "radiusM": 5.9,
+      "fountainRadiusM": 2.3,
+      "fountainRimHeightM": 0.46,
+      "basis": "traced hub arcs; fountain estimated"
+    },
+    "nozzleRings": [
+      {
+        "radiusM": 12.4,
+        "count": 10,
+        "phaseDeg": 18,
+        "jetHeightM": 1.7
+      },
+      {
+        "radiusM": 18.6,
+        "count": 14,
+        "phaseDeg": 9,
+        "jetHeightM": 1.2
+      }
+    ],
+    "slab": {
+      "thicknessM": 0.16,
+      "topM": 0.04,
+      "curbHeightM": 0.14,
+      "lawnHeightM": 0.12
+    }
+  },
+  "sharedMaterialsAvailable": [
+    "Stone_b3a998",
+    "Stone_a79f8e",
+    "Concrete_c2bdb2",
+    "Curb_9d998f",
+    "Grass_5e8d3a",
+    "Leaf_93b43c",
+    "Paint_9ca67c",
+    "Paint_9ba35a",
+    "GlassRail_cfe0e6",
+    "GlassRail_dfeff2",
+    "Stone_d6c593",
+    "Plaster_e2d6ac",
+    "Stone_8c8576",
+    "Stone_b79a66",
+    "Stone_c9bfa6",
+    "Roof_7b736a",
+    "Paint_ece6d6",
+    "Glass_263a4a",
+    "Glass_1f2c38",
+    "Metal_3b4249",
+    "Metal_9aa2aa",
+    "Concrete_d8d1c3",
+    "Concrete_8e8a82",
+    "Paint_f1efe9",
+    "Wood_9a6b45",
+    "Brick_8f4f3c",
+    "Paving_b8b0a2"
+  ],
+  "totalTriangles": 11517,
+  "assets": [
+    {
+      "id": "estacion-megabus-claret",
+      "glbPath": "models/zones/parque-el-lago/estacion-megabus-claret.glb",
+      "blendPath": "art/zones/parque-el-lago/blend/estacion-megabus-claret.blend",
+      "kind": "landmark",
+      "displayName": "Estación Megabús Claret",
+      "buildingId": "bld_osm_r7423881",
+      "worldPosition": {
+        "x": -464.21,
+        "z": -92.73
+      },
+      "heightEvidence": "estimated",
+      "landmarkModelSpec": {
+        "referenceWidth": 20.96,
+        "referenceDepth": 10.0,
+        "referenceHeight": 12,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "authoredHeightM": 3.9,
+      "dimensionsGltf": {
+        "width": 20.96,
+        "height": 3.85,
+        "depth": 10.0
+      },
+      "triangleCount": 408,
+      "vertexCount": 624,
+      "sha256": "c5a44d41b4037f25e8756f1b9f275f29a8da54c5d651f226a7cd839b05bb4310",
+      "sizeBytes": 29276,
+      "nodes": [
+        "EstacionMegabusClaret"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Paving_b8b0a2",
+        "Metal_9aa2aa",
+        "Metal_3b4249",
+        "GlassRail_cfe0e6"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "estacion-megabus-el-lago",
+      "glbPath": "models/zones/parque-el-lago/estacion-megabus-el-lago.glb",
+      "blendPath": "art/zones/parque-el-lago/blend/estacion-megabus-el-lago.blend",
+      "kind": "landmark",
+      "displayName": "Estación Megabús El Lago",
+      "buildingId": "bld_osm_r7423880",
+      "worldPosition": {
+        "x": -472.45,
+        "z": -9.695
+      },
+      "heightEvidence": "estimated",
+      "landmarkModelSpec": {
+        "referenceWidth": 20.96,
+        "referenceDepth": 6.85,
+        "referenceHeight": 12,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "authoredHeightM": 3.9,
+      "dimensionsGltf": {
+        "width": 20.96,
+        "height": 3.85,
+        "depth": 6.85
+      },
+      "triangleCount": 408,
+      "vertexCount": 624,
+      "sha256": "cef51f7aad0a7b259edf400bb2d45a6604778408654e7d59679b2ee113cce532",
+      "sizeBytes": 29308,
+      "nodes": [
+        "EstacionMegabusElLago"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Paving_b8b0a2",
+        "Metal_9aa2aa",
+        "Metal_3b4249",
+        "GlassRail_cfe0e6"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "iglesia-san-antonio-maria-claret",
+      "glbPath": "models/zones/parque-el-lago/iglesia-san-antonio-maria-claret.glb",
+      "blendPath": "art/zones/parque-el-lago/blend/iglesia-san-antonio-maria-claret.blend",
+      "kind": "landmark",
+      "displayName": "Iglesia San Antonio María Claret (El Claret)",
+      "buildingId": "bld_osm_w529769730",
+      "worldPosition": {
+        "x": -469.385,
+        "z": -133.465
+      },
+      "heightEvidence": "estimated",
+      "landmarkModelSpec": {
+        "referenceWidth": 25.65,
+        "referenceDepth": 55.43,
+        "referenceHeight": 3,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "authoredHeightM": 33.3,
+      "dimensionsGltf": {
+        "width": 25.65,
+        "height": 33.3,
+        "depth": 55.43
+      },
+      "triangleCount": 2266,
+      "vertexCount": 1696,
+      "sha256": "b35b5c26fde4ab996d1026ec37683d4ee9b5901a69a4e3d1dddb3ff5cbd144d3",
+      "sizeBytes": 150292,
+      "nodes": [
+        "IglesiaSanAntonioMariaClaret"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_8c8576",
+        "Stone_d6c593",
+        "Roof_7b736a",
+        "Stone_c9bfa6",
+        "Glass_263a4a",
+        "Metal_3b4249",
+        "Plaster_e2d6ac",
+        "Paint_ece6d6",
+        "Stone_b79a66"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "pabellon-cafe-lago",
+      "glbPath": "models/zones/parque-el-lago/pabellon-cafe-lago.glb",
+      "blendPath": "art/zones/parque-el-lago/blend/pabellon-cafe-lago.blend",
+      "kind": "landmark",
+      "displayName": "Pabellón de café junto al lago",
+      "buildingId": "bld_osm_w507620797",
+      "worldPosition": {
+        "x": -500.54,
+        "z": -56.17
+      },
+      "heightEvidence": "estimated",
+      "landmarkModelSpec": {
+        "referenceWidth": 10.22,
+        "referenceDepth": 15.64,
+        "referenceHeight": 9,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "authoredHeightM": 4.4,
+      "dimensionsGltf": {
+        "width": 10.22,
+        "height": 4.4,
+        "depth": 15.64
+      },
+      "triangleCount": 444,
+      "vertexCount": 296,
+      "sha256": "29a25a4e935e9f7c90e18247853932570384ba85f01d371b1a09d7cd85d54d9f",
+      "sizeBytes": 37248,
+      "nodes": [
+        "PabellonCafeLago"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_8e8a82",
+        "Paint_f1efe9",
+        "Brick_8f4f3c",
+        "GlassRail_cfe0e6",
+        "Metal_3b4249",
+        "Wood_9a6b45",
+        "Metal_9aa2aa"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "parque-el-lago",
+      "glbPath": "models/zones/parque-el-lago/parque-el-lago.glb",
+      "blendPath": "art/zones/parque-el-lago/blend/parque-el-lago.blend",
+      "kind": "anchored",
+      "anchor": {
+        "x": -469.55,
+        "y": 0.0,
+        "z": -50.9
+      },
+      "displayName": "Parque El Lago: plaza, lago, calzada, fuente, setos y prados",
+      "dimensionsGltf": {
+        "width": 101.47,
+        "height": 4.47,
+        "depth": 99.28
+      },
+      "triangleCount": 7055,
+      "vertexCount": 6162,
+      "sha256": "2127d6e35103d513cb1119a86e21aee230a39e6e946c77ed4b254f010d5c06fb",
+      "sizeBytes": 377836,
+      "nodes": [
+        "ParqueElLago"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_b3a998",
+        "Curb_9d998f",
+        "Paint_9ba35a",
+        "Paint_9ca67c",
+        "Stone_a79f8e",
+        "Concrete_c2bdb2",
+        "GlassRail_dfeff2",
+        "Leaf_93b43c",
+        "Grass_5e8d3a"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "unidad-administrativa-el-lago",
+      "glbPath": "models/zones/parque-el-lago/unidad-administrativa-el-lago.glb",
+      "blendPath": "art/zones/parque-el-lago/blend/unidad-administrativa-el-lago.blend",
+      "kind": "landmark",
+      "displayName": "Unidad Administrativa El Lago",
+      "buildingId": "bld_osm_w742298440",
+      "worldPosition": {
+        "x": -535.1,
+        "z": -52.915
+      },
+      "heightEvidence": "estimated",
+      "landmarkModelSpec": {
+        "referenceWidth": 24.84,
+        "referenceDepth": 12.23,
+        "referenceHeight": 9,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "authoredHeightM": 61.0,
+      "dimensionsGltf": {
+        "width": 24.84,
+        "height": 61.0,
+        "depth": 12.23
+      },
+      "triangleCount": 936,
+      "vertexCount": 608,
+      "sha256": "875f6b70e9733ef413f0f13f72c9d69bee9929a71870af0043e8fbd9ffac5e9b",
+      "sizeBytes": 68188,
+      "nodes": [
+        "UnidadAdministrativaElLago"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_8e8a82",
+        "Glass_1f2c38",
+        "Concrete_d8d1c3",
+        "Glass_263a4a"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ]
+}

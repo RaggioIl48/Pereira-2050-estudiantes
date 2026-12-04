@@ -1,0 +1,58 @@
+{
+  "label": "candidato-2",
+  "zone": "plaza-bolivar",
+  "query": "",
+  "capturedAt": "2026-11-21T15:13:01.472Z",
+  "server": "vite dev server (same protocol as tests/e2e/plaza-bolivar.spec.ts)",
+  "browser": "Chromium 130.0.6723.31",
+  "glArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu-rasterization",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync"
+  ],
+  "gpu": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "views": {
+    "07-plaza-oblicua-benchmark": {
+      "position": [
+        55,
+        95,
+        115
+      ],
+      "target": [
+        -8,
+        -2.5,
+        -5
+      ],
+      "fov": 45
+    }
+  },
+  "benchmark": {
+    "warmupSeconds": 10,
+    "runSeconds": 30,
+    "runs": [
+      {
+        "frames": 1190,
+        "medianFrameMs": 5.8,
+        "p95FrameMs": 12.4
+      }
+    ],
+    "summary": {
+      "medianFrameMs": 5.8,
+      "p95FrameMs": 12.4,
+      "drawCalls": 954,
+      "triangles": 8873412,
+      "programs": 30,
+      "geometries": 225,
+      "textures": 32
+    },
+    "transferredMB": 47.01
+  },
+  "pageErrors": []
+}

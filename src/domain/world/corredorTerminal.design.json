@@ -1,0 +1,36 @@
+{
+ "note": "Terminal apron layout. Positions are ESTIMATED from a 2023 aerial photograph; nothing here is surveyed.",
+ "anchor": { "x": 150, "z": 1390 },
+ "platforms": [
+  {
+   "id": "north",
+   "paving": { "near": 4.4, "far": 14, "s": [6, 80] },
+   "from": [96.7, 1356.2],
+   "to": [186, 1325.2],
+   "sidewalk": { "near": 0.2, "far": 4.2, "s": [4, 84] },
+   "canopy": { "near": 3.4, "far": 6.6, "s": [8, 78], "columnEvery": 7 },
+   "bays": { "offset": 10, "parked": "nose-in", "s": [13, 17.4, 21.8, 30.6, 35, 39.4, 48.2, 52.6, 57, 65.8, 70.2] }
+  },
+  {
+   "id": "south",
+   "paving": { "near": 2.6, "far": 13, "s": [0, 22] },
+   "from": [127.9, 1446.3],
+   "to": [105.8, 1447.8],
+   "sidewalk": { "near": 0.2, "far": 2.4, "s": [0, 22] },
+   "canopy": { "near": 0.2, "far": 3, "s": [0, 22], "columnEvery": 7 },
+   "bays": { "offset": 7.4, "parked": "nose-in", "s": [3, 7.4, 11.8, 16.2, 20.6] }
+  },
+  {
+   "id": "west",
+   "paving": { "near": 3.2, "far": 8.6, "s": [4, 86] },
+   "from": [105.8, 1447.8],
+   "to": [96.7, 1356.2],
+   "sidewalk": { "near": 0.2, "far": 3, "s": [2, 88] },
+   "canopy": null,
+   "bays": { "offset": 5.2, "parked": "parallel", "s": [18, 30, 54, 66] }
+  }
+ ],
+ "kiosk": { "x": 98, "z": 1343, "widthM": 3.4, "depthM": 2.6 },
+ "zebra": { "platform": "north", "s": 26, "near": 4.2, "far": 17, "widthM": 4 },
+ "station": { "offset": { "x": 0, "z": 10 }, "rotationDeg": 0 }
+}

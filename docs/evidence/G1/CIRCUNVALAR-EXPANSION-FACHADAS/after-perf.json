@@ -1,0 +1,250 @@
+{
+  "capturedAt": "2026-12-02T14:12:51.179Z",
+  "mode": "after",
+  "url": "http://127.0.0.1:5302/?perf=1&modo=avanzado",
+  "server": "vite preview (production build, port 5302)",
+  "browser": "Chromium 130.0.6723.31",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timerQuery": true,
+    "devicePixelRatio": 1.5,
+    "drawingBuffer": [
+      1920,
+      1020
+    ]
+  },
+  "load": {
+    "worldReadyMs": 39291,
+    "cityCompleteMs": 42015
+  },
+  "capturedViews": [
+    {
+      "id": "01-parque-la-rebeca-fuente-entorno",
+      "file": "01-parque-la-rebeca-fuente-entorno.png",
+      "position": [
+        1515,
+        48,
+        690
+      ],
+      "target": [
+        1534,
+        47.2,
+        684
+      ],
+      "fov": 54
+    },
+    {
+      "id": "02-arboleda-a-calle4-corredor",
+      "file": "02-arboleda-a-calle4-corredor.png",
+      "position": [
+        1324,
+        48.2,
+        868
+      ],
+      "target": [
+        1323,
+        43,
+        775
+      ],
+      "fov": 54
+    },
+    {
+      "id": "03-manzana-superior-torres-8p",
+      "file": "03-manzana-superior-torres-8p.png",
+      "position": [
+        1416,
+        51,
+        770
+      ],
+      "target": [
+        1358,
+        49,
+        748
+      ],
+      "fov": 54
+    },
+    {
+      "id": "04-popular-modelo-calles-superiores",
+      "file": "04-popular-modelo-calles-superiores.png",
+      "position": [
+        1410,
+        56,
+        588
+      ],
+      "target": [
+        1445,
+        48,
+        675
+      ],
+      "fov": 54
+    },
+    {
+      "id": "05-comfamiliar-entorno-sur-circunvalar",
+      "file": "05-comfamiliar-entorno-sur-circunvalar.png",
+      "position": [
+        1518,
+        33.5,
+        948
+      ],
+      "target": [
+        1522,
+        36,
+        885
+      ],
+      "fov": 54
+    },
+    {
+      "id": "06-corredor-completo-aerea",
+      "file": "06-corredor-completo-aerea.png",
+      "position": [
+        1235,
+        175,
+        985
+      ],
+      "target": [
+        1475,
+        42,
+        735
+      ],
+      "fov": 50
+    }
+  ],
+  "views": {
+    "01-parque-la-rebeca-fuente-entorno": {
+      "pose": {
+        "position": [
+          1515,
+          48,
+          690
+        ],
+        "target": [
+          1534,
+          47.2,
+          684
+        ],
+        "fov": 54
+      },
+      "frames": 282,
+      "fps": 40.2,
+      "frameMs": {
+        "n": 282,
+        "mean": 24.86,
+        "median": 19.2,
+        "p95": 48.4
+      },
+      "cpuMs": {
+        "n": 282,
+        "mean": 23.45,
+        "median": 17.8,
+        "p95": 47.1
+      },
+      "gpuMs": {
+        "n": 40,
+        "mean": 29.34,
+        "median": 28.15,
+        "p95": 47.54
+      },
+      "glInfo": {
+        "drawCalls": 409,
+        "triangles": 2030150,
+        "geometries": 1526,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1269.7
+    },
+    "02-arboleda-a-calle4-corredor": {
+      "pose": {
+        "position": [
+          1324,
+          48.2,
+          868
+        ],
+        "target": [
+          1323,
+          43,
+          775
+        ],
+        "fov": 54
+      },
+      "frames": 224,
+      "fps": 31.9,
+      "frameMs": {
+        "n": 224,
+        "mean": 31.32,
+        "median": 28.7,
+        "p95": 52.5
+      },
+      "cpuMs": {
+        "n": 224,
+        "mean": 29.17,
+        "median": 27,
+        "p95": 48.5
+      },
+      "gpuMs": {
+        "n": 53,
+        "mean": 35.27,
+        "median": 28.82,
+        "p95": 78.24
+      },
+      "glInfo": {
+        "drawCalls": 758,
+        "triangles": 2809467,
+        "geometries": 1526,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1274
+    },
+    "03-manzana-superior-torres-8p": {
+      "pose": {
+        "position": [
+          1416,
+          51,
+          770
+        ],
+        "target": [
+          1358,
+          49,
+          748
+        ],
+        "fov": 54
+      },
+      "frames": 192,
+      "fps": 27.4,
+      "frameMs": {
+        "n": 192,
+        "mean": 36.51,
+        "median": 35.6,
+        "p95": 47
+      },
+      "cpuMs": {
+        "n": 192,
+        "mean": 35.25,
+        "median": 34.3,
+        "p95": 45.9
+      },
+      "gpuMs": {
+        "n": 192,
+        "mean": 32.26,
+        "median": 31.41,
+        "p95": 41.54
+      },
+      "glInfo": {
+        "drawCalls": 2632,
+        "triangles": 4949032,
+        "geometries": 1526,
+        "textures": 57,
+        "programs": 52
+      },
+      "jsHeapMB": 1274.4
+    }
+  },
+  "pageErrors": [],
+  "consoleErrors": []
+}

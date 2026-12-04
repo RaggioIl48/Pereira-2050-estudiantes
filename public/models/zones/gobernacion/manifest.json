@@ -1,0 +1,805 @@
+{
+  "schemaVersion": "1.0",
+  "zoneId": "gobernacion-puentes",
+  "label": "Gobernación de Risaralda, Parque Olaya Herrera, Instituto de Movilidad y Complejos de Puentes (Pereira 2050)",
+  "coordinateContract": {
+    "units": "m",
+    "upAxis": "+Y",
+    "frontAxis": "+Z",
+    "landmarksPivot": "centered X/Z at 0.000 m, min.y = 0.000 m (for loadBundledBuildingModel)",
+    "bridgeAndEnvironmentPivot": "fixed world anchor (anchor.x, 0, anchor.z); top girder surface at deckY - 0.18 m",
+    "materialConvention": "Kind_RRGGBB (compatible with src/scene/materials/surfaceMaterials.ts)",
+    "gltfExtensionsRequired": []
+  },
+  "totalTriangles": 12744,
+  "sharedMaterialsUsed": [
+    "Concrete_6f6c66",
+    "Concrete_9c9890",
+    "Concrete_c8c3ba",
+    "Glass_263a4a",
+    "Grass_4e7538",
+    "Metal_3b4249",
+    "Metal_9aa2aa",
+    "Paint_22548a",
+    "Paving_c47b63",
+    "Plaster_e6dccb",
+    "RoofTile_963e34",
+    "Roof_6e7278"
+  ],
+  "landmarks": [
+    {
+      "id": "gobernacion-risaralda",
+      "displayName": "Gobernación de Risaralda (Palacio Gris)",
+      "buildingId": "bld_osm_w152344194",
+      "glbPath": "models/zones/gobernacion/gobernacion-risaralda.glb",
+      "blendPath": "art/zones/gobernacion/blend/gobernacion-risaralda.blend",
+      "worldPosition": {
+        "x": 24.15,
+        "z": 607.465
+      },
+      "referenceDimensions": {
+        "width": 73.96,
+        "height": 23.5,
+        "depth": 31.71
+      },
+      "landmarkModelSpec": {
+        "referenceWidth": 73.96,
+        "referenceDepth": 31.71,
+        "referenceHeight": 12.0,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "dimensionsGltf": {
+        "width": 73.96,
+        "height": 23.5,
+        "depth": 31.71
+      },
+      "triangleCount": 1368,
+      "vertexCount": 912,
+      "sha256": "039db44525f40908080c4704d0f23c00d6be2b5289043619c26bd9a7c821f200",
+      "sizeBytes": 101604,
+      "nodes": [
+        "GobernacionRisaraldaPalacioGris"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_6f6c66",
+        "Glass_263a4a",
+        "Concrete_c8c3ba",
+        "Concrete_9c9890",
+        "Metal_3b4249",
+        "Roof_6e7278"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "gobernacion-anexo-asamblea",
+      "displayName": "Gobernación de Risaralda — Anexo Noreste (Asamblea)",
+      "buildingId": "bld_osm_w511368006",
+      "glbPath": "models/zones/gobernacion/gobernacion-anexo-asamblea.glb",
+      "blendPath": "art/zones/gobernacion/blend/gobernacion-anexo-asamblea.blend",
+      "worldPosition": {
+        "x": 43.245,
+        "z": 571.975
+      },
+      "referenceDimensions": {
+        "width": 28.03,
+        "height": 15.0,
+        "depth": 51.97
+      },
+      "landmarkModelSpec": {
+        "referenceWidth": 28.03,
+        "referenceDepth": 51.97,
+        "referenceHeight": 12.0,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "dimensionsGltf": {
+        "width": 28.03,
+        "height": 15.0,
+        "depth": 51.97
+      },
+      "triangleCount": 1032,
+      "vertexCount": 608,
+      "sha256": "f4662a2fb1ad85d0f9af711a3892dcff86b097e7e844c4c55502e71d5de4e1f4",
+      "sizeBytes": 71556,
+      "nodes": [
+        "GobernacionAnexoAsamblea"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_6f6c66",
+        "Glass_263a4a",
+        "Concrete_9c9890",
+        "Concrete_c8c3ba",
+        "Metal_3b4249",
+        "Roof_6e7278"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "instituto-movilidad",
+      "displayName": "Instituto de Movilidad de Pereira (Cra. 14 #17-60)",
+      "buildingId": "bld_osm_w384169725",
+      "glbPath": "models/zones/gobernacion/instituto-movilidad.glb",
+      "blendPath": "art/zones/gobernacion/blend/instituto-movilidad.blend",
+      "worldPosition": {
+        "x": 93.76,
+        "z": 697.16
+      },
+      "referenceDimensions": {
+        "width": 56.62,
+        "height": 14.5,
+        "depth": 44.68
+      },
+      "landmarkModelSpec": {
+        "referenceWidth": 56.62,
+        "referenceDepth": 44.68,
+        "referenceHeight": 12.0,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "dimensionsGltf": {
+        "width": 56.62,
+        "height": 14.5,
+        "depth": 44.68
+      },
+      "triangleCount": 904,
+      "vertexCount": 524,
+      "sha256": "2f5156124fcde7513fb333a6d80e8a7a4534efffca133ad32ec8e6fae5d30531",
+      "sizeBytes": 62528,
+      "nodes": [
+        "InstitutoMovilidadPereira"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_c8c3ba",
+        "Glass_263a4a",
+        "Concrete_6f6c66",
+        "Metal_9aa2aa",
+        "Paint_22548a",
+        "Metal_3b4249",
+        "Roof_6e7278"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "estacion-ferrocarril-olaya",
+      "displayName": "Antigua Estación del Ferrocarril (Parque Olaya Herrera)",
+      "buildingId": "bld_osm_w909873373",
+      "glbPath": "models/zones/gobernacion/estacion-ferrocarril-olaya.glb",
+      "blendPath": "art/zones/gobernacion/blend/estacion-ferrocarril-olaya.blend",
+      "worldPosition": {
+        "x": -178.985,
+        "z": 599.51
+      },
+      "referenceDimensions": {
+        "width": 45.17,
+        "height": 9.5,
+        "depth": 32.58
+      },
+      "landmarkModelSpec": {
+        "referenceWidth": 45.17,
+        "referenceDepth": 32.58,
+        "referenceHeight": 9.0,
+        "rotationDeg": 0.0,
+        "swapFootprintAxes": true,
+        "offset": {
+          "x": 0.0,
+          "z": 0.0
+        }
+      },
+      "dimensionsGltf": {
+        "width": 45.17,
+        "height": 9.5,
+        "depth": 32.58
+      },
+      "triangleCount": 1672,
+      "vertexCount": 1108,
+      "sha256": "c52d89d2a8cb6e81e613329153055bcd0d7e2fa15629fa4710a376cbae52e3f3",
+      "sizeBytes": 121540,
+      "nodes": [
+        "EstacionFerrocarrilOlaya"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_c8c3ba",
+        "Plaster_e6dccb",
+        "RoofTile_963e34",
+        "Glass_263a4a",
+        "Metal_3b4249"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ],
+  "bridgeStructures": [
+    {
+      "id": "puente-av30-calle17-estructura",
+      "displayName": "Complejo 1 · Subestructura Av. 30 de Agosto / Cra 13 / Megabús sobre Calle 17",
+      "complexId": "complejo-1-gobernacion-calle17",
+      "bridgeIds": [
+        "road_osm_74583321",
+        "road_osm_74583504",
+        "road_osm_74584355",
+        "road_osm_926279613",
+        "road_osm_560110755"
+      ],
+      "glbPath": "models/zones/gobernacion/puente-av30-calle17-estructura.glb",
+      "blendPath": "art/zones/gobernacion/blend/puente-av30-calle17-estructura.blend",
+      "anchor": {
+        "x": 160.0,
+        "y": 0.0,
+        "z": 595.0
+      },
+      "dimensionsGltf": {
+        "width": 82.235,
+        "height": 8.065,
+        "depth": 124.077
+      },
+      "triangleCount": 2524,
+      "vertexCount": 1576,
+      "sha256": "e4c360fca10cb3f6b090f2fc819d108c65fb27eb46b05b658957f11887d4718d",
+      "sizeBytes": 180176,
+      "nodes": [
+        "PuenteAv30Calle17Estructura"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_c8c3ba",
+        "Concrete_9c9890",
+        "Metal_3b4249",
+        "Concrete_6f6c66"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "puente-calle17-belalcazar-estructura",
+      "displayName": "Complejo 2 · Subestructura Puentes Gemelos Calle 17 sobre Av. Belalcázar",
+      "complexId": "complejo-2-calle17-belalcazar",
+      "bridgeIds": [
+        "road_osm_78557468",
+        "road_osm_78604350"
+      ],
+      "glbPath": "models/zones/gobernacion/puente-calle17-belalcazar-estructura.glb",
+      "blendPath": "art/zones/gobernacion/blend/puente-calle17-belalcazar-estructura.blend",
+      "anchor": {
+        "x": 136.0,
+        "y": 0.0,
+        "z": 827.0
+      },
+      "dimensionsGltf": {
+        "width": 27.017,
+        "height": 8.215,
+        "depth": 57.485
+      },
+      "triangleCount": 1224,
+      "vertexCount": 784,
+      "sha256": "71e0bc1aa17dbb80497e04833245da4328665e942e16d812005bdbb09c3dc80a",
+      "sizeBytes": 89112,
+      "nodes": [
+        "PuenteCalle17BelalcazarEstructura"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_c8c3ba",
+        "Concrete_9c9890",
+        "Metal_3b4249",
+        "Concrete_6f6c66"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "puente-peatonal-ferrocarril",
+      "displayName": "Complejo 3 · Puente Peatonal Av. del Ferrocarril",
+      "complexId": "complejo-3-conectores-perimetrales",
+      "bridgeIds": [
+        "road_osm_511373432"
+      ],
+      "glbPath": "models/zones/gobernacion/puente-peatonal-ferrocarril.glb",
+      "blendPath": "art/zones/gobernacion/blend/puente-peatonal-ferrocarril.blend",
+      "anchor": {
+        "x": 275.0,
+        "y": 0.0,
+        "z": 437.0
+      },
+      "dimensionsGltf": {
+        "width": 63.426,
+        "height": 8.516,
+        "depth": 54.44
+      },
+      "triangleCount": 1884,
+      "vertexCount": 1248,
+      "sha256": "5ffcd7ca634fd2425444ed79a608858b14cab6d98c17099949bedcef4e3ec0cf",
+      "sizeBytes": 135360,
+      "nodes": [
+        "PuentePeatonalFerrocarril"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_9c9890",
+        "Metal_9aa2aa",
+        "Concrete_c8c3ba",
+        "Concrete_6f6c66"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    },
+    {
+      "id": "puente-peatonal-belalcazar",
+      "displayName": "Complejo 3 · Puente Peatonal Calle 19 / Av. Belalcázar",
+      "complexId": "complejo-3-conectores-perimetrales",
+      "bridgeIds": [
+        "road_osm_1053157096",
+        "road_osm_1568184523"
+      ],
+      "glbPath": "models/zones/gobernacion/puente-peatonal-belalcazar.glb",
+      "blendPath": "art/zones/gobernacion/blend/puente-peatonal-belalcazar.blend",
+      "anchor": {
+        "x": -75.0,
+        "y": 0.0,
+        "z": 894.0
+      },
+      "dimensionsGltf": {
+        "width": 25.022,
+        "height": 8.357,
+        "depth": 44.625
+      },
+      "triangleCount": 1136,
+      "vertexCount": 744,
+      "sha256": "ca99d14cab98e5a1371450a9f12647262cff1b2919b51a7721f8c398496ad7ec",
+      "sizeBytes": 82868,
+      "nodes": [
+        "PuentePeatonalBelalcazar"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_c8c3ba",
+        "Concrete_9c9890",
+        "Metal_9aa2aa",
+        "Concrete_6f6c66"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ],
+  "environmentAssets": [
+    {
+      "id": "parque-olaya-entorno",
+      "displayName": "Escalinatas Cívicas Gobernación–Parque Olaya y Muretes Perimetrales",
+      "areaIds": [
+        "area_osm_r6038770_2",
+        "area_osm_r7428487_1"
+      ],
+      "glbPath": "models/zones/gobernacion/parque-olaya-entorno.glb",
+      "blendPath": "art/zones/gobernacion/blend/parque-olaya-entorno.blend",
+      "anchor": {
+        "x": -40.0,
+        "y": 0.0,
+        "z": 585.0
+      },
+      "dimensionsGltf": {
+        "width": 215.712,
+        "height": 3.959,
+        "depth": 93.88
+      },
+      "triangleCount": 1000,
+      "vertexCount": 664,
+      "sha256": "69cca76f963e588cd454f7bcbfcb4ff671eb5bfdbf61c53444e5239e53c91506",
+      "sizeBytes": 74724,
+      "nodes": [
+        "ParqueOlayaEntorno"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_c8c3ba",
+        "Metal_3b4249",
+        "Paving_c47b63",
+        "Concrete_9c9890",
+        "Grass_4e7538"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": []
+    }
+  ],
+  "reusedUrbanElements": [
+    {
+      "id": "gob-lamp-doble-1",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": -104.0,
+        "z": 628.0
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.0
+    },
+    {
+      "id": "gob-lamp-doble-2",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": -55.0,
+        "z": 634.0
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.07
+    },
+    {
+      "id": "gob-lamp-doble-3",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": -4.0,
+        "z": 639.5
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.7
+    },
+    {
+      "id": "gob-lamp-doble-4",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 44.0,
+        "z": 645.0
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.75
+    },
+    {
+      "id": "gob-lamp-doble-5",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 16.0,
+        "z": 540.0
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 1.24
+    },
+    {
+      "id": "mov-lamp-doble-1",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 82.0,
+        "z": 670.5
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.88
+    },
+    {
+      "id": "mov-lamp-doble-2",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 104.0,
+        "z": 677.0
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.48
+    },
+    {
+      "id": "gob-semaforo-c19-c14",
+      "role": "traffic_signal",
+      "glbPath": "models/urban-elements/semaforo-avenida-mensula.glb",
+      "worldPosition": {
+        "x": -18.5,
+        "z": 637.5
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.02
+    },
+    {
+      "id": "gob-semaforo-c18-c14",
+      "role": "traffic_signal",
+      "glbPath": "models/urban-elements/semaforo-avenida-mensula.glb",
+      "worldPosition": {
+        "x": 58.0,
+        "z": 646.5
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.02
+    },
+    {
+      "id": "mov-semaforo-c18-c14",
+      "role": "traffic_signal",
+      "glbPath": "models/urban-elements/semaforo-avenida-mensula.glb",
+      "worldPosition": {
+        "x": 70.5,
+        "z": 667.5
+      },
+      "rotationDeg": -174.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 1.95
+    },
+    {
+      "id": "gob-semaforo-c18-c13",
+      "role": "traffic_signal",
+      "glbPath": "models/urban-elements/semaforo-avenida-mensula.glb",
+      "worldPosition": {
+        "x": 68.5,
+        "z": 548.5
+      },
+      "rotationDeg": -84.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.03
+    },
+    {
+      "id": "gob-baranda-1",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 4.0,
+        "z": 640.5
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.62
+    },
+    {
+      "id": "gob-baranda-2",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 24.0,
+        "z": 642.8
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.64
+    },
+    {
+      "id": "gob-baranda-3",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 42.0,
+        "z": 644.8
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.72
+    },
+    {
+      "id": "mov-baranda-1",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 78.0,
+        "z": 668.5
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.93
+    },
+    {
+      "id": "mov-baranda-2",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 94.0,
+        "z": 672.0
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 1.49
+    },
+    {
+      "id": "olaya-paradero-1",
+      "role": "transit_shelter",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "worldPosition": {
+        "x": -80.0,
+        "z": 629.5
+      },
+      "rotationDeg": 186.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 4.46
+    },
+    {
+      "id": "gob-paradero-1",
+      "role": "transit_shelter",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "worldPosition": {
+        "x": 14.0,
+        "z": 641.5
+      },
+      "rotationDeg": 186.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 3.78
+    },
+    {
+      "id": "mov-paradero-1",
+      "role": "transit_shelter",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "worldPosition": {
+        "x": 88.0,
+        "z": 671.5
+      },
+      "rotationDeg": 6.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 2.47
+    },
+    {
+      "id": "olaya-guayacan-1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": -46.0,
+        "z": 560.0
+      },
+      "rotationDeg": 15.0,
+      "scale": 1.05,
+      "vehicularClearanceM": 28.23
+    },
+    {
+      "id": "olaya-guayacan-2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": -45.0,
+        "z": 583.0
+      },
+      "rotationDeg": 75.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 50.99
+    },
+    {
+      "id": "olaya-guayacan-3",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": -88.0,
+        "z": 548.0
+      },
+      "rotationDeg": 130.0,
+      "scale": 1.05,
+      "vehicularClearanceM": 21.15
+    },
+    {
+      "id": "olaya-guayacan-4",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": -94.0,
+        "z": 576.0
+      },
+      "rotationDeg": 210.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 49.66
+    },
+    {
+      "id": "olaya-guayacan-5",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": -132.0,
+        "z": 564.0
+      },
+      "rotationDeg": 40.0,
+      "scale": 1.1,
+      "vehicularClearanceM": 41.89
+    },
+    {
+      "id": "olaya-guayacan-6",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": -156.0,
+        "z": 562.0
+      },
+      "rotationDeg": 95.0,
+      "scale": 1.05,
+      "vehicularClearanceM": 42.82
+    },
+    {
+      "id": "olaya-guayacan-7",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": -185.0,
+        "z": 548.0
+      },
+      "rotationDeg": 185.0,
+      "scale": 1.05,
+      "vehicularClearanceM": 16.89
+    },
+    {
+      "id": "olaya-guayacan-8",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": -170.0,
+        "z": 566.0
+      },
+      "rotationDeg": 255.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 33.88
+    },
+    {
+      "id": "gob-guayacan-1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": -6.0,
+        "z": 562.0
+      },
+      "rotationDeg": 35.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 25.71
+    },
+    {
+      "id": "gob-guayacan-2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": -8.0,
+        "z": 585.0
+      },
+      "rotationDeg": 145.0,
+      "scale": 1.0,
+      "vehicularClearanceM": 48.79
+    },
+    {
+      "id": "mov-guayacan-1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 112.0,
+        "z": 682.0
+      },
+      "rotationDeg": 60.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 3.83
+    },
+    {
+      "id": "mov-alcorque-1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 59.5,
+        "z": 636.0
+      },
+      "rotationDeg": 0.0,
+      "scale": 0.95,
+      "vehicularClearanceM": 2.66
+    }
+  ]
+}

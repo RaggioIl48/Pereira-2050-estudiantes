@@ -1,0 +1,113 @@
+{
+  "before": {
+    "slopes": [
+      {
+        "id": "road_osm_540462275",
+        "percent": 5.974999258873608
+      },
+      {
+        "id": "road_osm_540455184",
+        "percent": -5.864388073911721
+      },
+      {
+        "id": "road_osm_552002046",
+        "percent": -11.001966722125847
+      }
+    ],
+    "towers": 2,
+    "stays": 68,
+    "pylonHeights": [
+      45,
+      45
+    ],
+    "mainSpan": 211.00000000000003,
+    "clearanceByAbutmentDistance": [
+      {
+        "distanceM": 10,
+        "minM": 0.07034643221878056,
+        "samples": 245
+      },
+      {
+        "distanceM": 20,
+        "minM": 4.630703104973709,
+        "samples": 234
+      },
+      {
+        "distanceM": 30,
+        "minM": 6.713374136448293,
+        "samples": 226
+      },
+      {
+        "distanceM": 40,
+        "minM": 7.222100064441808,
+        "samples": 218
+      },
+      {
+        "distanceM": 60,
+        "minM": 7.222100064441808,
+        "samples": 201
+      },
+      {
+        "distanceM": 100,
+        "minM": 7.222100064441808,
+        "samples": 170
+      }
+    ]
+  },
+  "after": {
+    "slopes": [
+      {
+        "id": "road_osm_540462275",
+        "percent": 5.974999258873608
+      },
+      {
+        "id": "road_osm_540455184",
+        "percent": -5.864388073911721
+      },
+      {
+        "id": "road_osm_552002046",
+        "percent": -7.901412334034762
+      }
+    ],
+    "towers": 2,
+    "stays": 72,
+    "pylonHeights": [
+      55,
+      55
+    ],
+    "mainSpan": 210.89999999999998,
+    "clearanceByAbutmentDistance": [
+      {
+        "distanceM": 10,
+        "minM": 0.055929074407459645,
+        "samples": 245
+      },
+      {
+        "distanceM": 20,
+        "minM": 4.630818587949861,
+        "samples": 234
+      },
+      {
+        "distanceM": 30,
+        "minM": 6.7135421035877885,
+        "samples": 226
+      },
+      {
+        "distanceM": 40,
+        "minM": 7.22334421007106,
+        "samples": 218
+      },
+      {
+        "distanceM": 60,
+        "minM": 7.22334421007106,
+        "samples": 201
+      },
+      {
+        "distanceM": 100,
+        "minM": 7.22334421007106,
+        "samples": 170
+      }
+    ]
+  },
+  "note": "Cotas del modelo y muestras sobre el eje a 5 m, agrupadas por distancia mínima a ambos estribos."
+}

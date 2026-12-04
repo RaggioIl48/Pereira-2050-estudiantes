@@ -1,0 +1,58 @@
+[
+  {
+    "id": "01-aerea-sector",
+    "name": "01-aerea-sector",
+    "position": [1045, 138, 975],
+    "target": [1200, 22, 760],
+    "fov": 48
+  },
+  {
+    "id": "02-entrada-principal-circunvalar",
+    "name": "02-entrada-principal-circunvalar",
+    "position": [1214, 32.5, 882],
+    "target": [1205, 34, 825],
+    "fov": 52
+  },
+  {
+    "id": "03-aproximacion-circunvalar-oeste",
+    "name": "03-aproximacion-circunvalar-oeste",
+    "position": [1108, 36.5, 850],
+    "target": [1208, 35, 832],
+    "fov": 52
+  },
+  {
+    "id": "04-aproximacion-circunvalar-este",
+    "name": "04-aproximacion-circunvalar-este",
+    "position": [1315, 45.5, 871],
+    "target": [1205, 34, 830],
+    "fov": 52
+  },
+  {
+    "id": "05-acera-opuesta-circunvalar",
+    "name": "05-acera-opuesta-circunvalar",
+    "position": [1198, 29.5, 868],
+    "target": [1204, 34, 820],
+    "fov": 54
+  },
+  {
+    "id": "06-vista-peatonal-plazoleta",
+    "name": "06-vista-peatonal-plazoleta",
+    "position": [1192, 28.4, 853],
+    "target": [1215, 33, 832],
+    "fov": 54
+  },
+  {
+    "id": "07-calle5-acceso-vehicular",
+    "name": "07-calle5-acceso-vehicular",
+    "position": [1262, 31, 755],
+    "target": [1210, 29, 750],
+    "fov": 52
+  },
+  {
+    "id": "08-carrera12bis-ladera-norte",
+    "name": "08-carrera12bis-ladera-norte",
+    "position": [1242, 18.5, 669],
+    "target": [1195, 25, 725],
+    "fov": 54
+  }
+]

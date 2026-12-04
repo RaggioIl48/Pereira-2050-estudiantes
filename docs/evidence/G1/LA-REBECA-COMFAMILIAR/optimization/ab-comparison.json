@@ -1,0 +1,1304 @@
+{
+  "capturedAt": "2026-11-29T20:21:21.873Z",
+  "mode": "ab",
+  "singleFrameGlInfo": true,
+  "isolatedBrowserPerSide": true,
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "rounds": 3,
+  "warmupMs": 4000,
+  "windowMs": 6000,
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timerQuery": true,
+    "devicePixelRatio": 1.5,
+    "drawingBuffer": [
+      1920,
+      1020
+    ]
+  },
+  "candidate": {
+    "root": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D\\.worktrees\\antigravity-la-rebeca-comfamiliar",
+    "load": {
+      "worldReadyMs": 52050,
+      "cityCompleteMs": 53701
+    },
+    "sectorCensus": {
+      "environmentAssets": {
+        "meshes": 37,
+        "instancedMeshes": 0,
+        "shadowCasters": 3,
+        "tris": 15344,
+        "uniqueMaterials": 14
+      },
+      "urbanElements": {
+        "meshes": 93,
+        "instancedMeshes": 93,
+        "shadowCasters": 13,
+        "tris": 0,
+        "uniqueMaterials": 81
+      },
+      "clinica": {
+        "meshes": 11,
+        "instancedMeshes": 0,
+        "shadowCasters": 11,
+        "tris": 2064,
+        "uniqueMaterials": 11
+      },
+      "urgencias": {
+        "meshes": 9,
+        "instancedMeshes": 0,
+        "shadowCasters": 9,
+        "tris": 332,
+        "uniqueMaterials": 9
+      },
+      "mallPlaza": {
+        "meshes": 11,
+        "instancedMeshes": 0,
+        "shadowCasters": 11,
+        "tris": 1232,
+        "uniqueMaterials": 11
+      }
+    },
+    "views": {
+      "01-aerea-sector": {
+        "rounds": 3,
+        "fps": 46,
+        "frameMedianMs": 20.2,
+        "frameP95Ms": 44.4,
+        "cpuMedianMs": 18.7,
+        "cpuP95Ms": 41.8,
+        "gpuMedianMs": 19.14,
+        "gpuP95Ms": 63.21,
+        "drawCalls": 644,
+        "triangles": 1683090,
+        "geometries": 707,
+        "textures": 52,
+        "usedHeapMB": 1191.7,
+        "rawRounds": [
+          {
+            "frames": 148,
+            "fps": 24.5,
+            "frameMs": {
+              "n": 148,
+              "mean": 40.78,
+              "median": 36.6,
+              "p95": 82.7
+            },
+            "cpuMs": {
+              "n": 148,
+              "mean": 38.01,
+              "median": 33.4,
+              "p95": 78.3
+            },
+            "gpuMs": {
+              "n": 90,
+              "mean": 43,
+              "median": 34.82,
+              "p95": 110.52
+            },
+            "glInfo": {
+              "drawCalls": 644,
+              "triangles": 1683090,
+              "geometries": 707,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1191.7,
+              "totalHeapMB": 1228
+            }
+          },
+          {
+            "frames": 276,
+            "fps": 46,
+            "frameMs": {
+              "n": 276,
+              "mean": 21.75,
+              "median": 18.9,
+              "p95": 44.4
+            },
+            "cpuMs": {
+              "n": 276,
+              "mean": 20.53,
+              "median": 17.7,
+              "p95": 41.8
+            },
+            "gpuMs": {
+              "n": 50,
+              "mean": 23.16,
+              "median": 19.14,
+              "p95": 63.21
+            },
+            "glInfo": {
+              "drawCalls": 644,
+              "triangles": 1683090,
+              "geometries": 707,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1194,
+              "totalHeapMB": 1228
+            }
+          },
+          {
+            "frames": 298,
+            "fps": 49.6,
+            "frameMs": {
+              "n": 298,
+              "mean": 20.18,
+              "median": 20.2,
+              "p95": 25.5
+            },
+            "cpuMs": {
+              "n": 298,
+              "mean": 18.78,
+              "median": 18.7,
+              "p95": 23.9
+            },
+            "gpuMs": {
+              "n": 298,
+              "mean": 17.9,
+              "median": 17.39,
+              "p95": 21.68
+            },
+            "glInfo": {
+              "drawCalls": 644,
+              "triangles": 1683090,
+              "geometries": 707,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1083.5,
+              "totalHeapMB": 1112
+            }
+          }
+        ]
+      },
+      "05-vista-parque-la-rebeca": {
+        "rounds": 3,
+        "fps": 43.2,
+        "frameMedianMs": 19.5,
+        "frameP95Ms": 35.9,
+        "cpuMedianMs": 18,
+        "cpuP95Ms": 33.4,
+        "gpuMedianMs": 23.29,
+        "gpuP95Ms": 55.08,
+        "drawCalls": 567,
+        "triangles": 2283087,
+        "geometries": 718,
+        "textures": 52,
+        "usedHeapMB": 1083,
+        "rawRounds": [
+          {
+            "frames": 162,
+            "fps": 26.9,
+            "frameMs": {
+              "n": 162,
+              "mean": 37.14,
+              "median": 34.7,
+              "p95": 60.7
+            },
+            "cpuMs": {
+              "n": 162,
+              "mean": 35.16,
+              "median": 32.8,
+              "p95": 57.2
+            },
+            "gpuMs": {
+              "n": 29,
+              "mean": 42.49,
+              "median": 35.03,
+              "p95": 55.08
+            },
+            "glInfo": {
+              "drawCalls": 567,
+              "triangles": 2283087,
+              "geometries": 718,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1192,
+              "totalHeapMB": 1228.8
+            }
+          },
+          {
+            "frames": 260,
+            "fps": 43.2,
+            "frameMs": {
+              "n": 260,
+              "mean": 23.17,
+              "median": 19.5,
+              "p95": 31.8
+            },
+            "cpuMs": {
+              "n": 260,
+              "mean": 19.3,
+              "median": 18,
+              "p95": 28.9
+            },
+            "gpuMs": {
+              "n": 72,
+              "mean": 23.4,
+              "median": 21.89,
+              "p95": 35.4
+            },
+            "glInfo": {
+              "drawCalls": 567,
+              "triangles": 2283087,
+              "geometries": 718,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 866.4,
+              "totalHeapMB": 895.8
+            }
+          },
+          {
+            "frames": 268,
+            "fps": 44.6,
+            "frameMs": {
+              "n": 268,
+              "mean": 22.43,
+              "median": 18.9,
+              "p95": 35.9
+            },
+            "cpuMs": {
+              "n": 268,
+              "mean": 20.98,
+              "median": 17.6,
+              "p95": 33.4
+            },
+            "gpuMs": {
+              "n": 71,
+              "mean": 28.97,
+              "median": 23.29,
+              "p95": 73.16
+            },
+            "glInfo": {
+              "drawCalls": 567,
+              "triangles": 2283087,
+              "geometries": 718,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1083,
+              "totalHeapMB": 1112.7
+            }
+          }
+        ]
+      },
+      "07-comfamiliar-frente-accesos": {
+        "rounds": 3,
+        "fps": 71.2,
+        "frameMedianMs": 12.3,
+        "frameP95Ms": 19.3,
+        "cpuMedianMs": 11.4,
+        "cpuP95Ms": 17.5,
+        "gpuMedianMs": 15.49,
+        "gpuP95Ms": 61.08,
+        "drawCalls": 176,
+        "triangles": 1325691,
+        "geometries": 745,
+        "textures": 52,
+        "usedHeapMB": 1078.9,
+        "rawRounds": [
+          {
+            "frames": 428,
+            "fps": 71.3,
+            "frameMs": {
+              "n": 428,
+              "mean": 14.03,
+              "median": 12.3,
+              "p95": 19.3
+            },
+            "cpuMs": {
+              "n": 428,
+              "mean": 13.08,
+              "median": 11.4,
+              "p95": 17.5
+            },
+            "gpuMs": {
+              "n": 17,
+              "mean": 17.57,
+              "median": 13.33,
+              "p95": 61.08
+            },
+            "glInfo": {
+              "drawCalls": 176,
+              "triangles": 1325691,
+              "geometries": 745,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1193.6,
+              "totalHeapMB": 1229
+            }
+          },
+          {
+            "frames": 429,
+            "fps": 71.2,
+            "frameMs": {
+              "n": 429,
+              "mean": 14.04,
+              "median": 12.3,
+              "p95": 16.7
+            },
+            "cpuMs": {
+              "n": 429,
+              "mean": 11.68,
+              "median": 11.1,
+              "p95": 15.1
+            },
+            "gpuMs": {
+              "n": 19,
+              "mean": 17.27,
+              "median": 15.49,
+              "p95": 24.48
+            },
+            "glInfo": {
+              "drawCalls": 176,
+              "triangles": 1325691,
+              "geometries": 745,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 871.7,
+              "totalHeapMB": 895.8
+            }
+          },
+          {
+            "frames": 303,
+            "fps": 50.4,
+            "frameMs": {
+              "n": 303,
+              "mean": 19.83,
+              "median": 18.8,
+              "p95": 32.5
+            },
+            "cpuMs": {
+              "n": 303,
+              "mean": 17.66,
+              "median": 17.4,
+              "p95": 24.9
+            },
+            "gpuMs": {
+              "n": 16,
+              "mean": 30.5,
+              "median": 20.29,
+              "p95": 80.25
+            },
+            "glInfo": {
+              "drawCalls": 176,
+              "triangles": 1325691,
+              "geometries": 745,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1078.9,
+              "totalHeapMB": 1112.7
+            }
+          }
+        ]
+      },
+      "02-circunvalar-aproximacion-so": {
+        "rounds": 3,
+        "fps": 46.2,
+        "frameMedianMs": 19.4,
+        "frameP95Ms": 32,
+        "cpuMedianMs": 18.4,
+        "cpuP95Ms": 29.5,
+        "gpuMedianMs": 17.95,
+        "gpuP95Ms": 48.19,
+        "drawCalls": 670,
+        "triangles": 2371528,
+        "geometries": 748,
+        "textures": 52,
+        "usedHeapMB": 1082.4,
+        "rawRounds": [
+          {
+            "frames": 304,
+            "fps": 50.7,
+            "frameMs": {
+              "n": 304,
+              "mean": 19.74,
+              "median": 19.4,
+              "p95": 25.5
+            },
+            "cpuMs": {
+              "n": 304,
+              "mean": 18.65,
+              "median": 18.4,
+              "p95": 24
+            },
+            "gpuMs": {
+              "n": 306,
+              "mean": 16.68,
+              "median": 16.44,
+              "p95": 20.86
+            },
+            "glInfo": {
+              "drawCalls": 670,
+              "triangles": 2371528,
+              "geometries": 748,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1196.1,
+              "totalHeapMB": 1229.3
+            }
+          },
+          {
+            "frames": 277,
+            "fps": 46.2,
+            "frameMs": {
+              "n": 277,
+              "mean": 21.66,
+              "median": 18.9,
+              "p95": 32
+            },
+            "cpuMs": {
+              "n": 277,
+              "mean": 19.03,
+              "median": 17.7,
+              "p95": 29.5
+            },
+            "gpuMs": {
+              "n": 94,
+              "mean": 20.48,
+              "median": 17.95,
+              "p95": 48.19
+            },
+            "glInfo": {
+              "drawCalls": 670,
+              "triangles": 2371528,
+              "geometries": 748,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 872.2,
+              "totalHeapMB": 896
+            }
+          },
+          {
+            "frames": 240,
+            "fps": 39.9,
+            "frameMs": {
+              "n": 240,
+              "mean": 25.07,
+              "median": 24.5,
+              "p95": 35.3
+            },
+            "cpuMs": {
+              "n": 240,
+              "mean": 23.7,
+              "median": 23.3,
+              "p95": 33.4
+            },
+            "gpuMs": {
+              "n": 50,
+              "mean": 27.48,
+              "median": 22.52,
+              "p95": 53.18
+            },
+            "glInfo": {
+              "drawCalls": 670,
+              "triangles": 2371528,
+              "geometries": 748,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1082.4,
+              "totalHeapMB": 1113
+            }
+          }
+        ]
+      },
+      "04-peatonal-la-rebeca": {
+        "rounds": 3,
+        "fps": 52.4,
+        "frameMedianMs": 16.3,
+        "frameP95Ms": 32.8,
+        "cpuMedianMs": 15.2,
+        "cpuP95Ms": 31.5,
+        "gpuMedianMs": 18.76,
+        "gpuP95Ms": 28.43,
+        "drawCalls": 430,
+        "triangles": 2063093,
+        "geometries": 749,
+        "textures": 52,
+        "usedHeapMB": 1085,
+        "rawRounds": [
+          {
+            "frames": 334,
+            "fps": 55.6,
+            "frameMs": {
+              "n": 334,
+              "mean": 17.97,
+              "median": 16,
+              "p95": 30.9
+            },
+            "cpuMs": {
+              "n": 334,
+              "mean": 16.85,
+              "median": 14.9,
+              "p95": 28.6
+            },
+            "gpuMs": {
+              "n": 41,
+              "mean": 19.25,
+              "median": 18.35,
+              "p95": 24.58
+            },
+            "glInfo": {
+              "drawCalls": 430,
+              "triangles": 2063093,
+              "geometries": 749,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1194.7,
+              "totalHeapMB": 1229.5
+            }
+          },
+          {
+            "frames": 315,
+            "fps": 52.4,
+            "frameMs": {
+              "n": 315,
+              "mean": 19.09,
+              "median": 16.3,
+              "p95": 47.2
+            },
+            "cpuMs": {
+              "n": 315,
+              "mean": 17.77,
+              "median": 15.2,
+              "p95": 45.2
+            },
+            "gpuMs": {
+              "n": 38,
+              "mean": 20,
+              "median": 18.76,
+              "p95": 28.43
+            },
+            "glInfo": {
+              "drawCalls": 430,
+              "triangles": 2063093,
+              "geometries": 749,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 867.7,
+              "totalHeapMB": 896
+            }
+          },
+          {
+            "frames": 294,
+            "fps": 49,
+            "frameMs": {
+              "n": 294,
+              "mean": 20.42,
+              "median": 16.9,
+              "p95": 32.8
+            },
+            "cpuMs": {
+              "n": 294,
+              "mean": 19.26,
+              "median": 15.8,
+              "p95": 31.5
+            },
+            "gpuMs": {
+              "n": 32,
+              "mean": 23.83,
+              "median": 20.54,
+              "p95": 55.22
+            },
+            "glInfo": {
+              "drawCalls": 430,
+              "triangles": 2063093,
+              "geometries": 749,
+              "textures": 52,
+              "programs": 48
+            },
+            "memory": {
+              "usedHeapMB": 1085,
+              "totalHeapMB": 1113.2
+            }
+          }
+        ]
+      }
+    },
+    "pageErrors": [],
+    "consoleErrors": []
+  },
+  "base": {
+    "root": "C:\\Users\\Usuario Admin\\.gemini\\antigravity\\brain\\f49b09f4-1167-4f5e-a69e-0dbcc8327d38\\scratch\\base-d0f48e3",
+    "load": {
+      "worldReadyMs": 24908,
+      "cityCompleteMs": 30842
+    },
+    "views": {
+      "01-aerea-sector": {
+        "rounds": 3,
+        "fps": 56,
+        "frameMedianMs": 14,
+        "frameP95Ms": 25.8,
+        "cpuMedianMs": 12.7,
+        "cpuP95Ms": 21.6,
+        "gpuMedianMs": 18.16,
+        "gpuP95Ms": 54.76,
+        "drawCalls": 266,
+        "triangles": 1533350,
+        "geometries": 564,
+        "textures": 44,
+        "usedHeapMB": 1060.8,
+        "rawRounds": [
+          {
+            "frames": 337,
+            "fps": 56,
+            "frameMs": {
+              "n": 337,
+              "mean": 17.85,
+              "median": 14.1,
+              "p95": 27.6
+            },
+            "cpuMs": {
+              "n": 337,
+              "mean": 16.5,
+              "median": 12.7,
+              "p95": 23.9
+            },
+            "gpuMs": {
+              "n": 29,
+              "mean": 25.32,
+              "median": 21.41,
+              "p95": 64.95
+            },
+            "glInfo": {
+              "drawCalls": 266,
+              "triangles": 1533350,
+              "geometries": 564,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1053.8,
+              "totalHeapMB": 1090.6
+            }
+          },
+          {
+            "frames": 341,
+            "fps": 56.8,
+            "frameMs": {
+              "n": 341,
+              "mean": 17.61,
+              "median": 9.9,
+              "p95": 22.8
+            },
+            "cpuMs": {
+              "n": 341,
+              "mean": 16.69,
+              "median": 9,
+              "p95": 21.6
+            },
+            "gpuMs": {
+              "n": 27,
+              "mean": 23.24,
+              "median": 18.16,
+              "p95": 54.76
+            },
+            "glInfo": {
+              "drawCalls": 266,
+              "triangles": 1533350,
+              "geometries": 564,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1061.7,
+              "totalHeapMB": 1094.4
+            }
+          },
+          {
+            "frames": 331,
+            "fps": 55.1,
+            "frameMs": {
+              "n": 331,
+              "mean": 18.14,
+              "median": 14,
+              "p95": 25.8
+            },
+            "cpuMs": {
+              "n": 331,
+              "mean": 16.99,
+              "median": 12.9,
+              "p95": 21.1
+            },
+            "gpuMs": {
+              "n": 27,
+              "mean": 19.3,
+              "median": 16.18,
+              "p95": 29.53
+            },
+            "glInfo": {
+              "drawCalls": 266,
+              "triangles": 1533350,
+              "geometries": 564,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1060.8,
+              "totalHeapMB": 1095.6
+            }
+          }
+        ]
+      },
+      "05-vista-parque-la-rebeca": {
+        "rounds": 3,
+        "fps": 51.6,
+        "frameMedianMs": 13.1,
+        "frameP95Ms": 27,
+        "cpuMedianMs": 12.1,
+        "cpuP95Ms": 25.5,
+        "gpuMedianMs": 21.56,
+        "gpuP95Ms": 61.63,
+        "drawCalls": 301,
+        "triangles": 2183535,
+        "geometries": 575,
+        "textures": 44,
+        "usedHeapMB": 1062.3,
+        "rawRounds": [
+          {
+            "frames": 330,
+            "fps": 54.9,
+            "frameMs": {
+              "n": 330,
+              "mean": 18.22,
+              "median": 13.6,
+              "p95": 27
+            },
+            "cpuMs": {
+              "n": 330,
+              "mean": 16.99,
+              "median": 12.2,
+              "p95": 25.5
+            },
+            "gpuMs": {
+              "n": 26,
+              "mean": 22.26,
+              "median": 18.58,
+              "p95": 49.02
+            },
+            "glInfo": {
+              "drawCalls": 301,
+              "triangles": 2183535,
+              "geometries": 575,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1053.6,
+              "totalHeapMB": 1090.6
+            }
+          },
+          {
+            "frames": 310,
+            "fps": 51.6,
+            "frameMs": {
+              "n": 310,
+              "mean": 19.37,
+              "median": 12,
+              "p95": 24.9
+            },
+            "cpuMs": {
+              "n": 310,
+              "mean": 18.3,
+              "median": 10.7,
+              "p95": 22.3
+            },
+            "gpuMs": {
+              "n": 25,
+              "mean": 27.28,
+              "median": 21.56,
+              "p95": 61.63
+            },
+            "glInfo": {
+              "drawCalls": 301,
+              "triangles": 2183535,
+              "geometries": 575,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1065.4,
+              "totalHeapMB": 1094.6
+            }
+          },
+          {
+            "frames": 280,
+            "fps": 45.5,
+            "frameMs": {
+              "n": 280,
+              "mean": 21.99,
+              "median": 13.1,
+              "p95": 38.5
+            },
+            "cpuMs": {
+              "n": 280,
+              "mean": 20.91,
+              "median": 12.1,
+              "p95": 35.8
+            },
+            "gpuMs": {
+              "n": 23,
+              "mean": 27.24,
+              "median": 22.29,
+              "p95": 70.41
+            },
+            "glInfo": {
+              "drawCalls": 301,
+              "triangles": 2183535,
+              "geometries": 575,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1062.3,
+              "totalHeapMB": 1096.1
+            }
+          }
+        ]
+      },
+      "07-comfamiliar-frente-accesos": {
+        "rounds": 3,
+        "fps": 82.3,
+        "frameMedianMs": 11.8,
+        "frameP95Ms": 20.1,
+        "cpuMedianMs": 10.6,
+        "cpuP95Ms": 17.6,
+        "gpuMedianMs": 17.37,
+        "gpuP95Ms": 27.45,
+        "drawCalls": 71,
+        "triangles": 1299863,
+        "geometries": 602,
+        "textures": 44,
+        "usedHeapMB": 1064.7,
+        "rawRounds": [
+          {
+            "frames": 176,
+            "fps": 28.9,
+            "frameMs": {
+              "n": 176,
+              "mean": 34.65,
+              "median": 29.6,
+              "p95": 64.4
+            },
+            "cpuMs": {
+              "n": 176,
+              "mean": 29.07,
+              "median": 26.4,
+              "p95": 57.1
+            },
+            "gpuMs": {
+              "n": 8,
+              "mean": 26.02,
+              "median": 26.17,
+              "p95": 27.45
+            },
+            "glInfo": {
+              "drawCalls": 71,
+              "triangles": 1299863,
+              "geometries": 602,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1051.6,
+              "totalHeapMB": 1075.6
+            }
+          },
+          {
+            "frames": 735,
+            "fps": 122.4,
+            "frameMs": {
+              "n": 735,
+              "mean": 8.17,
+              "median": 7.9,
+              "p95": 13
+            },
+            "cpuMs": {
+              "n": 735,
+              "mean": 7.09,
+              "median": 6.7,
+              "p95": 11.4
+            },
+            "gpuMs": {
+              "n": 10,
+              "mean": 13.93,
+              "median": 13.41,
+              "p95": 17.92
+            },
+            "glInfo": {
+              "drawCalls": 71,
+              "triangles": 1299863,
+              "geometries": 602,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1064.7,
+              "totalHeapMB": 1094.6
+            }
+          },
+          {
+            "frames": 495,
+            "fps": 82.3,
+            "frameMs": {
+              "n": 495,
+              "mean": 12.15,
+              "median": 11.8,
+              "p95": 20.1
+            },
+            "cpuMs": {
+              "n": 495,
+              "mean": 10.77,
+              "median": 10.6,
+              "p95": 17.6
+            },
+            "gpuMs": {
+              "n": 14,
+              "mean": 17.78,
+              "median": 17.37,
+              "p95": 31.33
+            },
+            "glInfo": {
+              "drawCalls": 71,
+              "triangles": 1299863,
+              "geometries": 602,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1066.2,
+              "totalHeapMB": 1096.1
+            }
+          }
+        ]
+      },
+      "02-circunvalar-aproximacion-so": {
+        "rounds": 3,
+        "fps": 41.1,
+        "frameMedianMs": 12.6,
+        "frameP95Ms": 23.2,
+        "cpuMedianMs": 11.5,
+        "cpuP95Ms": 22.2,
+        "gpuMedianMs": 18.39,
+        "gpuP95Ms": 65.44,
+        "drawCalls": 317,
+        "triangles": 2230290,
+        "geometries": 605,
+        "textures": 44,
+        "usedHeapMB": 1060.7,
+        "rawRounds": [
+          {
+            "frames": 126,
+            "fps": 20.9,
+            "frameMs": {
+              "n": 126,
+              "mean": 47.9,
+              "median": 43,
+              "p95": 82.5
+            },
+            "cpuMs": {
+              "n": 126,
+              "mean": 41.06,
+              "median": 39.5,
+              "p95": 62.9
+            },
+            "gpuMs": {
+              "n": 16,
+              "mean": 38.92,
+              "median": 28.4,
+              "p95": 124.47
+            },
+            "glInfo": {
+              "drawCalls": 317,
+              "triangles": 2230290,
+              "geometries": 605,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1051.7,
+              "totalHeapMB": 1076.6
+            }
+          },
+          {
+            "frames": 247,
+            "fps": 41.1,
+            "frameMs": {
+              "n": 247,
+              "mean": 24.32,
+              "median": 10.4,
+              "p95": 23.2
+            },
+            "cpuMs": {
+              "n": 247,
+              "mean": 23.33,
+              "median": 9.4,
+              "p95": 22.2
+            },
+            "gpuMs": {
+              "n": 17,
+              "mean": 31.04,
+              "median": 18.39,
+              "p95": 65.44
+            },
+            "glInfo": {
+              "drawCalls": 317,
+              "triangles": 2230290,
+              "geometries": 605,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1060.7,
+              "totalHeapMB": 1080.6
+            }
+          },
+          {
+            "frames": 377,
+            "fps": 62.8,
+            "frameMs": {
+              "n": 377,
+              "mean": 15.93,
+              "median": 12.6,
+              "p95": 22.3
+            },
+            "cpuMs": {
+              "n": 377,
+              "mean": 14.78,
+              "median": 11.5,
+              "p95": 20
+            },
+            "gpuMs": {
+              "n": 32,
+              "mean": 21.42,
+              "median": 15.61,
+              "p95": 59.68
+            },
+            "glInfo": {
+              "drawCalls": 317,
+              "triangles": 2230290,
+              "geometries": 605,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1064.5,
+              "totalHeapMB": 1096.1
+            }
+          }
+        ]
+      },
+      "04-peatonal-la-rebeca": {
+        "rounds": 3,
+        "fps": 64.1,
+        "frameMedianMs": 11.5,
+        "frameP95Ms": 19.6,
+        "cpuMedianMs": 10.3,
+        "cpuP95Ms": 18.3,
+        "gpuMedianMs": 15.9,
+        "gpuP95Ms": 55.66,
+        "drawCalls": 240,
+        "triangles": 1988932,
+        "geometries": 606,
+        "textures": 44,
+        "usedHeapMB": 1061.4,
+        "rawRounds": [
+          {
+            "frames": 214,
+            "fps": 35.7,
+            "frameMs": {
+              "n": 214,
+              "mean": 28.05,
+              "median": 23.2,
+              "p95": 41.6
+            },
+            "cpuMs": {
+              "n": 214,
+              "mean": 25.89,
+              "median": 21.1,
+              "p95": 39.7
+            },
+            "gpuMs": {
+              "n": 20,
+              "mean": 40.27,
+              "median": 34.49,
+              "p95": 100.2
+            },
+            "glInfo": {
+              "drawCalls": 240,
+              "triangles": 1988932,
+              "geometries": 606,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1052,
+              "totalHeapMB": 1076.6
+            }
+          },
+          {
+            "frames": 395,
+            "fps": 65.8,
+            "frameMs": {
+              "n": 395,
+              "mean": 15.19,
+              "median": 10.9,
+              "p95": 19.6
+            },
+            "cpuMs": {
+              "n": 395,
+              "mean": 14.14,
+              "median": 9.8,
+              "p95": 18.3
+            },
+            "gpuMs": {
+              "n": 23,
+              "mean": 20.82,
+              "median": 15.9,
+              "p95": 55.66
+            },
+            "glInfo": {
+              "drawCalls": 240,
+              "triangles": 1988932,
+              "geometries": 606,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1061.4,
+              "totalHeapMB": 1080.9
+            }
+          },
+          {
+            "frames": 393,
+            "fps": 64.1,
+            "frameMs": {
+              "n": 393,
+              "mean": 15.61,
+              "median": 11.5,
+              "p95": 19.2
+            },
+            "cpuMs": {
+              "n": 393,
+              "mean": 14.53,
+              "median": 10.3,
+              "p95": 17.7
+            },
+            "gpuMs": {
+              "n": 31,
+              "mean": 16.1,
+              "median": 15,
+              "p95": 23.42
+            },
+            "glInfo": {
+              "drawCalls": 240,
+              "triangles": 1988932,
+              "geometries": 606,
+              "textures": 44,
+              "programs": 40
+            },
+            "memory": {
+              "usedHeapMB": 1066.1,
+              "totalHeapMB": 1096.1
+            }
+          }
+        ]
+      }
+    },
+    "pageErrors": [],
+    "consoleErrors": []
+  },
+  "comparison": {
+    "01-aerea-sector": {
+      "baseFps": 56,
+      "candidateFps": 46,
+      "fpsDeltaPct": -17.86,
+      "drawCallsDelta": 378,
+      "trianglesDelta": 149740,
+      "cpuMedianDeltaMs": 6,
+      "cpuP95DeltaMs": 20.2,
+      "gpuMedianDeltaMs": 0.98,
+      "gpuP95DeltaMs": 8.45,
+      "heapDeltaMB": 130.9
+    },
+    "05-vista-parque-la-rebeca": {
+      "baseFps": 51.6,
+      "candidateFps": 43.2,
+      "fpsDeltaPct": -16.28,
+      "drawCallsDelta": 266,
+      "trianglesDelta": 99552,
+      "cpuMedianDeltaMs": 5.9,
+      "cpuP95DeltaMs": 7.9,
+      "gpuMedianDeltaMs": 1.73,
+      "gpuP95DeltaMs": -6.55,
+      "heapDeltaMB": 20.7
+    },
+    "07-comfamiliar-frente-accesos": {
+      "baseFps": 82.3,
+      "candidateFps": 71.2,
+      "fpsDeltaPct": -13.49,
+      "drawCallsDelta": 105,
+      "trianglesDelta": 25828,
+      "cpuMedianDeltaMs": 0.8,
+      "cpuP95DeltaMs": -0.1,
+      "gpuMedianDeltaMs": -1.88,
+      "gpuP95DeltaMs": 33.63,
+      "heapDeltaMB": 14.2
+    },
+    "02-circunvalar-aproximacion-so": {
+      "baseFps": 41.1,
+      "candidateFps": 46.2,
+      "fpsDeltaPct": 12.41,
+      "drawCallsDelta": 353,
+      "trianglesDelta": 141238,
+      "cpuMedianDeltaMs": 6.9,
+      "cpuP95DeltaMs": 7.3,
+      "gpuMedianDeltaMs": -0.44,
+      "gpuP95DeltaMs": -17.25,
+      "heapDeltaMB": 21.7
+    },
+    "04-peatonal-la-rebeca": {
+      "baseFps": 64.1,
+      "candidateFps": 52.4,
+      "fpsDeltaPct": -18.25,
+      "drawCallsDelta": 190,
+      "trianglesDelta": 74161,
+      "cpuMedianDeltaMs": 4.9,
+      "cpuP95DeltaMs": 13.2,
+      "gpuMedianDeltaMs": 2.86,
+      "gpuP95DeltaMs": -27.23,
+      "heapDeltaMB": 23.6
+    }
+  }
+}

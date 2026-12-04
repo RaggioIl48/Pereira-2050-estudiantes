@@ -1,0 +1,15 @@
+dd1d40b8fcdabd452ca1f37b2b10e08e07a1fa18	ae385446b91ef0ecf16695e36330ad9cad092de4	feat(parque-arboleda): rebuild Parque Arboleda and Circunvalar 3D kit
+7e50f15dc9c30193709d1f1e2d9a4a79acd6919e	dd1d40b8fcdabd452ca1f37b2b10e08e07a1fa18	feat(parque-arboleda): integrate sector layer, terrain conditioning, and colliders
+92fba23b73b5fe693ebe6aaeb2b85da3d1876733	7e50f15dc9c30193709d1f1e2d9a4a79acd6919e	test(parque-arboleda): add QA scripts, unit tests, and E2E verification
+0a1d9d84a99aaeca3a423ce3c70b7d99969db182	92fba23b73b5fe693ebe6aaeb2b85da3d1876733	docs(parque-arboleda): add comparison evidence and Codex road handoff
+abad47be9a2795805105464207fe4c2257d74002	0a1d9d84a99aaeca3a423ce3c70b7d99969db182	feat(facade-kit): add reusable parametric FacadeSpec profiles and zone defaults
+b6b54e20f0913e8fad9dbbda2757090e244c6722	abad47be9a2795805105464207fe4c2257d74002	feat(la-rebeca): add Sede Comfamiliar Ensenanza GLB and corridor recognizable facades
+1abe0ab85d77c137d4788770e5035c9c20efa614	b6b54e20f0913e8fad9dbbda2757090e244c6722	test(la-rebeca): add facade profile tests, GLB validator, comparisons, and Codex handoff
+1c5dd5e7dfc1783effab8024addd1276cf948248	1abe0ab85d77c137d4788770e5035c9c20efa614	fix(parque-arboleda): polish portal glazing, louvers, Calle 5 notch, and front-row facades
+1090cd72fa14be93996e891c7b7a8becd3186e44	1c5dd5e7dfc1783effab8024addd1276cf948248	fix(corridor-facades): brighten glazing, refine Sede La Ensenanza, and polish sector FacadeSpecs
+7406ee21b476a05c0a99cc40c034328d1af53a39	1090cd72fa14be93996e891c7b7a8becd3186e44	docs(evidence): update visual comparisons, benchmarks, and Codex handoff
+76142a2fdbd5ff6028a1aba4459baf85db44335a	0a1d9d84a99aaeca3a423ce3c70b7d99969db182	feat(roads): grade Avenida Circunvalar between Parque Arboleda and Parque La Rebeca
+c0c3de7a04474f3c8b87b3f5311bda37f81c6cb7	7406ee21b476a05c0a99cc40c034328d1af53a39 76142a2fdbd5ff6028a1aba4459baf85db44335a	Merge commit '76142a2' into codex/pereira-2050-circunvalar-final
+17c4901f2b7e6874e65d55f74ff7d8e96694eed5	0a1d9d84a99aaeca3a423ce3c70b7d99969db182	fix(camera): keep navigation cameras outside facades
+055c1c9b7902f530ba84bb3e41db04b55a27c445	c0c3de7a04474f3c8b87b3f5311bda37f81c6cb7 17c4901f2b7e6874e65d55f74ff7d8e96694eed5	Merge camera facade protection into the Circunvalar candidate
+f3a4428c2597e9893c8eec66663f546413cc39dd	055c1c9b7902f530ba84bb3e41db04b55a27c445	Keep mixed-width pavement seams within the Circunvalar corridor

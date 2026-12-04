@@ -1,0 +1,780 @@
+{
+  "capturedAt": "2026-11-25T03:26:54.181Z",
+  "query": "?quality=high&ao=0",
+  "browser": "Chromium 130.0.6723.31",
+  "gpu": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "glArgs": [
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist",
+    "--enable-gpu-rasterization",
+    "--disable-frame-rate-limit",
+    "--disable-gpu-vsync"
+  ],
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1.5
+  },
+  "errors": {
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": []
+  },
+  "sceneCheck": {
+    "gobernacionSectorPresent": true,
+    "landmarksLoaded": {
+      "bld_osm_w152344194": true,
+      "bld_osm_w511368006": true,
+      "bld_osm_w384169725": true,
+      "bld_osm_w909873373": true
+    },
+    "bridgeSubstructures": [
+      "puente-av30-calle17-estructura",
+      "puente-calle17-belalcazar-estructura",
+      "puente-peatonal-ferrocarril",
+      "puente-peatonal-belalcazar"
+    ],
+    "environmentAssets": [
+      "parque-olaya-entorno"
+    ],
+    "urbanElementsCount": 31,
+    "newPlaces": [
+      {
+        "id": "gobernacion-olaya",
+        "found": true
+      },
+      {
+        "id": "instituto-movilidad",
+        "found": true
+      },
+      {
+        "id": "puentes-calle-17",
+        "found": true
+      }
+    ]
+  },
+  "driveResults": [
+    {
+      "name": "1-complejo1-arriba",
+      "timedOut": false,
+      "startPos": {
+        "x": 105.75,
+        "y": -17.556,
+        "z": 661.93
+      },
+      "endPos": {
+        "x": 186.6,
+        "y": -16.494,
+        "z": 592.61
+      },
+      "minY": -17.939,
+      "maxY": -16.4,
+      "maxFrameRise": 0.2657,
+      "maxOffset": 1.21,
+      "travelled": 111.69,
+      "totalLength": 143.29,
+      "elapsedSec": 16.13,
+      "samples": [
+        {
+          "station": 0,
+          "x": 105.75,
+          "y": -17.556,
+          "z": 661.93
+        },
+        {
+          "station": 5.9,
+          "x": 111.57,
+          "y": -17.793,
+          "z": 660.76
+        },
+        {
+          "station": 11.7,
+          "x": 117.15,
+          "y": -17.918,
+          "z": 659.47
+        },
+        {
+          "station": 16.7,
+          "x": 122,
+          "y": -17.913,
+          "z": 658.14
+        },
+        {
+          "station": 22.5,
+          "x": 126.79,
+          "y": -17.804,
+          "z": 655.92
+        },
+        {
+          "station": 28.3,
+          "x": 131.94,
+          "y": -17.595,
+          "z": 652.98
+        },
+        {
+          "station": 34.2,
+          "x": 136.92,
+          "y": -17.138,
+          "z": 649.77
+        },
+        {
+          "station": 40,
+          "x": 142.11,
+          "y": -16.793,
+          "z": 647.11
+        },
+        {
+          "station": 45.1,
+          "x": 146.53,
+          "y": -16.7,
+          "z": 644.85
+        },
+        {
+          "station": 51,
+          "x": 151.38,
+          "y": -16.4,
+          "z": 641.37
+        },
+        {
+          "station": 56.7,
+          "x": 155.54,
+          "y": -16.4,
+          "z": 637.52
+        },
+        {
+          "station": 61.8,
+          "x": 159.37,
+          "y": -16.4,
+          "z": 634.33
+        },
+        {
+          "station": 67.5,
+          "x": 163.19,
+          "y": -16.4,
+          "z": 630.15
+        },
+        {
+          "station": 73.2,
+          "x": 167.15,
+          "y": -16.4,
+          "z": 626.03
+        },
+        {
+          "station": 78.5,
+          "x": 169.94,
+          "y": -16.427,
+          "z": 621.51
+        },
+        {
+          "station": 84.1,
+          "x": 172.83,
+          "y": -16.45,
+          "z": 616.78
+        },
+        {
+          "station": 90,
+          "x": 175.89,
+          "y": -16.463,
+          "z": 611.73
+        },
+        {
+          "station": 95,
+          "x": 178.63,
+          "y": -16.47,
+          "z": 607.48
+        },
+        {
+          "station": 100.6,
+          "x": 181.46,
+          "y": -16.477,
+          "z": 602.74
+        },
+        {
+          "station": 105.9,
+          "x": 184.13,
+          "y": -16.485,
+          "z": 598.1
+        },
+        {
+          "station": 110.9,
+          "x": 186.28,
+          "y": -16.492,
+          "z": 593.54
+        }
+      ],
+      "spawnRoadId": null,
+      "spawnBridge": false
+    },
+    {
+      "name": "2-complejo1-abajo-74583852",
+      "timedOut": false,
+      "startPos": {
+        "x": 151.28,
+        "y": -22.497,
+        "z": 604
+      },
+      "endPos": {
+        "x": 145.69,
+        "y": -23.011,
+        "z": 668.6
+      },
+      "minY": -23.011,
+      "maxY": -22.465,
+      "maxFrameRise": 0.0189,
+      "maxOffset": 0.2,
+      "travelled": 64.91,
+      "totalLength": 140.65,
+      "elapsedSec": 9.94,
+      "samples": [
+        {
+          "station": 6.7,
+          "x": 151.28,
+          "y": -22.497,
+          "z": 604
+        },
+        {
+          "station": 12,
+          "x": 151.21,
+          "y": -22.499,
+          "z": 609.28
+        },
+        {
+          "station": 17.3,
+          "x": 151.14,
+          "y": -22.506,
+          "z": 614.58
+        },
+        {
+          "station": 22.5,
+          "x": 150.91,
+          "y": -22.513,
+          "z": 619.8
+        },
+        {
+          "station": 27.9,
+          "x": 150.37,
+          "y": -22.514,
+          "z": 625.12
+        },
+        {
+          "station": 33.2,
+          "x": 149.6,
+          "y": -22.509,
+          "z": 630.46
+        },
+        {
+          "station": 38.7,
+          "x": 149.01,
+          "y": -22.498,
+          "z": 635.9
+        },
+        {
+          "station": 43.9,
+          "x": 148.37,
+          "y": -22.473,
+          "z": 641.08
+        },
+        {
+          "station": 49,
+          "x": 147.8,
+          "y": -22.467,
+          "z": 646.11
+        },
+        {
+          "station": 54.4,
+          "x": 147.21,
+          "y": -22.501,
+          "z": 651.51
+        },
+        {
+          "station": 59.6,
+          "x": 146.7,
+          "y": -22.59,
+          "z": 656.67
+        },
+        {
+          "station": 64.7,
+          "x": 146.27,
+          "y": -22.733,
+          "z": 661.71
+        },
+        {
+          "station": 69.9,
+          "x": 145.83,
+          "y": -22.93,
+          "z": 666.96
+        }
+      ],
+      "spawnRoadId": null,
+      "spawnBridge": false
+    },
+    {
+      "name": "2b-complejo1-abajo-375276875-probe",
+      "timedOut": false,
+      "startPos": {
+        "x": 171.69,
+        "y": -21.796,
+        "z": 539.5
+      },
+      "endPos": {
+        "x": 163.98,
+        "y": -22.247,
+        "z": 592.09
+      },
+      "minY": -22.601,
+      "maxY": -21.084,
+      "maxFrameRise": 0.6586,
+      "maxOffset": 0.03,
+      "travelled": 53.15,
+      "totalLength": 56.17,
+      "elapsedSec": 12.54,
+      "samples": [
+        {
+          "station": 0,
+          "x": 171.69,
+          "y": -21.796,
+          "z": 539.5
+        },
+        {
+          "station": 5.3,
+          "x": 170.93,
+          "y": -22.166,
+          "z": 544.71
+        },
+        {
+          "station": 10.6,
+          "x": 170.16,
+          "y": -22.379,
+          "z": 549.95
+        },
+        {
+          "station": 15.6,
+          "x": 169.43,
+          "y": -22.478,
+          "z": 554.9
+        },
+        {
+          "station": 20.9,
+          "x": 168.66,
+          "y": -22.488,
+          "z": 560.14
+        },
+        {
+          "station": 26.1,
+          "x": 167.91,
+          "y": -22.513,
+          "z": 565.29
+        },
+        {
+          "station": 31.1,
+          "x": 167.17,
+          "y": -22.584,
+          "z": 570.31
+        },
+        {
+          "station": 36.3,
+          "x": 166.43,
+          "y": -22.598,
+          "z": 575.37
+        },
+        {
+          "station": 41.3,
+          "x": 165.69,
+          "y": -22.071,
+          "z": 580.41
+        },
+        {
+          "station": 46.4,
+          "x": 164.96,
+          "y": -21.575,
+          "z": 585.37
+        },
+        {
+          "station": 51.5,
+          "x": 164.21,
+          "y": -22.087,
+          "z": 590.49
+        }
+      ],
+      "spawnRoadId": null,
+      "spawnBridge": false
+    },
+    {
+      "name": "3-complejo2-arriba",
+      "timedOut": false,
+      "startPos": {
+        "x": 144.9,
+        "y": -30.971,
+        "z": 787.01
+      },
+      "endPos": {
+        "x": 137.63,
+        "y": -32.967,
+        "z": 852.31
+      },
+      "minY": -32.967,
+      "maxY": -30.971,
+      "maxFrameRise": 0.0331,
+      "maxOffset": 0.19,
+      "travelled": 65.71,
+      "totalLength": 117.53,
+      "elapsedSec": 15.29,
+      "samples": [
+        {
+          "station": 7.8,
+          "x": 144.9,
+          "y": -30.971,
+          "z": 787.01
+        },
+        {
+          "station": 12.9,
+          "x": 144.28,
+          "y": -31.552,
+          "z": 792.08
+        },
+        {
+          "station": 18.1,
+          "x": 143.66,
+          "y": -32.143,
+          "z": 797.19
+        },
+        {
+          "station": 23.3,
+          "x": 143.04,
+          "y": -32.428,
+          "z": 802.31
+        },
+        {
+          "station": 28.3,
+          "x": 142.43,
+          "y": -32.482,
+          "z": 807.37
+        },
+        {
+          "station": 33.4,
+          "x": 141.82,
+          "y": -32.536,
+          "z": 812.41
+        },
+        {
+          "station": 38.5,
+          "x": 141.37,
+          "y": -32.591,
+          "z": 817.51
+        },
+        {
+          "station": 43.6,
+          "x": 140.93,
+          "y": -32.646,
+          "z": 822.58
+        },
+        {
+          "station": 48.6,
+          "x": 140.3,
+          "y": -32.699,
+          "z": 827.55
+        },
+        {
+          "station": 53.8,
+          "x": 139.66,
+          "y": -32.754,
+          "z": 832.64
+        },
+        {
+          "station": 58.9,
+          "x": 139.27,
+          "y": -32.808,
+          "z": 837.75
+        },
+        {
+          "station": 64,
+          "x": 138.66,
+          "y": -32.863,
+          "z": 842.83
+        },
+        {
+          "station": 69,
+          "x": 138.22,
+          "y": -32.916,
+          "z": 847.82
+        }
+      ],
+      "spawnRoadId": null,
+      "spawnBridge": false
+    },
+    {
+      "name": "4-complejo2-abajo",
+      "timedOut": false,
+      "startPos": {
+        "x": 108.52,
+        "y": -38.826,
+        "z": 831.16
+      },
+      "endPos": {
+        "x": 175.06,
+        "y": -36.374,
+        "z": 831.21
+      },
+      "minY": -38.897,
+      "maxY": -36.374,
+      "maxFrameRise": 0.2069,
+      "maxOffset": 1.25,
+      "travelled": 67.53,
+      "totalLength": 141.73,
+      "elapsedSec": 12.25,
+      "samples": [
+        {
+          "station": 1.5,
+          "x": 108.52,
+          "y": -38.826,
+          "z": 831.16
+        },
+        {
+          "station": 7,
+          "x": 113.71,
+          "y": -38.89,
+          "z": 829.48
+        },
+        {
+          "station": 13,
+          "x": 119.53,
+          "y": -38.872,
+          "z": 828.09
+        },
+        {
+          "station": 18.7,
+          "x": 125.11,
+          "y": -38.803,
+          "z": 827.32
+        },
+        {
+          "station": 24.4,
+          "x": 130.76,
+          "y": -38.8,
+          "z": 826.88
+        },
+        {
+          "station": 29.9,
+          "x": 136.23,
+          "y": -38.804,
+          "z": 826.74
+        },
+        {
+          "station": 35.4,
+          "x": 141.82,
+          "y": -38.812,
+          "z": 826.84
+        },
+        {
+          "station": 41.4,
+          "x": 147.77,
+          "y": -38.798,
+          "z": 827.25
+        },
+        {
+          "station": 46.5,
+          "x": 152.77,
+          "y": -38.645,
+          "z": 827.7
+        },
+        {
+          "station": 51.7,
+          "x": 158.02,
+          "y": -38.338,
+          "z": 828.25
+        },
+        {
+          "station": 57.3,
+          "x": 163.55,
+          "y": -37.832,
+          "z": 828.76
+        },
+        {
+          "station": 62.3,
+          "x": 168.56,
+          "y": -37.222,
+          "z": 829.46
+        },
+        {
+          "station": 68,
+          "x": 174.12,
+          "y": -36.523,
+          "z": 830.87
+        }
+      ],
+      "spawnRoadId": null,
+      "spawnBridge": false
+    },
+    {
+      "name": "5-calle18-movilidad",
+      "timedOut": false,
+      "startPos": {
+        "x": 64.56,
+        "y": -17.35,
+        "z": 667.17
+      },
+      "endPos": {
+        "x": 53.53,
+        "y": -32.889,
+        "z": 764.88
+      },
+      "minY": -32.889,
+      "maxY": -17.35,
+      "maxFrameRise": 0.8812,
+      "maxOffset": 0.37,
+      "travelled": 98.45,
+      "totalLength": 155.32,
+      "elapsedSec": 14.51,
+      "samples": [
+        {
+          "station": 0,
+          "x": 64.56,
+          "y": -17.35,
+          "z": 667.17
+        },
+        {
+          "station": 5.2,
+          "x": 64.03,
+          "y": -18.12,
+          "z": 672.37
+        },
+        {
+          "station": 10.8,
+          "x": 63.36,
+          "y": -18.978,
+          "z": 677.91
+        },
+        {
+          "station": 16.1,
+          "x": 62.78,
+          "y": -19.826,
+          "z": 683.18
+        },
+        {
+          "station": 22,
+          "x": 62.26,
+          "y": -20.752,
+          "z": 689.03
+        },
+        {
+          "station": 27,
+          "x": 61.66,
+          "y": -21.553,
+          "z": 694.06
+        },
+        {
+          "station": 32.9,
+          "x": 60.96,
+          "y": -22.482,
+          "z": 699.87
+        },
+        {
+          "station": 38.1,
+          "x": 60.34,
+          "y": -23.305,
+          "z": 705.05
+        },
+        {
+          "station": 43.2,
+          "x": 59.74,
+          "y": -24.11,
+          "z": 710.1
+        },
+        {
+          "station": 48.5,
+          "x": 59.11,
+          "y": -24.943,
+          "z": 715.34
+        },
+        {
+          "station": 53.8,
+          "x": 58.48,
+          "y": -25.776,
+          "z": 720.58
+        },
+        {
+          "station": 59.4,
+          "x": 57.79,
+          "y": -26.966,
+          "z": 726.23
+        },
+        {
+          "station": 65.1,
+          "x": 57.13,
+          "y": -26.891,
+          "z": 731.81
+        },
+        {
+          "station": 70.5,
+          "x": 56.58,
+          "y": -28.422,
+          "z": 737.18
+        },
+        {
+          "station": 75.8,
+          "x": 55.88,
+          "y": -29.262,
+          "z": 742.5
+        },
+        {
+          "station": 81.2,
+          "x": 55.15,
+          "y": -30.12,
+          "z": 747.84
+        },
+        {
+          "station": 86.5,
+          "x": 54.51,
+          "y": -30.957,
+          "z": 753.13
+        },
+        {
+          "station": 92.1,
+          "x": 53.97,
+          "y": -31.84,
+          "z": 758.65
+        },
+        {
+          "station": 97.3,
+          "x": 53.56,
+          "y": -32.689,
+          "z": 763.88
+        }
+      ],
+      "spawnRoadId": null,
+      "spawnBridge": false
+    }
+  ],
+  "trafficResult": {
+    "seconds": 5.05,
+    "vehicles": 40,
+    "movedOver3m": 40,
+    "offGroundCount": 0,
+    "maxStepY": 4.592
+  },
+  "editPersistenceResult": {
+    "schemaVersion": 3,
+    "origSnapshot": {
+      "x": 24.150000000000002,
+      "z": 607.465,
+      "rotationDeg": 0
+    },
+    "editedSnapshot": {
+      "x": 29.150000000000002,
+      "z": 612.465,
+      "rotationDeg": 15
+    },
+    "undoneSnapshot": {
+      "x": 24.150000000000002,
+      "z": 607.465,
+      "rotationDeg": 0
+    },
+    "undoRestoredExact": true,
+    "serializedBytes": 23284535,
+    "parseOk": true,
+    "parseErrors": [],
+    "roundTripBuildings": 40055,
+    "roundTripRoads": 9621,
+    "reimportedMatches": true
+  }
+}

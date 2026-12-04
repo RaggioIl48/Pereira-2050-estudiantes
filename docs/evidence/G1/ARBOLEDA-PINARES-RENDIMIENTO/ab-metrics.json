@@ -1,0 +1,2782 @@
+{
+  "browser": "158.0.8127.37",
+  "query": "?quality=low&facades=1&modo=avanzado",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "samples": 3,
+  "warmupMs": 4000,
+  "sampleMs": 5000,
+  "views": {
+    "calle6": {
+      "target": [
+        1133,
+        35,
+        869
+      ],
+      "position": [
+        1136,
+        36,
+        852
+      ],
+      "fov": 61
+    },
+    "club": {
+      "target": [
+        1054,
+        34,
+        855
+      ],
+      "position": [
+        1059,
+        34.6,
+        841
+      ],
+      "fov": 65
+    },
+    "dos-manzanas": {
+      "target": [
+        1084,
+        32,
+        872
+      ],
+      "position": [
+        1118,
+        80,
+        806
+      ],
+      "fov": 52
+    }
+  },
+  "base": {
+    "load": {
+      "worldReadyMs": 33022,
+      "readyMs": 34202,
+      "resources": 115,
+      "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "hasGpuTimer": true,
+      "glb": {
+        "count": 56,
+        "bytes": 7732820
+      },
+      "villaRequest": null
+    },
+    "views": {
+      "calle6": [
+        {
+          "frames": {
+            "n": 465,
+            "mean": 10.755053763440873,
+            "p95": 13.19999999999709
+          },
+          "fps": 92.97954450020984,
+          "cpu": {
+            "n": 465,
+            "mean": 10.223440860932874,
+            "p95": 12.600000023841858
+          },
+          "gpu": {
+            "n": 465,
+            "mean": 4.337340086021506,
+            "p95": 5.89518
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 406,
+              "calls": 233,
+              "triangles": 1465447,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1135.9999999999986,
+                36.00000000000562,
+                851.9999999999778
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 173,
+              "trianglesInFrustum": 122227,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          },
+          "after": {
+            "render": {
+              "frame": 876,
+              "calls": 233,
+              "triangles": 1465447,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1135.9999999999986,
+                36.00000000000562,
+                851.9999999999778
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 173,
+              "trianglesInFrustum": 122227,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          }
+        },
+        {
+          "frames": {
+            "n": 540,
+            "mean": 9.26574074074074,
+            "p95": 11.599999999991269
+          },
+          "fps": 107.92445288298191,
+          "cpu": {
+            "n": 540,
+            "mean": 8.875925926808957,
+            "p95": 11
+          },
+          "gpu": {
+            "n": 540,
+            "mean": 4.179831481481483,
+            "p95": 5.13715
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 1317,
+              "calls": 233,
+              "triangles": 1465447,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1136,
+                36,
+                852
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 173,
+              "trianglesInFrustum": 122227,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          },
+          "after": {
+            "render": {
+              "frame": 1862,
+              "calls": 233,
+              "triangles": 1465447,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1136,
+                36,
+                852
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 173,
+              "trianglesInFrustum": 122227,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          }
+        },
+        {
+          "frames": {
+            "n": 525,
+            "mean": 9.536571428571422,
+            "p95": 11.19999999999709
+          },
+          "fps": 104.85948828569722,
+          "cpu": {
+            "n": 525,
+            "mean": 8.624761906464895,
+            "p95": 10.600000023841858
+          },
+          "gpu": {
+            "n": 525,
+            "mean": 4.120142438095239,
+            "p95": 5.44131
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 2256,
+              "calls": 233,
+              "triangles": 1465447,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1136,
+                36,
+                852
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 173,
+              "trianglesInFrustum": 122227,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          },
+          "after": {
+            "render": {
+              "frame": 2786,
+              "calls": 233,
+              "triangles": 1465447,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1136,
+                36,
+                852
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 173,
+              "trianglesInFrustum": 122227,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          }
+        }
+      ],
+      "club": [
+        {
+          "frames": {
+            "n": 449,
+            "mean": 11.138752783964339,
+            "p95": 13.5
+          },
+          "fps": 89.7766580689023,
+          "cpu": {
+            "n": 449,
+            "mean": 10.589977729293976,
+            "p95": 12.800000011920929
+          },
+          "gpu": {
+            "n": 449,
+            "mean": 4.877181959910911,
+            "p95": 6.71391
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 3100,
+              "calls": 279,
+              "triangles": 1704760,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059.0000000000018,
+                34.60000000000003,
+                840.9999999999994
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 200,
+              "trianglesInFrustum": 150615,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          },
+          "after": {
+            "render": {
+              "frame": 3554,
+              "calls": 279,
+              "triangles": 1704760,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059.0000000000018,
+                34.60000000000003,
+                840.9999999999994
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 200,
+              "trianglesInFrustum": 150615,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          }
+        },
+        {
+          "frames": {
+            "n": 429,
+            "mean": 11.657109557109612,
+            "p95": 15.900000000023283
+          },
+          "fps": 85.7845587794193,
+          "cpu": {
+            "n": 429,
+            "mean": 10.833566433344131,
+            "p95": 15.100000023841858
+          },
+          "gpu": {
+            "n": 429,
+            "mean": 4.666439370629376,
+            "p95": 5.60384
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 3935,
+              "calls": 279,
+              "triangles": 1704760,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059,
+                34.6,
+                841
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 200,
+              "trianglesInFrustum": 150615,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          },
+          "after": {
+            "render": {
+              "frame": 4370,
+              "calls": 279,
+              "triangles": 1704760,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059,
+                34.6,
+                841
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 200,
+              "trianglesInFrustum": 150615,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          }
+        },
+        {
+          "frames": {
+            "n": 520,
+            "mean": 9.622499999999967,
+            "p95": 11.599999999976717
+          },
+          "fps": 103.92309690828823,
+          "cpu": {
+            "n": 520,
+            "mean": 9.250192307967406,
+            "p95": 11.199999988079071
+          },
+          "gpu": {
+            "n": 520,
+            "mean": 4.27735526923077,
+            "p95": 4.60648
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 4707,
+              "calls": 279,
+              "triangles": 1704760,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059,
+                34.6,
+                841
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 200,
+              "trianglesInFrustum": 150615,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          },
+          "after": {
+            "render": {
+              "frame": 5232,
+              "calls": 279,
+              "triangles": 1704760,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059,
+                34.6,
+                841
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1034,
+              "inFrustum": 200,
+              "trianglesInFrustum": 150615,
+              "instancedMeshes": 32
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          }
+        }
+      ],
+      "dos-manzanas": [
+        {
+          "frames": {
+            "n": 431,
+            "mean": 11.624129930394432,
+            "p95": 18.599999999976717
+          },
+          "fps": 86.02794411177645,
+          "cpu": {
+            "n": 431,
+            "mean": 10.843619491550596,
+            "p95": 15.600000023841858
+          },
+          "gpu": {
+            "n": 407,
+            "mean": 5.135209705159706,
+            "p95": 5.60696
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 5585,
+              "calls": 171,
+              "triangles": 1632967,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118.0000000000027,
+                80.00000000000009,
+                805.9999999999978
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1027,
+              "inFrustum": 105,
+              "trianglesInFrustum": 142641,
+              "instancedMeshes": 25
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          },
+          "after": {
+            "render": {
+              "frame": 6023,
+              "calls": 171,
+              "triangles": 1632967,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118.0000000000027,
+                80.00000000000009,
+                805.9999999999978
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1027,
+              "inFrustum": 105,
+              "trianglesInFrustum": 142641,
+              "instancedMeshes": 25
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          }
+        },
+        {
+          "frames": {
+            "n": 262,
+            "mean": 19.216030534351166,
+            "p95": 46.10000000000582
+          },
+          "fps": 52.03988400270125,
+          "cpu": {
+            "n": 262,
+            "mean": 16.825954197017293,
+            "p95": 31
+          },
+          "gpu": {
+            "n": 245,
+            "mean": 7.493544204081635,
+            "p95": 19.02781
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 6309,
+              "calls": 171,
+              "triangles": 1632967,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118,
+                80,
+                806
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1027,
+              "inFrustum": 105,
+              "trianglesInFrustum": 142641,
+              "instancedMeshes": 25
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          },
+          "after": {
+            "render": {
+              "frame": 6579,
+              "calls": 171,
+              "triangles": 1632967,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118,
+                80,
+                806
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1027,
+              "inFrustum": 105,
+              "trianglesInFrustum": 142641,
+              "instancedMeshes": 25
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          }
+        },
+        {
+          "frames": {
+            "n": 299,
+            "mean": 16.742140468227404,
+            "p95": 35.70000000001164
+          },
+          "fps": 59.729519167382556,
+          "cpu": {
+            "n": 299,
+            "mean": 15.893311036270996,
+            "p95": 23.400000035762787
+          },
+          "gpu": {
+            "n": 254,
+            "mean": 10.620753385826774,
+            "p95": 29.28669
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 6817,
+              "calls": 171,
+              "triangles": 1632967,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118,
+                80,
+                806
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1027,
+              "inFrustum": 105,
+              "trianglesInFrustum": 142641,
+              "instancedMeshes": 25
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          },
+          "after": {
+            "render": {
+              "frame": 7121,
+              "calls": 171,
+              "triangles": 1632967,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118,
+                80,
+                806
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1027,
+              "inFrustum": 105,
+              "trianglesInFrustum": 142641,
+              "instancedMeshes": 25
+            },
+            "villa": null,
+            "villaApproach": null,
+            "resources": 115
+          }
+        }
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/index-BYLukI4O.css",
+      "/assets/index-CeZHcHx6.js",
+      "/data/pereira-ampliada/terrain.bin",
+      "/data/pereira-ampliada/world.json",
+      "/textures/asphalt_02/normal.jpg",
+      "/textures/asphalt_02/arm.jpg",
+      "/textures/asphalt_02/diff.jpg",
+      "/textures/sky_1k.hdr",
+      "/data/pereira-ampliada/sectors/oriente/sector.json",
+      "/data/pereira-ampliada/sectors/oriente/east.bin",
+      "/data/pereira-ampliada/sectors/calle-3e-este/east.bin",
+      "/data/pereira-ampliada/sectors/calle-3e-este/sector.json",
+      "/data/pereira-ampliada/sectors/oriente-contiguo/east.bin",
+      "/data/pereira-ampliada/sectors/oriente-contiguo/sector.json",
+      "/models/zones/parque-arboleda/collision-manifest.json",
+      "/textures/street-kit/textures-manifest.json",
+      "/models/zones/la-rebeca/collision-manifest.json",
+      "/models/zones/parque-arboleda/manifest.json",
+      "/models/zones/la-rebeca/manifest.json",
+      "/models/zones/circunvalar/edificio-capitol-circunvalar.glb",
+      "/models/zones/ciudad-victoria/exito-victoria.glb",
+      "/models/zones/ciudad-victoria/estacion-victoria.glb",
+      "/models/zones/gobernacion/gobernacion-anexo-asamblea.glb",
+      "/models/zones/gobernacion/gobernacion-risaralda.glb",
+      "/models/zones/ciudad-victoria/centro-comercial-victoria.glb",
+      "/models/zones/ciudad-victoria/lucy-tejada.glb",
+      "/models/zones/gobernacion/instituto-movilidad.glb",
+      "/models/zones/ciudad-victoria/iglesia-san-jose.glb",
+      "/models/zones/ciudad-victoria/torre-central.glb",
+      "/models/zones/la-rebeca/clinica-comfamiliar.glb",
+      "/models/zones/gobernacion/estacion-ferrocarril-olaya.glb",
+      "/models/zones/la-rebeca/urgencias-comfamiliar.glb",
+      "/models/zones/la-rebeca/la-rebeca-mall-plaza.glb",
+      "/models/zones/parque-arboleda/east-corner-calle5.glb",
+      "/models/zones/la-rebeca-corridor/sede-comfamiliar-ensenanza.glb",
+      "/models/modular-buildings/vivienda-ladrillo-3p.glb",
+      "/models/zones/parque-arboleda/south-circunvalar-plaza.glb",
+      "/models/modular-buildings/vivienda-ladrillo-3p.glb",
+      "/models/modular-buildings/vivienda-ladrillo-3p.glb",
+      "/models/zones/parque-arboleda/west-torre-malaga.glb",
+      "/models/zones/parque-arboleda/parque-arboleda.glb",
+      "/models/modular-buildings/comercial-locales-3p.glb",
+      "/models/modular-buildings/comercial-locales-3p.glb",
+      "/models/modular-buildings/concreto-moderno-5p.glb",
+      "/models/modular-buildings/comercial-locales-3p.glb",
+      "/models/zones/la-rebeca/manifest.json",
+      "/models/zones/parque-arboleda/manifest.json",
+      "/models/zones/circunvalar/manifest.json",
+      "/models/zones/gobernacion/manifest.json",
+      "/textures/cobblestone_floor_08/normal.jpg",
+      "/models/zones/ciudad-victoria/plaza-civica-ciudad-victoria.glb",
+      "/textures/concrete_wall_008/arm.jpg",
+      "/textures/cobblestone_floor_08/arm.jpg",
+      "/textures/cobblestone_floor_08/diff.jpg",
+      "/textures/plastered_wall_04/diff.jpg",
+      "/textures/concrete_wall_008/diff.jpg",
+      "/textures/concrete_wall_008/normal.jpg",
+      "/textures/plastered_wall_04/arm.jpg",
+      "/textures/roof_tiles_14/arm.jpg",
+      "/textures/plastered_wall_04/normal.jpg",
+      "/textures/roof_tiles_14/normal.jpg",
+      "/models/plaza-bolivar/cathedral.glb",
+      "/textures/roof_tiles_14/diff.jpg",
+      "/textures/red_brick_03/diff.jpg",
+      "/textures/red_brick_03/arm.jpg",
+      "/assets/gobernacionStructureColliders-sw28P-Wy.js",
+      "/textures/red_brick_03/normal.jpg",
+      "/models/plaza-bolivar/bolivar-desnudo.glb",
+      "/textures/street-kit/pereira_asphalt_aged/diff.jpg",
+      "/textures/street-kit/pereira_asphalt_urban/diff.jpg",
+      "/textures/street-kit/pereira_asphalt_aged/normal.jpg",
+      "/textures/street-kit/pereira_asphalt_urban/normal.jpg",
+      "/textures/street-kit/pereira_asphalt_aged/arm.jpg",
+      "/textures/street-kit/pereira_asphalt_urban/arm.jpg",
+      "/textures/street-kit/pereira_sidewalk_concrete/arm.jpg",
+      "/textures/street-kit/pereira_sidewalk_concrete/normal.jpg",
+      "/textures/street-kit/pereira_sidewalk_concrete/diff.jpg",
+      "/textures/street-kit/pereira_curb_gutter/diff.jpg",
+      "/textures/street-kit/pereira_curb_gutter/arm.jpg",
+      "/textures/street-kit/decals/decal_paso_cebra.png",
+      "/textures/street-kit/decals/decal_linea_carril_blanca_discontinua.png",
+      "/textures/street-kit/pereira_curb_gutter/normal.jpg",
+      "/textures/street-kit/decals/decal_linea_doble_amarilla.png",
+      "/models/urban-elements/catalog.json",
+      "/models/zones/circunvalar/parque-la-julia.glb",
+      "/models/zones/gobernacion/puente-calle17-belalcazar-estructura.glb",
+      "/models/zones/circunvalar/parque-fundadores-prometeo.glb",
+      "/models/zones/la-rebeca/parque-la-rebeca.glb",
+      "/models/zones/gobernacion/parque-olaya-entorno.glb",
+      "/models/zones/gobernacion/puente-peatonal-ferrocarril.glb",
+      "/models/zones/gobernacion/puente-av30-calle17-estructura.glb",
+      "/models/zones/la-rebeca/parque-popular-modelo.glb",
+      "/models/zones/gobernacion/puente-peatonal-belalcazar.glb",
+      "/models/zones/la-rebeca/comfamiliar-corredor-accesos.glb",
+      "/models/zones/parque-arboleda/parque-arboleda-entorno.glb",
+      "/models/urban-elements/arbol-guayacan-amarillo.glb",
+      "/models/urban-elements/arbol-guayacan-rosado.glb",
+      "/models/urban-elements/punto-ecologico-reciclaje.glb",
+      "/models/urban-elements/luminaria-avenida-simple.glb",
+      "/models/urban-elements/luminaria-avenida-doble.glb",
+      "/models/urban-elements/jardinera-anden-compacta.glb",
+      "/models/urban-elements/paradero-avenida-cubierto.glb",
+      "/models/urban-elements/arbol-urbano-alcorque.glb",
+      "/models/urban-elements/semaforo-peatonal-cruce.glb",
+      "/models/urban-elements/baranda-peatonal-avenida.glb",
+      "/models/urban-elements/vitrina-comercial-modular.glb",
+      "/models/urban-elements/acceso-comercial-toldo.glb",
+      "/models/urban-elements/cicloparqueadero-modular.glb",
+      "/models/urban-elements/aviso-fachada-caja-luz.glb",
+      "/models/urban-elements/aviso-bandera-comercial.glb",
+      "/models/urban-elements/semaforo-avenida-mensula.glb",
+      "/textures/patterned_paving_02/normal.jpg",
+      "/textures/patterned_paving_02/diff.jpg",
+      "/textures/patterned_paving_02/arm.jpg"
+    ]
+  },
+  "candidate": {
+    "load": {
+      "worldReadyMs": 33317,
+      "readyMs": 36387,
+      "resources": 116,
+      "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "hasGpuTimer": true,
+      "glb": {
+        "count": 57,
+        "bytes": 7871940
+      },
+      "villaRequest": {
+        "name": "http://pinares-benchmark.test/models/zones/arboleda-pinares/villa-italia.glb",
+        "entryType": "resource",
+        "startTime": 21062.600000023842,
+        "duration": 101.89999997615814,
+        "navigationId": 5115,
+        "initiatorType": "fetch",
+        "deliveryType": "",
+        "nextHopProtocol": "",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "",
+        "contentEncoding": "",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 21062.600000023842,
+        "domainLookupStart": 21062.600000023842,
+        "domainLookupEnd": 21062.600000023842,
+        "connectStart": 21062.600000023842,
+        "secureConnectionStart": 0,
+        "connectEnd": 21062.600000023842,
+        "requestStart": 21062.600000023842,
+        "responseStart": 21164.5,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 0,
+        "responseEnd": 21164.5,
+        "transferSize": 139420,
+        "encodedBodySize": 139120,
+        "decodedBodySize": 139120,
+        "responseStatus": 200,
+        "serverTiming": []
+      }
+    },
+    "views": {
+      "calle6": [
+        {
+          "frames": {
+            "n": 502,
+            "mean": 9.964541832669331,
+            "p95": 12.099999999998545
+          },
+          "fps": 100.3558434288912,
+          "cpu": {
+            "n": 502,
+            "mean": 9.521115538371037,
+            "p95": 11.400000035762787
+          },
+          "gpu": {
+            "n": 502,
+            "mean": 5.371991673306776,
+            "p95": 7.16415
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 452,
+              "calls": 252,
+              "triangles": 1471013,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1135.9999999999986,
+                36.00000000000562,
+                851.9999999999778
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 183,
+              "trianglesInFrustum": 126897,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          },
+          "after": {
+            "render": {
+              "frame": 959,
+              "calls": 252,
+              "triangles": 1471013,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1135.9999999999986,
+                36.00000000000562,
+                851.9999999999778
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 183,
+              "trianglesInFrustum": 126897,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          }
+        },
+        {
+          "frames": {
+            "n": 586,
+            "mean": 8.5344709897611,
+            "p95": 10.30000000000291
+          },
+          "fps": 117.17187874910012,
+          "cpu": {
+            "n": 586,
+            "mean": 8.002730374246735,
+            "p95": 9.700000047683716
+          },
+          "gpu": {
+            "n": 586,
+            "mean": 4.965119402730372,
+            "p95": 6.33777
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 1345,
+              "calls": 252,
+              "triangles": 1471013,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1136,
+                36,
+                852
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 183,
+              "trianglesInFrustum": 126897,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          },
+          "after": {
+            "render": {
+              "frame": 1936,
+              "calls": 252,
+              "triangles": 1471013,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1136,
+                36,
+                852
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 183,
+              "trianglesInFrustum": 126897,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          }
+        },
+        {
+          "frames": {
+            "n": 433,
+            "mean": 11.571593533487299,
+            "p95": 13.19999999999709
+          },
+          "fps": 86.41852110567808,
+          "cpu": {
+            "n": 433,
+            "mean": 10.325404155199301,
+            "p95": 12.400000035762787
+          },
+          "gpu": {
+            "n": 433,
+            "mean": 5.7012087528868385,
+            "p95": 7.54937
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 2360,
+              "calls": 252,
+              "triangles": 1471013,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1136,
+                36,
+                852
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 183,
+              "trianglesInFrustum": 126897,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          },
+          "after": {
+            "render": {
+              "frame": 2798,
+              "calls": 252,
+              "triangles": 1471013,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1136,
+                36,
+                852
+              ],
+              "target": [
+                1133,
+                35,
+                869
+              ],
+              "fov": 61
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 183,
+              "trianglesInFrustum": 126897,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          }
+        }
+      ],
+      "club": [
+        {
+          "frames": {
+            "n": 538,
+            "mean": 9.293680297397769,
+            "p95": 11.5
+          },
+          "fps": 107.6,
+          "cpu": {
+            "n": 538,
+            "mean": 8.854089219995592,
+            "p95": 10.900000035762787
+          },
+          "gpu": {
+            "n": 538,
+            "mean": 5.627235315985132,
+            "p95": 6.95007
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 3128,
+              "calls": 301,
+              "triangles": 1712658,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059.0000000000018,
+                34.60000000000003,
+                840.9999999999994
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 204,
+              "trianglesInFrustum": 158513,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          },
+          "after": {
+            "render": {
+              "frame": 3671,
+              "calls": 301,
+              "triangles": 1712658,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059.0000000000018,
+                34.60000000000003,
+                840.9999999999994
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 204,
+              "trianglesInFrustum": 158513,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          }
+        },
+        {
+          "frames": {
+            "n": 433,
+            "mean": 11.564434180138555,
+            "p95": 13
+          },
+          "fps": 86.4720214083158,
+          "cpu": {
+            "n": 433,
+            "mean": 10.281986145306956,
+            "p95": 12.099999964237213
+          },
+          "gpu": {
+            "n": 433,
+            "mean": 6.21168602771363,
+            "p95": 7.9507
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 4040,
+              "calls": 301,
+              "triangles": 1712658,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059,
+                34.6,
+                841
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 204,
+              "trianglesInFrustum": 158513,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          },
+          "after": {
+            "render": {
+              "frame": 4478,
+              "calls": 301,
+              "triangles": 1712658,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059,
+                34.6,
+                841
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 204,
+              "trianglesInFrustum": 158513,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          }
+        },
+        {
+          "frames": {
+            "n": 473,
+            "mean": 10.596194503171247,
+            "p95": 13.300000000017462
+          },
+          "fps": 94.37350359138068,
+          "cpu": {
+            "n": 473,
+            "mean": 10.124524311459846,
+            "p95": 12.800000011920929
+          },
+          "gpu": {
+            "n": 473,
+            "mean": 5.595768266384778,
+            "p95": 6.14828
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 4871,
+              "calls": 301,
+              "triangles": 1712658,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059,
+                34.6,
+                841
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 204,
+              "trianglesInFrustum": 158513,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          },
+          "after": {
+            "render": {
+              "frame": 5350,
+              "calls": 301,
+              "triangles": 1712658,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 139,
+                "hidden": 0
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1059,
+                34.6,
+                841
+              ],
+              "target": [
+                1054,
+                34,
+                855
+              ],
+              "fov": 65
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1044,
+              "inFrustum": 204,
+              "trianglesInFrustum": 158513,
+              "instancedMeshes": 32
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 0,
+              "trianglesInFrustum": 0,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          }
+        }
+      ],
+      "dos-manzanas": [
+        {
+          "frames": {
+            "n": 376,
+            "mean": 13.325797872340425,
+            "p95": 18.300000000017462
+          },
+          "fps": 75.04241093703223,
+          "cpu": {
+            "n": 376,
+            "mean": 12.390691491993184,
+            "p95": 17.400000035762787
+          },
+          "gpu": {
+            "n": 376,
+            "mean": 6.480750425531913,
+            "p95": 7.50175
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 5669,
+              "calls": 201,
+              "triangles": 1643827,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118.0000000000027,
+                80.00000000000009,
+                805.9999999999978
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1037,
+              "inFrustum": 116,
+              "trianglesInFrustum": 152605,
+              "instancedMeshes": 25
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          },
+          "after": {
+            "render": {
+              "frame": 6051,
+              "calls": 201,
+              "triangles": 1643827,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118.0000000000027,
+                80.00000000000009,
+                805.9999999999978
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1037,
+              "inFrustum": 116,
+              "trianglesInFrustum": 152605,
+              "instancedMeshes": 25
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          }
+        },
+        {
+          "frames": {
+            "n": 396,
+            "mean": 12.628535353535339,
+            "p95": 16.29999999998836
+          },
+          "fps": 79.18574656561827,
+          "cpu": {
+            "n": 396,
+            "mean": 12.082575756793071,
+            "p95": 15.899999976158142
+          },
+          "gpu": {
+            "n": 395,
+            "mean": 6.430441063291143,
+            "p95": 6.66216
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 6375,
+              "calls": 201,
+              "triangles": 1643827,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118,
+                80,
+                806
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1037,
+              "inFrustum": 116,
+              "trianglesInFrustum": 152605,
+              "instancedMeshes": 25
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          },
+          "after": {
+            "render": {
+              "frame": 6779,
+              "calls": 201,
+              "triangles": 1643827,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118,
+                80,
+                806
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1037,
+              "inFrustum": 116,
+              "trianglesInFrustum": 152605,
+              "instancedMeshes": 25
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          }
+        },
+        {
+          "frames": {
+            "n": 258,
+            "mean": 19.40155038759681,
+            "p95": 21.60000000000582
+          },
+          "fps": 51.542272654627055,
+          "cpu": {
+            "n": 258,
+            "mean": 18.581782946983974,
+            "p95": 19.700000047683716
+          },
+          "gpu": {
+            "n": 8,
+            "mean": 42.222671250000005,
+            "p95": 82.67407
+          },
+          "reactCommits": 0,
+          "resourcesLoaded": 0,
+          "before": {
+            "render": {
+              "frame": 7037,
+              "calls": 201,
+              "triangles": 1643827,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118,
+                80,
+                806
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1037,
+              "inFrustum": 116,
+              "trianglesInFrustum": 152605,
+              "instancedMeshes": 25
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          },
+          "after": {
+            "render": {
+              "frame": 7300,
+              "calls": 201,
+              "triangles": 1643827,
+              "points": 0,
+              "lines": 0
+            },
+            "sectors": {
+              "roads": {
+                "cells": 176,
+                "cellSize": 500,
+                "near": 37,
+                "far": 138,
+                "hidden": 1
+              }
+            },
+            "shadows": false,
+            "dpr": 1,
+            "drawingBuffer": [
+              1280,
+              680
+            ],
+            "camera": {
+              "position": [
+                1118,
+                80,
+                806
+              ],
+              "target": [
+                1084,
+                32,
+                872
+              ],
+              "fov": 52
+            },
+            "terrain": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 827204,
+              "instancedMeshes": 0
+            },
+            "buildings": {
+              "meshes": 1037,
+              "inFrustum": 116,
+              "trianglesInFrustum": 152605,
+              "instancedMeshes": 25
+            },
+            "villa": {
+              "meshes": 7,
+              "inFrustum": 7,
+              "trianglesInFrustum": 1964,
+              "instancedMeshes": 0
+            },
+            "villaApproach": {
+              "meshes": 1,
+              "inFrustum": 1,
+              "trianglesInFrustum": 896,
+              "instancedMeshes": 0
+            },
+            "resources": 116
+          }
+        }
+      ]
+    },
+    "errors": [],
+    "requests": [
+      "/",
+      "/assets/index-BYLukI4O.css",
+      "/assets/index-CJ7WvUAu.js",
+      "/data/pereira-ampliada/terrain.bin",
+      "/data/pereira-ampliada/world.json",
+      "/textures/asphalt_02/diff.jpg",
+      "/textures/asphalt_02/normal.jpg",
+      "/textures/asphalt_02/arm.jpg",
+      "/textures/sky_1k.hdr",
+      "/data/pereira-ampliada/sectors/oriente/sector.json",
+      "/data/pereira-ampliada/sectors/oriente/east.bin",
+      "/data/pereira-ampliada/sectors/calle-3e-este/sector.json",
+      "/data/pereira-ampliada/sectors/calle-3e-este/east.bin",
+      "/data/pereira-ampliada/sectors/oriente-contiguo/east.bin",
+      "/data/pereira-ampliada/sectors/oriente-contiguo/sector.json",
+      "/models/zones/la-rebeca/manifest.json",
+      "/models/zones/la-rebeca/collision-manifest.json",
+      "/models/zones/parque-arboleda/collision-manifest.json",
+      "/textures/street-kit/textures-manifest.json",
+      "/models/zones/arboleda-pinares/villa-italia.glb",
+      "/models/zones/circunvalar/edificio-capitol-circunvalar.glb",
+      "/models/zones/ciudad-victoria/exito-victoria.glb",
+      "/models/zones/ciudad-victoria/torre-central.glb",
+      "/models/zones/parque-arboleda/manifest.json",
+      "/models/zones/ciudad-victoria/iglesia-san-jose.glb",
+      "/models/zones/ciudad-victoria/centro-comercial-victoria.glb",
+      "/models/zones/ciudad-victoria/lucy-tejada.glb",
+      "/models/zones/gobernacion/gobernacion-anexo-asamblea.glb",
+      "/models/zones/gobernacion/gobernacion-risaralda.glb",
+      "/models/zones/gobernacion/instituto-movilidad.glb",
+      "/models/zones/la-rebeca-corridor/sede-comfamiliar-ensenanza.glb",
+      "/models/zones/gobernacion/estacion-ferrocarril-olaya.glb",
+      "/models/zones/la-rebeca/la-rebeca-mall-plaza.glb",
+      "/models/zones/parque-arboleda/west-torre-malaga.glb",
+      "/models/zones/parque-arboleda/parque-arboleda.glb",
+      "/models/zones/parque-arboleda/east-corner-calle5.glb",
+      "/models/zones/parque-arboleda/south-circunvalar-plaza.glb",
+      "/models/modular-buildings/vivienda-ladrillo-3p.glb",
+      "/models/modular-buildings/vivienda-ladrillo-3p.glb",
+      "/models/modular-buildings/vivienda-ladrillo-3p.glb",
+      "/models/modular-buildings/comercial-locales-3p.glb",
+      "/models/modular-buildings/comercial-locales-3p.glb",
+      "/models/modular-buildings/comercial-locales-3p.glb",
+      "/models/zones/ciudad-victoria/plaza-civica-ciudad-victoria.glb",
+      "/models/zones/gobernacion/manifest.json",
+      "/models/modular-buildings/concreto-moderno-5p.glb",
+      "/models/zones/la-rebeca/urgencias-comfamiliar.glb",
+      "/models/zones/la-rebeca/manifest.json",
+      "/models/zones/parque-arboleda/manifest.json",
+      "/models/zones/circunvalar/manifest.json",
+      "/textures/cobblestone_floor_08/arm.jpg",
+      "/textures/concrete_wall_008/diff.jpg",
+      "/textures/cobblestone_floor_08/diff.jpg",
+      "/textures/concrete_wall_008/arm.jpg",
+      "/models/zones/la-rebeca/clinica-comfamiliar.glb",
+      "/textures/plastered_wall_04/diff.jpg",
+      "/textures/plastered_wall_04/normal.jpg",
+      "/textures/concrete_wall_008/normal.jpg",
+      "/textures/roof_tiles_14/arm.jpg",
+      "/textures/plastered_wall_04/arm.jpg",
+      "/textures/roof_tiles_14/diff.jpg",
+      "/models/zones/ciudad-victoria/estacion-victoria.glb",
+      "/textures/red_brick_03/normal.jpg",
+      "/textures/roof_tiles_14/normal.jpg",
+      "/assets/gobernacionStructureColliders-sw28P-Wy.js",
+      "/textures/red_brick_03/diff.jpg",
+      "/models/plaza-bolivar/cathedral.glb",
+      "/textures/cobblestone_floor_08/normal.jpg",
+      "/textures/red_brick_03/arm.jpg",
+      "/models/plaza-bolivar/bolivar-desnudo.glb",
+      "/textures/street-kit/pereira_asphalt_urban/normal.jpg",
+      "/textures/street-kit/pereira_asphalt_urban/diff.jpg",
+      "/textures/street-kit/pereira_asphalt_urban/arm.jpg",
+      "/textures/street-kit/pereira_asphalt_aged/diff.jpg",
+      "/textures/street-kit/pereira_asphalt_aged/normal.jpg",
+      "/textures/street-kit/pereira_asphalt_aged/arm.jpg",
+      "/textures/street-kit/pereira_sidewalk_concrete/diff.jpg",
+      "/textures/street-kit/pereira_sidewalk_concrete/normal.jpg",
+      "/textures/street-kit/pereira_curb_gutter/normal.jpg",
+      "/textures/street-kit/pereira_sidewalk_concrete/arm.jpg",
+      "/textures/street-kit/pereira_curb_gutter/arm.jpg",
+      "/textures/street-kit/pereira_curb_gutter/diff.jpg",
+      "/textures/street-kit/decals/decal_linea_carril_blanca_discontinua.png",
+      "/textures/street-kit/decals/decal_paso_cebra.png",
+      "/textures/street-kit/decals/decal_linea_doble_amarilla.png",
+      "/models/urban-elements/catalog.json",
+      "/models/zones/circunvalar/parque-fundadores-prometeo.glb",
+      "/models/zones/circunvalar/parque-la-julia.glb",
+      "/models/zones/gobernacion/puente-av30-calle17-estructura.glb",
+      "/models/zones/gobernacion/puente-calle17-belalcazar-estructura.glb",
+      "/models/zones/gobernacion/puente-peatonal-ferrocarril.glb",
+      "/models/zones/gobernacion/parque-olaya-entorno.glb",
+      "/models/zones/gobernacion/puente-peatonal-belalcazar.glb",
+      "/models/zones/la-rebeca/parque-la-rebeca.glb",
+      "/models/zones/la-rebeca/parque-popular-modelo.glb",
+      "/models/zones/parque-arboleda/parque-arboleda-entorno.glb",
+      "/models/zones/la-rebeca/comfamiliar-corredor-accesos.glb",
+      "/models/urban-elements/luminaria-avenida-doble.glb",
+      "/models/urban-elements/semaforo-avenida-mensula.glb",
+      "/models/urban-elements/paradero-avenida-cubierto.glb",
+      "/models/urban-elements/baranda-peatonal-avenida.glb",
+      "/models/urban-elements/arbol-guayacan-amarillo.glb",
+      "/models/urban-elements/luminaria-avenida-simple.glb",
+      "/models/urban-elements/arbol-guayacan-rosado.glb",
+      "/models/urban-elements/semaforo-peatonal-cruce.glb",
+      "/models/urban-elements/arbol-urbano-alcorque.glb",
+      "/models/urban-elements/acceso-comercial-toldo.glb",
+      "/models/urban-elements/punto-ecologico-reciclaje.glb",
+      "/models/urban-elements/cicloparqueadero-modular.glb",
+      "/models/urban-elements/aviso-bandera-comercial.glb",
+      "/models/urban-elements/vitrina-comercial-modular.glb",
+      "/models/urban-elements/jardinera-anden-compacta.glb",
+      "/models/urban-elements/aviso-fachada-caja-luz.glb",
+      "/textures/patterned_paving_02/arm.jpg",
+      "/textures/patterned_paving_02/normal.jpg",
+      "/textures/patterned_paving_02/diff.jpg"
+    ]
+  }
+}

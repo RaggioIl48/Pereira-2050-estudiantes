@@ -1,0 +1,29 @@
+{
+  "id": "san-jose-pereira-plaza-v1",
+  "source": {
+    "attribution": "Pereira Plaza: © OpenStreetMap contributors (way 128799665, ODbL)",
+    "osmWayId": 128799665,
+    "url": "https://www.openstreetmap.org/way/128799665",
+    "retrieved": "2026-12-03",
+    "heightNote": "Height estimated from street photos; OSM has no height."
+  },
+  "buildings": [
+    {
+      "id": "bld_osm_w128799665",
+      "osmId": 128799665,
+      "type": "comercial",
+      "label": "Centro Comercial Pereira Plaza",
+      "height": 16,
+      "heightSource": "default",
+      "footprint": [
+        { "x": 310.1, "z": 666.9 }, { "x": 303.3, "z": 666.3 }, { "x": 294.7, "z": 655.2 }, { "x": 289.7, "z": 654.7 },
+        { "x": 288.6, "z": 653.3 }, { "x": 285.8, "z": 653.0 }, { "x": 280.9, "z": 656.9 }, { "x": 276.4, "z": 651.5 },
+        { "x": 272.6, "z": 647.1 }, { "x": 265.0, "z": 646.4 }, { "x": 263.9, "z": 658.9 }, { "x": 268.5, "z": 665.9 },
+        { "x": 264.9, "z": 696.7 }, { "x": 259.4, "z": 701.0 }, { "x": 254.7, "z": 739.9 }, { "x": 319.9, "z": 748.2 },
+        { "x": 325.6, "z": 747.8 }, { "x": 330.6, "z": 745.9 }, { "x": 334.3, "z": 742.8 }, { "x": 337.2, "z": 738.0 },
+        { "x": 340.5, "z": 738.0 }, { "x": 341.9, "z": 723.4 }, { "x": 347.1, "z": 706.8 }, { "x": 348.8, "z": 706.9 },
+        { "x": 362.5, "z": 660.2 }, { "x": 339.1, "z": 658.1 }, { "x": 334.2, "z": 657.6 }, { "x": 323.9, "z": 656.6 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "generatedAt": "2026-11-26T13:47:13.150Z",
+  "findings": [
+    {
+      "category": "C",
+      "id": "car-side-overlaps-wall",
+      "building": "bld_osm_w128799666",
+      "cornersInsideMax": 2,
+      "stillMoving": true
+    },
+    {
+      "category": "C",
+      "id": "car-corner-penetrates-wall-at-angle",
+      "building": "bld_osm_w128799666",
+      "maxCornerDepthM": 0.38,
+      "stopped": true
+    },
+    {
+      "category": "D",
+      "id": "footprints-thinner-than-one-step",
+      "count": 0,
+      "stepM": 1.1
+    },
+    {
+      "category": "C",
+      "id": "drives-off-bridge-edge",
+      "roadId": "road_osm_78604350",
+      "leftDeckAtStep": 12,
+      "deckY": -32.4,
+      "endY": -32.14,
+      "maxDropPerStepM": 0.18,
+      "fallM": 0.22
+    },
+    {
+      "category": "C",
+      "id": "drives-off-bridge-edge",
+      "roadId": "road_osm_74583321",
+      "leftDeckAtStep": 13,
+      "deckY": -16.4,
+      "endY": -22.38,
+      "maxDropPerStepM": 3.05,
+      "fallM": 7.11
+    },
+    {
+      "category": "C",
+      "id": "drives-off-bridge-edge",
+      "roadId": "road_osm_560110755",
+      "leftDeckAtStep": 5,
+      "deckY": -16.5,
+      "endY": -22.71,
+      "maxDropPerStepM": 3.2,
+      "fallM": 6.36
+    },
+    {
+      "category": "D",
+      "id": "surface-not-on-own-road",
+      "metres": 64,
+      "roads": {
+        "road_osm_74582875": 2,
+        "road_osm_74583523": 14,
+        "road_osm_74583565": 5,
+        "road_osm_76224579": 1,
+        "road_osm_76225039": 1,
+        "road_osm_76226144": 1,
+        "road_osm_78603511": 1,
+        "road_osm_78604045": 1,
+        "road_osm_78604349": 1,
+        "road_osm_375276875": 10,
+        "road_osm_375277406": 1,
+        "road_osm_511368007": 1,
+        "road_osm_511368008": 1,
+        "road_osm_528482281": 1,
+        "road_osm_541071272": 1,
+        "road_osm_541181972": 1,
+        "road_osm_541181973": 1,
+        "road_osm_541181976": 1,
+        "road_osm_907982449": 2,
+        "road_osm_909822463": 2,
+        "road_osm_1008330442": 2,
+        "road_osm_1053062673": 12,
+        "road_osm_1569644059": 1
+      },
+      "first": [
+        {
+          "roadId": "road_osm_74582875",
+          "bridge": false,
+          "station": 140,
+          "x": 169,
+          "z": 813.1,
+          "own": -35.84,
+          "chosen": -36.53
+        },
+        {
+          "roadId": "road_osm_74582875",
+          "bridge": false,
+          "station": 141,
+          "x": 168.1,
+          "z": 813.5,
+          "own": -36.09,
+          "chosen": -36.64
+        },
+        {
+          "roadId": "road_osm_74583523",
+          "bridge": false,
+          "station": 115,
+          "x": 51.5,
+          "z": 868.2,
+          "own": -36.4,
+          "chosen": -35.57
+        },
+        {
+          "roadId": "road_osm_74583523",
+          "bridge": false,
+          "station": 116,
+          "x": 52.3,
+          "z": 867.6,
+          "own": -36.38,
+          "chosen": -35.58
+        },
+        {
+          "roadId": "road_osm_74583523",
+          "bridge": false,
+          "station": 117,
+          "x": 53.1,
+          "z": 867,
+          "own": -36.36,
+          "chosen": -35.59
+        },
+        {
+          "roadId": "road_osm_74583523",
+          "bridge": false,
+          "station": 118,
+          "x": 53.9,
+          "z": 866.5,
+          "own": -36.34,
+          "chosen": -35.61
+        }
+      ]
+    },
+    {
+      "category": "B",
+      "id": "surface-bumps",
+      "count": 901,
+      "top": [
+        {
+          "roadId": "road_osm_78603511",
+          "station": 9.5,
+          "x": -243.5,
+          "z": 842,
+          "riseM": 4.311,
+          "gradeJump": 9.228
+        },
+        {
+          "roadId": "road_osm_375276875",
+          "station": 15,
+          "x": 165.7,
+          "z": 580.2,
+          "riseM": -1.613,
+          "gradeJump": -3.32
+        },
+        {
+          "roadId": "road_osm_1008330442",
+          "station": 88.5,
+          "x": 56.9,
+          "z": 733.5,
+          "riseM": 1.157,
+          "gradeJump": 2.155
+        },
+        {
+          "roadId": "road_osm_76226144",
+          "station": 10.7,
+          "x": 61.4,
+          "z": 841.6,
+          "riseM": -1.048,
+          "gradeJump": -2.123
+        },
+        {
+          "roadId": "road_osm_74583565",
+          "station": 12.5,
+          "x": 62,
+          "z": 848,
+          "riseM": 0.956,
+          "gradeJump": 1.965
+        },
+        {
+          "roadId": "road_osm_528482281",
+          "station": 45,
+          "x": 34,
+          "z": 941.7,
+          "riseM": 0.925,
+          "gradeJump": 2.352
+        },
+        {
+          "roadId": "road_osm_909822463",
+          "station": 84.3,
+          "x": 117.7,
+          "z": 938.3,
+          "riseM": -0.903,
+          "gradeJump": -1.807
+        },
+        {
+          "roadId": "road_osm_74582875",
+          "station": 139.9,
+          "x": 169.5,
+          "z": 813,
+          "riseM": -0.887,
+          "gradeJump": -1.611
+        },
+        {
+          "roadId": "road_osm_76225039",
+          "station": 53.8,
+          "x": 250.9,
+          "z": 696.5,
+          "riseM": 0.885,
+          "gradeJump": 1.872
+        },
+        {
+          "roadId": "road_osm_541181976",
+          "station": 28.2,
+          "x": -32.5,
+          "z": 688.8,
+          "riseM": 0.877,
+          "gradeJump": 2.126
+        },
+        {
+          "roadId": "road_osm_1053062672",
+          "station": 199.6,
+          "x": -180.2,
+          "z": 307.6,
+          "riseM": 0.874,
+          "gradeJump": 2.41
+        },
+        {
+          "roadId": "road_osm_74583523",
+          "station": 114.4,
+          "x": 51,
+          "z": 868.5,
+          "riseM": 0.867,
+          "gradeJump": 1.692
+        }
+      ]
+    },
+    {
+      "category": "E",
+      "id": "graph-level-conflicts",
+      "city": 1,
+      "pilots": 0,
+      "top": [
+        {
+          "vertex": "jct_osm_14168296690",
+          "x": 110.1,
+          "z": -28.8,
+          "spread": 1.65,
+          "roads": [
+            "road_osm_1557756000=10.1",
+            "road_osm_1557756001=8.4"
+          ]
+        }
+      ],
+      "pilotList": []
+    },
+    {
+      "category": "B",
+      "id": "terrain-above-pavement",
+      "samples": 21934,
+      "buried": 17,
+      "top": [
+        {
+          "roadId": "road_osm_74583565",
+          "x": -479.3,
+          "z": 673.4,
+          "terrainAboveM": 0.22
+        },
+        {
+          "roadId": "road_osm_909822463",
+          "x": 120.5,
+          "z": 941.2,
+          "terrainAboveM": 0.19
+        },
+        {
+          "roadId": "road_osm_909822463",
+          "x": 120.2,
+          "z": 943.2,
+          "terrainAboveM": 0.19
+        },
+        {
+          "roadId": "road_osm_909822463",
+          "x": 119.9,
+          "z": 945.2,
+          "terrainAboveM": 0.14
+        },
+        {
+          "roadId": "road_osm_74583565",
+          "x": -417.6,
+          "z": 736.5,
+          "terrainAboveM": 0.12
+        },
+        {
+          "roadId": "road_osm_74583565",
+          "x": -413.3,
+          "z": 740.7,
+          "terrainAboveM": 0.1
+        },
+        {
+          "roadId": "road_osm_74583565",
+          "x": -414.7,
+          "z": 739.3,
+          "terrainAboveM": 0.1
+        },
+        {
+          "roadId": "road_osm_74583565",
+          "x": -416.1,
+          "z": 737.9,
+          "terrainAboveM": 0.1
+        }
+      ]
+    },
+    {
+      "category": "A",
+      "id": "unjoined-overlapping-carriageways",
+      "pairs": 11,
+      "list": [
+        {
+          "pair": "road_osm_402788007~road_osm_511368007",
+          "count": 1,
+          "x": 64.97,
+          "z": 653.72,
+          "dy": 0.13
+        },
+        {
+          "pair": "road_osm_402788015~road_osm_511379933",
+          "count": 2,
+          "x": 263.83,
+          "z": 451.41,
+          "dy": 0.03
+        },
+        {
+          "pair": "road_osm_402788015~road_osm_511380622",
+          "count": 8,
+          "x": 358.41,
+          "z": 447.99,
+          "dy": 0.3
+        },
+        {
+          "pair": "road_osm_511367975~road_osm_511368007",
+          "count": 1,
+          "x": 64.97,
+          "z": 653.72,
+          "dy": 0.13
+        },
+        {
+          "pair": "road_osm_511367984~road_osm_511368007",
+          "count": 1,
+          "x": 64.97,
+          "z": 653.72,
+          "dy": 0.13
+        },
+        {
+          "pair": "road_osm_1057382265~road_osm_1569644092",
+          "count": 1,
+          "x": 162.16,
+          "z": 714.62,
+          "dy": 0.03
+        },
+        {
+          "pair": "road_osm_1082333734~road_osm_1082333735",
+          "count": 1,
+          "x": 95.64,
+          "z": 918.93,
+          "dy": 0.11
+        },
+        {
+          "pair": "road_osm_1082333734~road_osm_1082333737",
+          "count": 1,
+          "x": 95.64,
+          "z": 918.93,
+          "dy": 0.32
+        },
+        {
+          "pair": "road_osm_1082333735~road_osm_1082333737",
+          "count": 1,
+          "x": 95.82,
+          "z": 917.29,
+          "dy": 0.21
+        },
+        {
+          "pair": "road_osm_1154555270~road_osm_375277461",
+          "count": 1,
+          "x": -218.05,
+          "z": 624.67,
+          "dy": 0.07
+        }
+      ]
+    },
+    {
+      "category": "C",
+      "id": "walker-steps-off-deck",
+      "roadId": "road_osm_78604350",
+      "deckY": -32.4,
+      "endY": -32.55,
+      "largestSurfaceDropM": 0.15
+    },
+    {
+      "category": "perf",
+      "id": "current-query-cost",
+      "usPerCollidesPlusSurface": 38.4,
+      "walkWorldBuildMs": 38,
+      "acc": false
+    }
+  ]
+}

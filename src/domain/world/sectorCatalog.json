@@ -1,0 +1,65 @@
+[
+  {
+    "id": "oriente",
+    "before": {
+      "minX": -6355.87,
+      "maxX": 1843.54,
+      "minZ": -1076.23,
+      "maxZ": 3260.37
+    },
+    "bounds": {
+      "minX": -6355.87,
+      "maxX": 2286.75,
+      "minZ": -1076.23,
+      "maxZ": 3260.37
+    },
+    "place": {
+      "id": "oriente",
+      "label": "Sector oriental · Calle 3E",
+      "x": 1943.35,
+      "z": 539.37
+    }
+  },
+  {
+    "id": "calle-3e-este",
+    "before": {
+      "minX": -6355.87,
+      "maxX": 2286.75,
+      "minZ": -1076.23,
+      "maxZ": 3260.37
+    },
+    "bounds": {
+      "minX": -6355.87,
+      "maxX": 2729.96,
+      "minZ": -1076.23,
+      "maxZ": 3260.37
+    },
+    "place": {
+      "id": "calle-3e-este",
+      "label": "Oriente · Carrera 9 y Calle 7E Bis",
+      "x": 2398,
+      "z": 525.53
+    }
+  },
+  {
+    "id": "oriente-contiguo",
+    "before": {
+      "minX": -6355.87,
+      "maxX": 2729.96,
+      "minZ": -1076.23,
+      "maxZ": 3260.37
+    },
+    "bounds": {
+      "minX": -6355.87,
+      "maxX": 3173.17,
+      "minZ": -1076.23,
+      "maxZ": 3260.37
+    },
+    "place": {
+      "id": "oriente-contiguo",
+      "label": "Oriente · Calle 8",
+      "x": 2987.91,
+      "z": 509.96
+    }
+  }
+]

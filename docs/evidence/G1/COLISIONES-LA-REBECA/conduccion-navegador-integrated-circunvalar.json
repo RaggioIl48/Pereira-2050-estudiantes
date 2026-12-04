@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-11-29T23:40:02.922Z",
+  "results": [
+    {
+      "scene": "circunvalar-obstaculo-lateral",
+      "x": 639.451,
+      "y": 7.357,
+      "z": 662.62,
+      "startY": 7.816,
+      "minY": 7.327,
+      "maxY": 7.816,
+      "station": 6.004,
+      "routeM": 90.724,
+      "travelled": 61.078,
+      "maxOffset": 8.398,
+      "maxFrameRise": 0.297,
+      "maxRiseAt": {
+        "x": 639.2,
+        "z": 664.1,
+        "station": 5.8
+      },
+      "contactFrames": 0,
+      "penetratingFrames": 0,
+      "touched": [],
+      "supports": [
+        "street",
+        "terrain"
+      ],
+      "elapsed": 7.016,
+      "completed": true,
+      "legend": "Obstáculos: 43876 · consultas: 991 · subpasos/fotograma: 1 · apoyo: Terreno · última sincronización: 0.5 ms · sectores dibujados 176, ocultos 0 (no afectan a las colisiones)"
+    },
+    {
+      "scene": "circunvalar",
+      "x": 993.802,
+      "y": 23.337,
+      "z": 797.191,
+      "startY": -0.306,
+      "minY": -0.306,
+      "maxY": 24.46,
+      "station": 503.969,
+      "routeM": 509.873,
+      "travelled": 503.837,
+      "maxOffset": 0.639,
+      "maxFrameRise": 0.21,
+      "maxRiseAt": {
+        "x": 912.2,
+        "z": 730.3,
+        "station": 398.5
+      },
+      "contactFrames": 0,
+      "penetratingFrames": 0,
+      "touched": [],
+      "supports": [
+        "street"
+      ],
+      "elapsed": 71.486,
+      "completed": true,
+      "legend": "Obstáculos: 43876 · consultas: 8980 · subpasos/fotograma: 1 · apoyo: Calzada · última sincronización: 0.5 ms · sectores dibujados 176, ocultos 0 (no afectan a las colisiones)"
+    }
+  ]
+}

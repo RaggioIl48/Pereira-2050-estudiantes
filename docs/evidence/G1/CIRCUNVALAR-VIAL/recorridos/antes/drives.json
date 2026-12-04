@@ -1,0 +1,267 @@
+{
+  "label": "antes",
+  "root": "C:\\Users\\Usuario Admin\\AppData\\Local\\Temp\\circunvalar-base",
+  "generatedAt": "2026-12-02T05:47:19.994Z",
+  "routes": {
+    "A": {
+      "mode": "drive",
+      "waypoints": 163,
+      "reachedWaypoint": 162,
+      "completed": true,
+      "final": {
+        "x": 1003.1620487668897,
+        "y": 23.20744351814843,
+        "z": 801.6493026465806,
+        "distanceToEnd": 3.896751968382801
+      },
+      "maxStuckS": 0,
+      "frames": 2879,
+      "bodyMaxJumpPerFrameM": 0.515,
+      "bodyMaxJumpAt": {
+        "x": 1732.951,
+        "y": 43.379,
+        "z": 681.56,
+        "moved": 0.047
+      },
+      "bodyMaxGradeOverFrame": 1.111,
+      "yRange": [
+        22.637,
+        49.31
+      ],
+      "fps": 36.3,
+      "frameMsMean": 27.52,
+      "frameMsP95": 42.4,
+      "frameMsP99": 59.3,
+      "renderer": {
+        "drawCalls": 4084,
+        "triangles": 8232524,
+        "geometries": 1654,
+        "textures": 57,
+        "jsHeapMB": 1243.4
+      },
+      "screenshots": [
+        "A-15.png",
+        "A-50.png",
+        "A-85.png"
+      ]
+    },
+    "B": {
+      "mode": "drive",
+      "waypoints": 163,
+      "reachedWaypoint": 162,
+      "completed": true,
+      "final": {
+        "x": 1724.6864790071506,
+        "y": 43.62856939791081,
+        "z": 687.1834847664599,
+        "distanceToEnd": 3.9316817188887976
+      },
+      "maxStuckS": 0,
+      "frames": 6890,
+      "bodyMaxJumpPerFrameM": 0.429,
+      "bodyMaxJumpAt": {
+        "x": 1383.149,
+        "y": 42.324,
+        "z": 877.85,
+        "moved": 0.102
+      },
+      "bodyMaxGradeOverFrame": 0.252,
+      "yRange": [
+        22.635,
+        49.694
+      ],
+      "fps": 90,
+      "frameMsMean": 11.11,
+      "frameMsP95": 15.7,
+      "frameMsP99": 22.7,
+      "renderer": {
+        "drawCalls": 450,
+        "triangles": 2951764,
+        "geometries": 1679,
+        "textures": 61,
+        "jsHeapMB": 969.9
+      },
+      "screenshots": [
+        "B-15.png",
+        "B-50.png",
+        "B-85.png"
+      ]
+    },
+    "C": {
+      "mode": "drive",
+      "waypoints": 22,
+      "reachedWaypoint": 21,
+      "completed": true,
+      "final": {
+        "x": 1223.6496577530909,
+        "y": 20.969599967248257,
+        "z": 731.2511783065671,
+        "distanceToEnd": 2.924671504258688
+      },
+      "maxStuckS": 0,
+      "frames": 703,
+      "bodyMaxJumpPerFrameM": 0.468,
+      "bodyMaxJumpAt": {
+        "x": 1258.084,
+        "y": 28.868,
+        "z": 783.847,
+        "moved": 0.069
+      },
+      "bodyMaxGradeOverFrame": 0.678,
+      "yRange": [
+        20.97,
+        29.408
+      ],
+      "fps": 46.3,
+      "frameMsMean": 21.61,
+      "frameMsP95": 42.3,
+      "frameMsP99": 65.4,
+      "renderer": {
+        "drawCalls": 1134,
+        "triangles": 5565600,
+        "geometries": 1679,
+        "textures": 61,
+        "jsHeapMB": 1019.6
+      },
+      "screenshots": [
+        "C-15.png",
+        "C-50.png",
+        "C-85.png"
+      ]
+    },
+    "D": {
+      "mode": "drive",
+      "waypoints": 27,
+      "reachedWaypoint": 26,
+      "completed": true,
+      "final": {
+        "x": 1162.1786950850833,
+        "y": 26.33912728632175,
+        "z": 815.0445449581239,
+        "distanceToEnd": 3.877288370355197
+      },
+      "maxStuckS": 0,
+      "frames": 707,
+      "bodyMaxJumpPerFrameM": 0.026,
+      "bodyMaxJumpAt": {
+        "x": 1152.517,
+        "y": 31.71,
+        "z": 903.606,
+        "moved": 0.057
+      },
+      "bodyMaxGradeOverFrame": 0,
+      "yRange": [
+        26.339,
+        33.358
+      ],
+      "fps": 58.1,
+      "frameMsMean": 17.2,
+      "frameMsP95": 34.4,
+      "frameMsP99": 39.4,
+      "renderer": {
+        "drawCalls": 1354,
+        "triangles": 5535064,
+        "geometries": 1679,
+        "textures": 61,
+        "jsHeapMB": 1002.6
+      },
+      "screenshots": [
+        "D-15.png",
+        "D-50.png",
+        "D-85.png"
+      ]
+    },
+    "D2": {
+      "mode": "drive",
+      "waypoints": 41,
+      "reachedWaypoint": 40,
+      "completed": true,
+      "final": {
+        "x": 1389.2966299636246,
+        "y": 42.01682895992696,
+        "z": 878.0506168809278,
+        "distanceToEnd": 3.920748964377447
+      },
+      "maxStuckS": 0,
+      "frames": 1855,
+      "bodyMaxJumpPerFrameM": 0.441,
+      "bodyMaxJumpAt": {
+        "x": 1382.869,
+        "y": 42.363,
+        "z": 877.35,
+        "moved": 0.076
+      },
+      "bodyMaxGradeOverFrame": 0,
+      "yRange": [
+        36.182,
+        49.697
+      ],
+      "fps": 98,
+      "frameMsMean": 10.21,
+      "frameMsP95": 13.7,
+      "frameMsP99": 16.9,
+      "renderer": {
+        "drawCalls": 326,
+        "triangles": 2807992,
+        "geometries": 1679,
+        "textures": 61,
+        "jsHeapMB": 1061.3
+      },
+      "screenshots": [
+        "D2-15.png",
+        "D2-50.png",
+        "D2-85.png"
+      ]
+    },
+    "E": {
+      "mode": "walk",
+      "waypoints": 56,
+      "reachedWaypoint": null,
+      "completed": true,
+      "final": {
+        "x": 1164.0133378741725,
+        "y": 28.699442277154855,
+        "z": 848.6681353637464,
+        "distanceToEnd": 0.8406322761588957
+      },
+      "maxStuckS": 1.35,
+      "frames": 2365,
+      "bodyMaxJumpPerFrameM": 0.27,
+      "bodyMaxJumpAt": {
+        "x": 1165.365,
+        "y": 28.564,
+        "z": 848.851,
+        "moved": 0.6
+      },
+      "bodyMaxGradeOverFrame": 0.45,
+      "yRange": [
+        26.19,
+        31.013
+      ],
+      "fps": 41.2,
+      "frameMsMean": 24.24,
+      "frameMsP95": 46.4,
+      "frameMsP99": 58.6,
+      "renderer": {
+        "drawCalls": 4438,
+        "triangles": 9194324,
+        "geometries": 1680,
+        "textures": 61,
+        "jsHeapMB": 971
+      },
+      "screenshots": [
+        "E-15.png",
+        "E-50.png",
+        "E-85.png"
+      ]
+    }
+  },
+  "gpu": {
+    "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "drawingBuffer": [
+      1280,
+      680
+    ]
+  },
+  "errors": []
+}

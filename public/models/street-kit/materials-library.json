@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "1.0.0",
+  "namingConvention": "Kind_RRGGBB",
+  "compatibleWith": "src/scene/materials/surfaceMaterials.ts",
+  "coreGltf2Only": true,
+  "materials": [
+    {
+      "name": "Curb_c4c0b6",
+      "kind": "Curb",
+      "category": "bordillo",
+      "label_es": "Concreto prefabricado sardinel gris claro",
+      "hex_rgb": "c4c0b6",
+      "roughness": 0.84,
+      "metalness": 0.0,
+      "albedo_texture": null,
+      "double_sided": false
+    },
+    {
+      "name": "Concrete_8e8b84",
+      "kind": "Concrete",
+      "category": "cuneta",
+      "label_es": "Concreto cuneta escorrentia",
+      "hex_rgb": "8e8b84",
+      "roughness": 0.86,
+      "metalness": 0.0,
+      "albedo_texture": null,
+      "double_sided": false
+    },
+    {
+      "name": "Concrete_96948d",
+      "kind": "Concrete",
+      "category": "drenaje",
+      "label_es": "Brocal y marco concreto prefabricado",
+      "hex_rgb": "96948d",
+      "roughness": 0.85,
+      "metalness": 0.0,
+      "albedo_texture": null,
+      "double_sided": false
+    },
+    {
+      "name": "Concrete_a8a49c",
+      "kind": "Concrete",
+      "category": "rampa",
+      "label_es": "Concreto rampa peatonal antideslizante",
+      "hex_rgb": "a8a49c",
+      "roughness": 0.85,
+      "metalness": 0.0,
+      "albedo_texture": null,
+      "double_sided": false
+    },
+    {
+      "name": "Sidewalk_c2bdb4",
+      "kind": "Sidewalk",
+      "category": "anden",
+      "label_es": "Anden modular loseta concreto",
+      "hex_rgb": "c2bdb4",
+      "roughness": 0.84,
+      "metalness": 0.0,
+      "albedo_texture": null,
+      "double_sided": false
+    },
+    {
+      "name": "Paint_e6a817",
+      "kind": "Paint",
+      "category": "pintura",
+      "label_es": "Pintura amarilla vial bordillo prohibitivo",
+      "hex_rgb": "e6a817",
+      "roughness": 0.56,
+      "metalness": 0.0,
+      "albedo_texture": null,
+      "double_sided": false
+    },
+    {
+      "name": "Paint_eab01e",
+      "kind": "Paint",
+      "category": "accesibilidad",
+      "label_es": "Loseta podotactil alerta amarilla",
+      "hex_rgb": "eab01e",
+      "roughness": 0.72,
+      "metalness": 0.0,
+      "albedo_texture": "tactile_warning_yellow.png",
+      "double_sided": false
+    },
+    {
+      "name": "Marking_eef0f2",
+      "kind": "Marking",
+      "category": "senalizacion",
+      "label_es": "Pintura termoplastica blanca antideslizante",
+      "hex_rgb": "eef0f2",
+      "roughness": 0.7,
+      "metalness": 0.0,
+      "albedo_texture": "marking_thermoplastic_wear.png",
+      "double_sided": false
+    },
+    {
+      "name": "Metal_34383e",
+      "kind": "Metal",
+      "category": "drenaje",
+      "label_es": "Hierro fundido tapa alcantarilla",
+      "hex_rgb": "34383e",
+      "roughness": 0.62,
+      "metalness": 0.78,
+      "albedo_texture": "manhole_cast_iron.png",
+      "double_sided": false
+    },
+    {
+      "name": "Metal_5a626b",
+      "kind": "Metal",
+      "category": "drenaje",
+      "label_es": "Hierro ductil rejilla sumidero",
+      "hex_rgb": "5a626b",
+      "roughness": 0.46,
+      "metalness": 0.78,
+      "albedo_texture": null,
+      "double_sided": false
+    },
+    {
+      "name": "Asphalt_1c1e21",
+      "kind": "Asphalt",
+      "category": "drenaje",
+      "label_es": "Fondo interior oscuro sumidero",
+      "hex_rgb": "1c1e21",
+      "roughness": 0.94,
+      "metalness": 0.0,
+      "albedo_texture": null,
+      "double_sided": false
+    }
+  ]
+}

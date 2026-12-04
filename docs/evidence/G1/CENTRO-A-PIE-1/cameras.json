@@ -1,0 +1,44 @@
+[
+  {
+    "name": "01-peatonal-salida-bolivar",
+    "note": "Carrera 8 x Calle 19, frente sur de la plaza, mirando al este por Carrera 8. Ojos a 1,65 m sobre la superficie de Caminar (CAP-C1)",
+    "position": [40.2, 6.85, 52.1],
+    "target": [134, 3.2, 65],
+    "fov": 70
+  },
+  {
+    "name": "02-peatonal-cruce-calle18",
+    "note": "Carrera 8 x Calle 18 (tramo peatonal), esquina NO de la manzana de referencia",
+    "position": [133.9, 3.2, 64.9],
+    "target": [226.5, 0.25, 75.4],
+    "fov": 70
+  },
+  {
+    "name": "03-peatonal-esquina-calle17",
+    "note": "Giro Carrera 8 -> Calle 17, esquina NE de la manzana, mirando al sur hacia Carrera 9",
+    "position": [226.5, 0.25, 75.4],
+    "target": [216.1, -13.61, 170.8],
+    "fov": 70
+  },
+  {
+    "name": "04-peatonal-megabus-carrera10",
+    "note": "Calle 17 x Carrera 10 junto al cruce del Megabus, mirando a Ciudad Victoria. La calle esta al nivel de la plaza por el nivelado de plazas",
+    "position": [208.5, -13.61, 262.5],
+    "target": [204.1, -13.61, 297.6],
+    "fov": 70
+  },
+  {
+    "name": "05-oblicua-manzana",
+    "note": "Manzana Carrera 8 / Calle 17 / Carrera 9 / Calle 18 desde el noroeste",
+    "position": [95, 45, 30],
+    "target": [175, -3, 116],
+    "fov": 45
+  },
+  {
+    "name": "06-aerea-corredor",
+    "note": "Corredor completo Plaza de Bolivar - Ciudad Victoria",
+    "position": [120, 520, 170],
+    "target": [120, -5, 169.9],
+    "fov": 45
+  }
+]

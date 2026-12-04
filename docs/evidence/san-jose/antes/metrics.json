@@ -1,0 +1,177 @@
+{
+  "renderer": "ANGLE (AMD, AMD Radeon 760M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewport": [
+    1280,
+    720
+  ],
+  "dpr": 1,
+  "query": "",
+  "views": {
+    "aerial": {
+      "ground": -5.31,
+      "calls": 2252,
+      "triangles": 3536714,
+      "geometries": 847,
+      "textures": 57,
+      "fps": 35.3,
+      "frameP50Ms": 25,
+      "frameP95Ms": 32.3,
+      "cpuP50Ms": 24.6
+    },
+    "plan": {
+      "ground": -5.2,
+      "calls": 842,
+      "triangles": 2079141,
+      "geometries": 851,
+      "textures": 57,
+      "fps": 59.2,
+      "frameP50Ms": 16.8,
+      "frameP95Ms": 34.6,
+      "cpuP50Ms": 16.5
+    },
+    "church-front": {
+      "ground": -6.19,
+      "calls": 1107,
+      "triangles": 3639381,
+      "geometries": 1082,
+      "textures": 57,
+      "fps": 39.6,
+      "frameP50Ms": 24.7,
+      "frameP95Ms": 33,
+      "cpuP50Ms": 24.1
+    },
+    "church-west": {
+      "ground": -8.38,
+      "calls": 1801,
+      "triangles": 3349936,
+      "geometries": 1459,
+      "textures": 57,
+      "fps": 33.6,
+      "frameP50Ms": 28,
+      "frameP95Ms": 48.4,
+      "cpuP50Ms": 28.9
+    },
+    "church-south": {
+      "ground": -7.62,
+      "calls": 957,
+      "triangles": 3271869,
+      "geometries": 1462,
+      "textures": 57,
+      "fps": 38.7,
+      "frameP50Ms": 25.4,
+      "frameP95Ms": 33.3,
+      "cpuP50Ms": 25
+    },
+    "church-hotel": {
+      "ground": -5.96,
+      "calls": 1930,
+      "triangles": 3278052,
+      "geometries": 1524,
+      "textures": 57,
+      "fps": 28.4,
+      "frameP50Ms": 35.1,
+      "frameP95Ms": 50.3,
+      "cpuP50Ms": 34.7
+    },
+    "church-hotel-east": {
+      "ground": -6.68,
+      "calls": 1409,
+      "triangles": 3951358,
+      "geometries": 1805,
+      "textures": 57,
+      "fps": 34.8,
+      "frameP50Ms": 28.1,
+      "frameP95Ms": 36,
+      "cpuP50Ms": 27.9
+    },
+    "movich": {
+      "ground": -7.54,
+      "calls": 1171,
+      "triangles": 3571020,
+      "geometries": 1868,
+      "textures": 57,
+      "fps": 38,
+      "frameP50Ms": 26.8,
+      "frameP95Ms": 32.2,
+      "cpuP50Ms": 26.3
+    },
+    "plaza-east": {
+      "ground": -7.1,
+      "calls": 1544,
+      "triangles": 4189075,
+      "geometries": 1870,
+      "textures": 57,
+      "fps": 34.2,
+      "frameP50Ms": 29.2,
+      "frameP95Ms": 47.8,
+      "cpuP50Ms": 29
+    },
+    "plaza-aerial": {
+      "ground": -8.03,
+      "calls": 1549,
+      "triangles": 4255273,
+      "geometries": 1881,
+      "textures": 57,
+      "fps": 46.9,
+      "frameP50Ms": 21.3,
+      "frameP95Ms": 34.6,
+      "cpuP50Ms": 20.7
+    },
+    "plaza-southwest": {
+      "ground": -8.96,
+      "calls": 2359,
+      "triangles": 3919909,
+      "geometries": 1882,
+      "textures": 57,
+      "fps": 44.2,
+      "frameP50Ms": 21.8,
+      "frameP95Ms": 28.9,
+      "cpuP50Ms": 21.4
+    },
+    "circunvalar": {
+      "ground": -4.74,
+      "calls": 1778,
+      "triangles": 4473465,
+      "geometries": 1882,
+      "textures": 57,
+      "fps": 46,
+      "frameP50Ms": 21.5,
+      "frameP95Ms": 25.7,
+      "cpuP50Ms": 21
+    },
+    "mcdonalds": {
+      "ground": -8.05,
+      "calls": 1215,
+      "triangles": 3217147,
+      "geometries": 1883,
+      "textures": 57,
+      "fps": 55.7,
+      "frameP50Ms": 17.4,
+      "frameP95Ms": 34.7,
+      "cpuP50Ms": 17.1
+    },
+    "invico": {
+      "ground": -5.1,
+      "calls": 628,
+      "triangles": 2264517,
+      "geometries": 1906,
+      "textures": 57,
+      "fps": 72,
+      "frameP50Ms": 13.7,
+      "frameP95Ms": 22,
+      "cpuP50Ms": 12.9
+    },
+    "invico-aerial": {
+      "ground": -5.45,
+      "calls": 1352,
+      "triangles": 2556145,
+      "geometries": 1906,
+      "textures": 57,
+      "fps": 45.8,
+      "frameP50Ms": 20.9,
+      "frameP95Ms": 44.7,
+      "cpuP50Ms": 21.1
+    }
+  },
+  "errors": []
+}

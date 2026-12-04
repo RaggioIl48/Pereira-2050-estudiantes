@@ -1,0 +1,44 @@
+[
+  {
+    "id": "01-circunvalar-ne-la-ensenanza",
+    "name": "01-circunvalar-ne-la-ensenanza",
+    "position": [1660, 48.5, 682],
+    "target": [1707, 49.5, 714],
+    "fov": 52
+  },
+  {
+    "id": "02-circunvalar-sw-torres-calle4",
+    "name": "02-circunvalar-sw-torres-calle4",
+    "position": [1442, 47.5, 864],
+    "target": [1382, 56.0, 836],
+    "fov": 54
+  },
+  {
+    "id": "03-comfamiliar-frente-edificio-laura",
+    "name": "03-comfamiliar-frente-edificio-laura",
+    "position": [1498, 49.2, 798],
+    "target": [1468, 48.5, 850],
+    "fov": 54
+  },
+  {
+    "id": "04-la-rebeca-carrera13-frente",
+    "name": "04-la-rebeca-carrera13-frente",
+    "position": [1522, 47.5, 706],
+    "target": [1522, 47.8, 654],
+    "fov": 54
+  },
+  {
+    "id": "05-calles-superiores-popular-modelo",
+    "name": "05-calles-superiores-popular-modelo",
+    "position": [1410, 56.0, 588],
+    "target": [1445, 48.0, 675],
+    "fov": 54
+  },
+  {
+    "id": "06-corredor-aerea-oblicua",
+    "name": "06-corredor-aerea-oblicua",
+    "position": [1305, 165, 960],
+    "target": [1535, 45, 745],
+    "fov": 50
+  }
+]

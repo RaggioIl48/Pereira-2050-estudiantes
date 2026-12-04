@@ -1,0 +1,207 @@
+{
+  "node": "v24.19.0",
+  "before": {
+    "plazaMs": 555.3,
+    "streetLifeMs": 17,
+    "runs": [
+      {
+        "zones": [
+          {
+            "zones": 1,
+            "buildings": 193,
+            "chunks": 16,
+            "triangles": 241232,
+            "totalMs": 635,
+            "worstChunkMs": 66.4
+          },
+          {
+            "zones": 3,
+            "buildings": 465,
+            "chunks": 44,
+            "triangles": 547008,
+            "totalMs": 1363.1,
+            "worstChunkMs": 110.3
+          },
+          {
+            "zones": 8,
+            "buildings": 1839,
+            "chunks": 102,
+            "triangles": 1629467,
+            "totalMs": 4155.1,
+            "worstChunkMs": 143.6
+          }
+        ],
+        "streetLife": {
+          "instances": 368,
+          "medianMs": 19.5
+        }
+      },
+      {
+        "zones": [
+          {
+            "zones": 1,
+            "buildings": 193,
+            "chunks": 16,
+            "triangles": 241232,
+            "totalMs": 509.6,
+            "worstChunkMs": 66.3
+          },
+          {
+            "zones": 3,
+            "buildings": 465,
+            "chunks": 44,
+            "triangles": 547008,
+            "totalMs": 1327.9,
+            "worstChunkMs": 117.5
+          },
+          {
+            "zones": 8,
+            "buildings": 1839,
+            "chunks": 102,
+            "triangles": 1629467,
+            "totalMs": 3568.7,
+            "worstChunkMs": 132.9
+          }
+        ],
+        "streetLife": {
+          "instances": 368,
+          "medianMs": 17
+        }
+      },
+      {
+        "zones": [
+          {
+            "zones": 1,
+            "buildings": 193,
+            "chunks": 16,
+            "triangles": 241232,
+            "totalMs": 555.3,
+            "worstChunkMs": 79.6
+          },
+          {
+            "zones": 3,
+            "buildings": 465,
+            "chunks": 44,
+            "triangles": 547008,
+            "totalMs": 1228.2,
+            "worstChunkMs": 107.7
+          },
+          {
+            "zones": 8,
+            "buildings": 1839,
+            "chunks": 102,
+            "triangles": 1629467,
+            "totalMs": 3788.7,
+            "worstChunkMs": 156.9
+          }
+        ],
+        "streetLife": {
+          "instances": 368,
+          "medianMs": 16.6
+        }
+      }
+    ]
+  },
+  "after": {
+    "plazaMs": 559.4,
+    "streetLifeMs": 17.6,
+    "runs": [
+      {
+        "zones": [
+          {
+            "zones": 1,
+            "buildings": 193,
+            "chunks": 16,
+            "triangles": 241232,
+            "totalMs": 559.4,
+            "worstChunkMs": 66.1
+          },
+          {
+            "zones": 3,
+            "buildings": 465,
+            "chunks": 44,
+            "triangles": 547008,
+            "totalMs": 1650.8,
+            "worstChunkMs": 112
+          },
+          {
+            "zones": 8,
+            "buildings": 1839,
+            "chunks": 102,
+            "triangles": 1629467,
+            "totalMs": 4853.8,
+            "worstChunkMs": 190.6
+          }
+        ],
+        "streetLife": {
+          "instances": 368,
+          "medianMs": 20.7
+        }
+      },
+      {
+        "zones": [
+          {
+            "zones": 1,
+            "buildings": 193,
+            "chunks": 16,
+            "triangles": 241232,
+            "totalMs": 675.1,
+            "worstChunkMs": 90.3
+          },
+          {
+            "zones": 3,
+            "buildings": 465,
+            "chunks": 44,
+            "triangles": 547008,
+            "totalMs": 1340.8,
+            "worstChunkMs": 113.6
+          },
+          {
+            "zones": 8,
+            "buildings": 1839,
+            "chunks": 102,
+            "triangles": 1629467,
+            "totalMs": 3886.9,
+            "worstChunkMs": 135.5
+          }
+        ],
+        "streetLife": {
+          "instances": 368,
+          "medianMs": 14.8
+        }
+      },
+      {
+        "zones": [
+          {
+            "zones": 1,
+            "buildings": 193,
+            "chunks": 16,
+            "triangles": 241232,
+            "totalMs": 463.7,
+            "worstChunkMs": 64.1
+          },
+          {
+            "zones": 3,
+            "buildings": 465,
+            "chunks": 44,
+            "triangles": 547008,
+            "totalMs": 1240.4,
+            "worstChunkMs": 86.6
+          },
+          {
+            "zones": 8,
+            "buildings": 1839,
+            "chunks": 102,
+            "triangles": 1629467,
+            "totalMs": 3715,
+            "worstChunkMs": 140.9
+          }
+        ],
+        "streetLife": {
+          "instances": 368,
+          "medianMs": 17.6
+        }
+      }
+    ]
+  }
+}

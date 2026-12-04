@@ -1,0 +1,153 @@
+TypeScript y ESLint — salida 0 en la rama final
+
+
+> pereira-3d@0.1.0 typecheck
+> tsc --noEmit
+
+
+
+
+> pereira-3d@0.1.0 lint
+> eslint src tests
+
+
+
+Vite en producción — salida 0
+
+Ô£ô 856 modules transformed.
+rendering chunks...
+[plugin:vite:reporter] [plugin vite:reporter]
+(!) C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/modelLoader.ts is dynamically imported by C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/ui/ModelImport.tsx but also statically imported by C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/BuildingsLayer.tsx, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/CircunvalarAssetsLayer.tsx, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/CiudadVictoriaPlazaLayer.tsx, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/GobernacionSectorLayer.tsx, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/LaRebecaSectorLayer.tsx, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/ModelBuildingsLayer.tsx, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/ParqueArboledaSectorLayer.tsx, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/RoadsLayer.tsx, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/UrbanElementsPreview.tsx, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/modularBuildingLoader.ts, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/props/urbanElements.ts, C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-perf-render/src/scene/vehicles/vehicleLibrary.ts, dynamic import will not move module into another chunk.
+
+computing gzip size...
+dist/profile/index.html                                            0.43 kB Ôöé gzip:   0.30 kB
+dist/profile/assets/index-BYLukI4O.css                            19.96 kB Ôöé gzip:   4.47 kB
+dist/profile/assets/gobernacionStructureColliders-sw28P-Wy.js    138.68 kB Ôöé gzip:  26.92 kB Ôöé map:     0.12 kB
+dist/profile/assets/index-Dx6GV0nn.js                          1,658.10 kB Ôöé gzip: 489.16 kB Ôöé map: 5,689.79 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+Ô£ô built in 12.88s
+
+Vitest — salida 0
+
+ Ô£ô tests/unit/domain/bolivarMonument.test.ts  (13 tests) 9ms
+
+ Test Files  111 passed (111)
+      Tests  748 passed (748)
+   Start at  08:58:05
+   Duration  271.93s (transform 10.51s, setup 0ms, collect 92.75s, tests 423.27s, environment 225.36s, prepare 30.22s)
+
+
+Chrome / matriz inicial — 12 de 13
+
+
+> pereira-3d@0.1.0 test:e2e
+> playwright test --config dist/browser-runner/playwright.config.cjs --grep balanced|outside Arboleda|switches views|4C:|4D:|solids survive|parque arboleda|Parque Arboleda|La Rebeca|cruce|exporta|autoguarda|exports and reopens|coloca|demoler|anchura|coordenadas
+
+
+Running 13 tests using 1 worker
+
+(node:53424) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:53424) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 camera-clipping.spec.cjs:49:31 ÔÇ║ orbit keeps the camera outside Arboleda and Comfamiliar during drag and zoom (38.9s)
+  ok 2 camera-clipping.spec.cjs:90:31 ÔÇ║ switches views, keeps the pedestrian eye height and selects a building in edit mode (44.9s)
+railing run {"startY":-16.364999771118164,"minY":-16.399999618530277,"contacts":22,"moved":13.704396844745828}
+  ok 3 collision-pilots.spec.cjs:4:31 ÔÇ║ solids survive hidden layers and sectors; the deck railing keeps a car on Complejo 1 (57.6s)
+  ok 4 g1-game-editing.spec.cjs:50:33 ÔÇ║ Pereira 3D ÔÇö G1-T16 Edici├│n tipo juego (ciudad real) ÔÇ║ colocar 3 edificios seguidos, rotaci├│n con R, demoler y capturas de evidencia (1.6m)
+  ok 5 g1-persistence.spec.cjs:43:33 ÔÇ║ Pereira 3D ÔÇö G1-T10 Persistencia y Autoguardado (ciudad real) ÔÇ║ edita una altura, exporta, autoguarda a los 2.5s, recarga conservando cambios, restaura y reimporta (3.2m)
+  ok 6 g1-road-editing.spec.cjs:13:33 ÔÇ║ Edici├│n de carreteras, deshacer y capas (G1-T11) ÔÇ║ trazar carretera, editar anchura a 12 en panel, deshacer con btn-undo a 8, apagar capa y verificar no selecci├│n (6.3s)
+  ok 7 la-rebeca-comfamiliar.spec.cjs:9:31 ÔÇ║ Parque La Rebeca y Cl├¡nica Comfamiliar: landmarks, capa de sector, lugares y cero duplicaci├│n (34.9s)
+  x  8 parque-arboleda.spec.cjs:40:33 ÔÇ║ Parque Arboleda y Av. Circunvalar ÔÇ║ landmarks, entorno, navegador de sectores, edici├│n/demolici├│n reversible y persistencia v3 (1.1m)
+(node:51856) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51856) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 9 parque-arboleda.spec.cjs:165:33 ÔÇ║ Parque Arboleda y Av. Circunvalar ÔÇ║ conducci├│n por Av. Circunvalar y recorrido peatonal por plazoleta sin bloqueos (35.0s)
+  ok 10 prompt4.spec.cjs:221:31 ÔÇ║ 4C: autonomous vehicles drive routes on the levelled streets around the plaza (38.9s)
+  ok 11 prompt4.spec.cjs:288:31 ÔÇ║ 4D: free driving on the city streets with chase, cabin and aerial cameras (39.6s)
+  ok 12 proposal-v3-verified.spec.cjs:6:31 ÔÇ║ exports and reopens a v3 group proposal in the student UI (1.1m)
+  ok 13 render-quality.spec.cjs:4:31 ÔÇ║ balanced uses DPR 1.25 and reuses its postprocessing targets across camera modes (47.3s)
+
+
+  1) parque-arboleda.spec.cjs:40:33 ÔÇ║ Parque Arboleda y Av. Circunvalar ÔÇ║ landmarks, entorno, navegador de sectores, edici├│n/demolici├│n reversible y persistencia v3
+
+    Error: [31mTimed out 5000ms waiting for [39m[2mexpect([22m[31mlocator[39m[2m).[22mtoHaveValue[2m([22m[32mexpected[39m[2m)[22m
+
+    Locator: getByTestId('input-height')
+    Expected string: [32m"22"[39m
+    Received: <element(s) not found>
+    Call log:
+      [2m- expect.toHaveValue with timeout 5000ms[22m
+    [2m  - waiting for getByTestId('input-height')[22m
+    [2m  -   locator resolved to <input class="" value="15" type="text" id="prop-height" aria-invalid="false" data-testid="input-height"/>[22m
+    [2m  -   unexpected value "15"[22m
+    [2m  -   locator resolved to <input class="" value="15" type="text" id="prop-height" aria-invalid="false" data-testid="input-height"/>[22m
+    [2m  -   unexpected value "15"[22m
+    [2m  -   locator resolved to <input class="" value="15" type="text" id="prop-height" aria-invalid="false" data-testid="input-height"/>[22m
+    [2m  -   unexpected value "15"[22m
+
+
+      158 |     await page.getByTestId("outliner-search").fill("rboleda");
+      159 |     await page.getByTestId("outliner-item-bld_osm_w131705685").click();
+    > 160 |     await (0, import_test.expect)(page.getByTestId("input-height")).toHaveValue("22");
+          |                                                                     ^
+      161 |     await Promise.all([page.waitForEvent("load"), page.getByTestId("btn-restore").click()]);
+      162 |     if (fs.existsSync(tempExportPath)) fs.unlinkSync(tempExportPath);
+      163 |     (0, import_test.expect)(pageErrors).toEqual([]);
+
+        at C:\Users\Usuario Admin\Documents\Claude projects\Pereira 3D\.worktrees\pereira-2050-perf-render\dist\browser-runner\parque-arboleda.spec.cjs:160:69
+
+  Slow test file: g1-persistence.spec.cjs (3.2m)
+  Slow test file: g1-game-editing.spec.cjs (1.6m)
+  Slow test file: camera-clipping.spec.cjs (1.4m)
+  Slow test file: prompt4.spec.cjs (1.3m)
+  Slow test file: proposal-v3-verified.spec.cjs (1.1m)
+  Consider splitting slow test files to speed up parallel execution
+  1 failed
+    parque-arboleda.spec.cjs:40:33 ÔÇ║ Parque Arboleda y Av. Circunvalar ÔÇ║ landmarks, entorno, navegador de sectores, edici├│n/demolici├│n reversible y persistencia v3
+  12 passed (13.0m)
+
+
+Chrome / repetición aislada de Arboleda en la base
+
+
+> pereira-3d@0.1.0 test:e2e
+> playwright test --config dist/browser-runner/playwright.config.cjs --output dist/browser-runner/base-retry --grep landmarks, entorno
+
+
+Running 1 test using 1 worker
+
+(node:56296) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56296) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 parque-arboleda.spec.cjs:40:33 ÔÇ║ Parque Arboleda y Av. Circunvalar ÔÇ║ landmarks, entorno, navegador de sectores, edici├│n/demolici├│n reversible y persistencia v3 (59.5s)
+
+  Slow test file: parque-arboleda.spec.cjs (59.5s)
+  Consider splitting slow test files to speed up parallel execution
+  1 passed (1.1m)
+
+
+Chrome / repetición con sincronización de la importación en la rama final
+
+
+> pereira-3d@0.1.0 test:e2e
+> playwright test --config dist/browser-runner/playwright.config.cjs --output dist/browser-runner/candidate-retry parque-arboleda-sincronizado.spec.cjs --grep landmarks, entorno
+
+
+Running 1 test using 1 worker
+
+(node:50624) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:50624) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 parque-arboleda-sincronizado.spec.cjs:40:33 ÔÇ║ Parque Arboleda y Av. Circunvalar ÔÇ║ landmarks, entorno, navegador de sectores, edici├│n/demolici├│n reversible y persistencia v3 (53.5s)
+
+  Slow test file: parque-arboleda-sincronizado.spec.cjs (53.5s)
+  Consider splitting slow test files to speed up parallel execution
+  1 passed (56.0s)

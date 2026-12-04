@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-11-29T23:41:15.704Z",
+  "results": [
+    {
+      "scene": "frontal-edificio-circunvalar",
+      "building": "building:bld_osm_w1569000432",
+      "centre": {
+        "x": 642.9484615384615,
+        "z": 681.4869230769232
+      },
+      "start": {
+        "x": 637.94,
+        "z": 658.79
+      },
+      "maxSpeedKmh": 40,
+      "contacts": 19,
+      "penetratingFrames": 0,
+      "stoppedAgainstIt": true
+    },
+    {
+      "scene": "trafico-gobernacion",
+      "vehicles": 40,
+      "simulatedSeconds": 19.828599999964197,
+      "frames": 808,
+      "samples": 32320,
+      "maxLevelJumpM": 0.22,
+      "onDeckSamples": 633,
+      "inTrenchSamples": 12341
+    }
+  ]
+}

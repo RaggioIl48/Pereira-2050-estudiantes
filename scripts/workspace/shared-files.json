@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "description": "Archivos y carpetas compartidos entre sectores. Una tarea que los modifique debe declararlos con -SharedFiles al crearse; dos tareas abiertas no pueden declarar la misma entrada sin -AllowSharedOverlap y un motivo registrado. Una carpeta termina en '/'.",
+  "sensitive": [
+    { "path": "src/domain/world/zones.ts", "area": "registro-de-zonas" },
+    { "path": "src/domain/world/sectors.ts", "area": "registro-de-sectores" },
+    { "path": "src/scene/SceneContents.tsx", "area": "composicion-de-escena" },
+    { "path": "src/scene/BuildingsLayer.tsx", "area": "edificios" },
+    { "path": "src/scene/ModelBuildingsLayer.tsx", "area": "edificios" },
+    { "path": "src/scene/TreesLayer.tsx", "area": "vegetacion" },
+    { "path": "src/persistence/loadWorld.ts", "area": "persistencia" },
+    { "path": "src/scene/CollisionSync.tsx", "area": "colisiones" },
+    { "path": "src/domain/collision/structureColliders.ts", "area": "colisiones" },
+    { "path": "src/domain/graph/", "area": "motor-vial" },
+    { "path": "src/domain/geometry/roadMesh.ts", "area": "motor-vial" },
+    { "path": "src/domain/geometry/roadSurface.ts", "area": "motor-vial" },
+    { "path": "src/domain/geometry/roadSeams.ts", "area": "motor-vial" },
+    { "path": "src/domain/commands/roads.ts", "area": "motor-vial" },
+    { "path": "src/persistence/", "area": "persistencia" },
+    { "path": "src/scene/rendering/", "area": "renderizador" },
+    { "path": "vite.config.ts", "area": "build" },
+    { "path": "playwright.config.ts", "area": "pruebas" },
+    { "path": "package.json", "area": "dependencias" },
+    { "path": "package-lock.json", "area": "dependencias" },
+    { "path": "docs/consolidation-manifest.json", "area": "consolidacion" },
+    { "path": "AGENTS.md", "area": "contrato" },
+    { "path": "docs/CONSOLIDATION_CONTRACT.md", "area": "contrato" }
+  ]
+}

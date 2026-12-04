@@ -1,0 +1,86 @@
+{
+  "label": "antes",
+  "errors": [],
+  "results": {
+    "general": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -466.55,
+          -5.05,
+          -23.9
+        ]
+      },
+      "info": {
+        "calls": 268,
+        "triangles": 4289818,
+        "points": 0,
+        "lines": 0,
+        "geometries": 424,
+        "textures": 44,
+        "fps": 428.6
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\app\\antes-general.png"
+    },
+    "central": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -447.55,
+          -4.75,
+          -48.55
+        ]
+      },
+      "info": {
+        "calls": 846,
+        "triangles": 6258720,
+        "points": 0,
+        "lines": 0,
+        "geometries": 744,
+        "textures": 44,
+        "fps": 307.5
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\app\\antes-central.png"
+    },
+    "church": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -467.55,
+          -4.65,
+          -78.4
+        ]
+      },
+      "info": {
+        "calls": 226,
+        "triangles": 4030392,
+        "points": 0,
+        "lines": 0,
+        "geometries": 744,
+        "textures": 44,
+        "fps": 480.1
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\app\\antes-church.png"
+    },
+    "aerial": {
+      "pose": {
+        "ground": -1.2,
+        "position": [
+          -374.55,
+          76.8,
+          69.1
+        ]
+      },
+      "info": {
+        "calls": 464,
+        "triangles": 4955444,
+        "points": 0,
+        "lines": 0,
+        "geometries": 745,
+        "textures": 44,
+        "fps": 341.9
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\app\\antes-aerial.png"
+    }
+  }
+}

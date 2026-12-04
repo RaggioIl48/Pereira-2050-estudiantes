@@ -1,0 +1,65 @@
+{
+  "label": "antes",
+  "views": {
+    "01-peatonal-plaza": {
+      "position": [
+        243.6,
+        -14.95,
+        336
+      ],
+      "target": [
+        258,
+        -9,
+        235
+      ],
+      "fov": 70,
+      "calls": 1,
+      "triangles": 1
+    },
+    "02-peatonal-exito": {
+      "position": [
+        278,
+        -11.35,
+        349
+      ],
+      "target": [
+        355,
+        -7,
+        349
+      ],
+      "fov": 70,
+      "calls": 1,
+      "triangles": 1
+    },
+    "03-aerea": {
+      "position": [
+        265,
+        250,
+        325
+      ],
+      "target": [
+        265,
+        -14,
+        324.9
+      ],
+      "fov": 45,
+      "calls": 1,
+      "triangles": 1
+    },
+    "04-oblicua": {
+      "position": [
+        135,
+        85,
+        455
+      ],
+      "target": [
+        275,
+        -12,
+        310
+      ],
+      "fov": 45,
+      "calls": 1,
+      "triangles": 1
+    }
+  }
+}

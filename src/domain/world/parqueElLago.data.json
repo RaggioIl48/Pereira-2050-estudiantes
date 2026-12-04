@@ -1,0 +1,1681 @@
+{
+ "schemaVersion": 1,
+ "fetchedAt": "2026-12-02",
+ "attribution": "© OpenStreetMap contributors (ODbL). Trees: 'Inventario de arboles Jardin Botanico UTP, y alcaldia de Pereira, 2018' as tagged in OSM.",
+ "origin": {
+  "lat": 4.8143212,
+  "lon": -75.694638
+ },
+ "park": {
+  "osmRelation": 7394937,
+  "outer": [
+   [
+    {
+     "x": -416.4,
+     "z": -91.42
+    },
+    {
+     "x": -453.73,
+     "z": -92.53
+    },
+    {
+     "x": -454.21,
+     "z": -87.73
+    },
+    {
+     "x": -433.93,
+     "z": -85.95
+    },
+    {
+     "x": -450.25,
+     "z": -73.73
+    },
+    {
+     "x": -454.48,
+     "z": -76.98
+    },
+    {
+     "x": -459.22,
+     "z": -79.43
+    },
+    {
+     "x": -464.33,
+     "z": -80.97
+    },
+    {
+     "x": -469.64,
+     "z": -81.57
+    },
+    {
+     "x": -474.96,
+     "z": -81.22
+    },
+    {
+     "x": -480.13,
+     "z": -79.89
+    },
+    {
+     "x": -484.98,
+     "z": -77.67
+    },
+    {
+     "x": -496.99,
+     "z": -91.79
+    },
+    {
+     "x": -474.69,
+     "z": -89.81
+    },
+    {
+     "x": -474.35,
+     "z": -97.73
+    },
+    {
+     "x": -508.95,
+     "z": -101.87
+    },
+    {
+     "x": -509.37,
+     "z": -97.64
+    },
+    {
+     "x": -517.65,
+     "z": -15.12
+    },
+    {
+     "x": -517.87,
+     "z": -13.02
+    },
+    {
+     "x": -482.93,
+     "z": -8.34
+    },
+    {
+     "x": -482.46,
+     "z": -13.12
+    },
+    {
+     "x": -504.5,
+     "z": -15.13
+    },
+    {
+     "x": -491.88,
+     "z": -26.75
+    },
+    {
+     "x": -487.32,
+     "z": -23.55
+    },
+    {
+     "x": -482.28,
+     "z": -21.19
+    },
+    {
+     "x": -476.91,
+     "z": -19.74
+    },
+    {
+     "x": -471.37,
+     "z": -19.25
+    },
+    {
+     "x": -465.81,
+     "z": -19.71
+    },
+    {
+     "x": -460.44,
+     "z": -21.15
+    },
+    {
+     "x": -455.39,
+     "z": -23.5
+    },
+    {
+     "x": -443.8,
+     "z": -9.4
+    },
+    {
+     "x": -461.97,
+     "z": -11.04
+    },
+    {
+     "x": -462.46,
+     "z": -6.27
+    },
+    {
+     "x": -426.67,
+     "z": -2.59
+    },
+    {
+     "x": -426.32,
+     "z": -6.79
+    },
+    {
+     "x": -416.98,
+     "z": -86.12
+    }
+   ]
+  ],
+  "holes": [
+   [
+    {
+     "x": -446.39,
+     "z": -47.08
+    },
+    {
+     "x": -447.45,
+     "z": -42.74
+    },
+    {
+     "x": -449.32,
+     "z": -38.68
+    },
+    {
+     "x": -451.91,
+     "z": -35.05
+    },
+    {
+     "x": -455.16,
+     "z": -31.97
+    },
+    {
+     "x": -458.91,
+     "z": -29.56
+    },
+    {
+     "x": -463.07,
+     "z": -27.9
+    },
+    {
+     "x": -467.45,
+     "z": -27.06
+    },
+    {
+     "x": -471.92,
+     "z": -27.06
+    },
+    {
+     "x": -476.31,
+     "z": -27.92
+    },
+    {
+     "x": -480.45,
+     "z": -29.59
+    },
+    {
+     "x": -484.21,
+     "z": -32
+    },
+    {
+     "x": -487.43,
+     "z": -35.09
+    },
+    {
+     "x": -490.03,
+     "z": -38.73
+    },
+    {
+     "x": -491.88,
+     "z": -42.8
+    },
+    {
+     "x": -492.92,
+     "z": -47.15
+    },
+    {
+     "x": -493.13,
+     "z": -51.61
+    },
+    {
+     "x": -475.57,
+     "z": -49.92
+    },
+    {
+     "x": -475.21,
+     "z": -48.14
+    },
+    {
+     "x": -474.31,
+     "z": -46.56
+    },
+    {
+     "x": -472.96,
+     "z": -45.33
+    },
+    {
+     "x": -471.3,
+     "z": -44.6
+    },
+    {
+     "x": -469.49,
+     "z": -44.42
+    },
+    {
+     "x": -467.72,
+     "z": -44.81
+    },
+    {
+     "x": -466.16,
+     "z": -45.75
+    },
+    {
+     "x": -464.97,
+     "z": -47.11
+    },
+    {
+     "x": -464.26,
+     "z": -48.79
+    }
+   ],
+   [
+    {
+     "x": -492.77,
+     "z": -54.42
+    },
+    {
+     "x": -475.2,
+     "z": -52.53
+    },
+    {
+     "x": -474.39,
+     "z": -54.36
+    },
+    {
+     "x": -472.98,
+     "z": -55.8
+    },
+    {
+     "x": -471.16,
+     "z": -56.65
+    },
+    {
+     "x": -469.15,
+     "z": -56.8
+    },
+    {
+     "x": -467.22,
+     "z": -56.24
+    },
+    {
+     "x": -465.62,
+     "z": -55.04
+    },
+    {
+     "x": -464.53,
+     "z": -53.35
+    },
+    {
+     "x": -464.11,
+     "z": -51.38
+    },
+    {
+     "x": -446,
+     "z": -49.44
+    },
+    {
+     "x": -446.09,
+     "z": -53.96
+    },
+    {
+     "x": -447.04,
+     "z": -58.39
+    },
+    {
+     "x": -448.83,
+     "z": -62.55
+    },
+    {
+     "x": -451.38,
+     "z": -66.28
+    },
+    {
+     "x": -454.59,
+     "z": -69.47
+    },
+    {
+     "x": -458.36,
+     "z": -71.99
+    },
+    {
+     "x": -462.54,
+     "z": -73.72
+    },
+    {
+     "x": -466.97,
+     "z": -74.63
+    },
+    {
+     "x": -471.5,
+     "z": -74.68
+    },
+    {
+     "x": -475.94,
+     "z": -73.86
+    },
+    {
+     "x": -480.15,
+     "z": -72.2
+    },
+    {
+     "x": -483.98,
+     "z": -69.76
+    },
+    {
+     "x": -487.24,
+     "z": -66.64
+    },
+    {
+     "x": -489.87,
+     "z": -62.95
+    },
+    {
+     "x": -491.73,
+     "z": -58.82
+    }
+   ],
+   [
+    {
+     "x": -431.99,
+     "z": -35.93
+    },
+    {
+     "x": -442.72,
+     "z": -36.95
+    },
+    {
+     "x": -444.24,
+     "z": -34.23
+    },
+    {
+     "x": -446.03,
+     "z": -31.67
+    },
+    {
+     "x": -434.08,
+     "z": -17.61
+    }
+   ],
+   [
+    {
+     "x": -429.06,
+     "z": -61.45
+    },
+    {
+     "x": -442.75,
+     "z": -62.69
+    },
+    {
+     "x": -443.31,
+     "z": -64.05
+    },
+    {
+     "x": -427.08,
+     "z": -76.4
+    }
+   ],
+   [
+    {
+     "x": -506.42,
+     "z": -68.91
+    },
+    {
+     "x": -495.22,
+     "z": -67.9
+    },
+    {
+     "x": -493.73,
+     "z": -70.04
+    },
+    {
+     "x": -505.16,
+     "z": -84
+    }
+   ],
+   [
+    {
+     "x": -507.69,
+     "z": -42.75
+    },
+    {
+     "x": -501.96,
+     "z": -42.25
+    },
+    {
+     "x": -500.74,
+     "z": -38.81
+    },
+    {
+     "x": -499.13,
+     "z": -35.52
+    },
+    {
+     "x": -508.81,
+     "z": -27.9
+    }
+   ],
+   [
+    {
+     "x": -497.13,
+     "z": -48.35
+    },
+    {
+     "x": -505.65,
+     "z": -49.33
+    },
+    {
+     "x": -503.95,
+     "z": -63.99
+    },
+    {
+     "x": -495.43,
+     "z": -63.01
+    }
+   ]
+  ]
+ },
+ "lakeBasin": {
+  "osmRelation": 7423841,
+  "rings": [
+   [
+    {
+     "x": -464.11,
+     "z": -51.38
+    },
+    {
+     "x": -464.53,
+     "z": -53.35
+    },
+    {
+     "x": -465.62,
+     "z": -55.04
+    },
+    {
+     "x": -467.22,
+     "z": -56.24
+    },
+    {
+     "x": -469.15,
+     "z": -56.8
+    },
+    {
+     "x": -471.16,
+     "z": -56.65
+    },
+    {
+     "x": -472.98,
+     "z": -55.8
+    },
+    {
+     "x": -474.39,
+     "z": -54.36
+    },
+    {
+     "x": -475.2,
+     "z": -52.53
+    },
+    {
+     "x": -492.77,
+     "z": -54.42
+    },
+    {
+     "x": -491.73,
+     "z": -58.82
+    },
+    {
+     "x": -489.87,
+     "z": -62.95
+    },
+    {
+     "x": -487.24,
+     "z": -66.64
+    },
+    {
+     "x": -483.98,
+     "z": -69.76
+    },
+    {
+     "x": -480.15,
+     "z": -72.2
+    },
+    {
+     "x": -475.94,
+     "z": -73.86
+    },
+    {
+     "x": -471.5,
+     "z": -74.68
+    },
+    {
+     "x": -466.97,
+     "z": -74.63
+    },
+    {
+     "x": -462.54,
+     "z": -73.72
+    },
+    {
+     "x": -458.36,
+     "z": -71.99
+    },
+    {
+     "x": -454.59,
+     "z": -69.47
+    },
+    {
+     "x": -451.38,
+     "z": -66.28
+    },
+    {
+     "x": -448.83,
+     "z": -62.55
+    },
+    {
+     "x": -447.04,
+     "z": -58.39
+    },
+    {
+     "x": -446.09,
+     "z": -53.96
+    },
+    {
+     "x": -446,
+     "z": -49.44
+    }
+   ],
+   [
+    {
+     "x": -493.13,
+     "z": -51.61
+    },
+    {
+     "x": -475.57,
+     "z": -49.92
+    },
+    {
+     "x": -475.21,
+     "z": -48.14
+    },
+    {
+     "x": -474.31,
+     "z": -46.56
+    },
+    {
+     "x": -472.96,
+     "z": -45.33
+    },
+    {
+     "x": -471.3,
+     "z": -44.6
+    },
+    {
+     "x": -469.49,
+     "z": -44.42
+    },
+    {
+     "x": -467.72,
+     "z": -44.81
+    },
+    {
+     "x": -466.16,
+     "z": -45.75
+    },
+    {
+     "x": -464.97,
+     "z": -47.11
+    },
+    {
+     "x": -464.26,
+     "z": -48.79
+    },
+    {
+     "x": -446.39,
+     "z": -47.08
+    },
+    {
+     "x": -447.45,
+     "z": -42.74
+    },
+    {
+     "x": -449.32,
+     "z": -38.68
+    },
+    {
+     "x": -451.91,
+     "z": -35.05
+    },
+    {
+     "x": -455.16,
+     "z": -31.97
+    },
+    {
+     "x": -458.91,
+     "z": -29.56
+    },
+    {
+     "x": -463.07,
+     "z": -27.9
+    },
+    {
+     "x": -467.45,
+     "z": -27.06
+    },
+    {
+     "x": -471.92,
+     "z": -27.06
+    },
+    {
+     "x": -476.31,
+     "z": -27.92
+    },
+    {
+     "x": -480.45,
+     "z": -29.59
+    },
+    {
+     "x": -484.21,
+     "z": -32
+    },
+    {
+     "x": -487.43,
+     "z": -35.09
+    },
+    {
+     "x": -490.03,
+     "z": -38.73
+    },
+    {
+     "x": -491.88,
+     "z": -42.8
+    },
+    {
+     "x": -492.92,
+     "z": -47.15
+    }
+   ]
+  ]
+ },
+ "lawns": {
+  "osmRelation": 7423882,
+  "rings": [
+   [
+    {
+     "x": -443.8,
+     "z": -9.4
+    },
+    {
+     "x": -461.97,
+     "z": -11.04
+    },
+    {
+     "x": -482.46,
+     "z": -13.12
+    },
+    {
+     "x": -504.5,
+     "z": -15.13
+    },
+    {
+     "x": -491.88,
+     "z": -26.75
+    },
+    {
+     "x": -487.32,
+     "z": -23.55
+    },
+    {
+     "x": -482.28,
+     "z": -21.19
+    },
+    {
+     "x": -476.91,
+     "z": -19.74
+    },
+    {
+     "x": -471.37,
+     "z": -19.25
+    },
+    {
+     "x": -465.81,
+     "z": -19.71
+    },
+    {
+     "x": -460.44,
+     "z": -21.15
+    },
+    {
+     "x": -455.39,
+     "z": -23.5
+    }
+   ],
+   [
+    {
+     "x": -431.99,
+     "z": -35.93
+    },
+    {
+     "x": -442.72,
+     "z": -36.95
+    },
+    {
+     "x": -444.24,
+     "z": -34.23
+    },
+    {
+     "x": -446.03,
+     "z": -31.67
+    },
+    {
+     "x": -434.08,
+     "z": -17.61
+    }
+   ],
+   [
+    {
+     "x": -429.06,
+     "z": -61.45
+    },
+    {
+     "x": -442.75,
+     "z": -62.69
+    },
+    {
+     "x": -443.31,
+     "z": -64.05
+    },
+    {
+     "x": -427.08,
+     "z": -76.4
+    }
+   ],
+   [
+    {
+     "x": -450.25,
+     "z": -73.73
+    },
+    {
+     "x": -433.93,
+     "z": -85.95
+    },
+    {
+     "x": -454.21,
+     "z": -87.73
+    },
+    {
+     "x": -474.69,
+     "z": -89.81
+    },
+    {
+     "x": -496.99,
+     "z": -91.79
+    },
+    {
+     "x": -484.98,
+     "z": -77.67
+    },
+    {
+     "x": -480.13,
+     "z": -79.89
+    },
+    {
+     "x": -474.96,
+     "z": -81.22
+    },
+    {
+     "x": -469.64,
+     "z": -81.57
+    },
+    {
+     "x": -464.33,
+     "z": -80.97
+    },
+    {
+     "x": -459.22,
+     "z": -79.43
+    },
+    {
+     "x": -454.48,
+     "z": -76.98
+    }
+   ],
+   [
+    {
+     "x": -506.42,
+     "z": -68.91
+    },
+    {
+     "x": -495.22,
+     "z": -67.9
+    },
+    {
+     "x": -493.73,
+     "z": -70.04
+    },
+    {
+     "x": -505.16,
+     "z": -84
+    }
+   ],
+   [
+    {
+     "x": -507.69,
+     "z": -42.75
+    },
+    {
+     "x": -501.96,
+     "z": -42.25
+    },
+    {
+     "x": -500.74,
+     "z": -38.81
+    },
+    {
+     "x": -499.13,
+     "z": -35.52
+    },
+    {
+     "x": -508.81,
+     "z": -27.9
+    }
+   ]
+  ]
+ },
+ "platforms": [
+  {
+   "osmRelation": 7423880,
+   "name": "El Lago",
+   "ring": [
+    {
+     "x": -462.46,
+     "z": -6.27
+    },
+    {
+     "x": -461.97,
+     "z": -11.04
+    },
+    {
+     "x": -482.46,
+     "z": -13.12
+    },
+    {
+     "x": -482.93,
+     "z": -8.34
+    }
+   ]
+  },
+  {
+   "osmRelation": 7423881,
+   "name": "Claret",
+   "ring": [
+    {
+     "x": -474.35,
+     "z": -97.73
+    },
+    {
+     "x": -474.69,
+     "z": -89.81
+    },
+    {
+     "x": -454.21,
+     "z": -87.73
+    },
+    {
+     "x": -453.73,
+     "z": -92.53
+    }
+   ]
+  }
+ ],
+ "trees": [
+  {
+   "id": 7495234162,
+   "x": -533.69,
+   "z": -104.05,
+   "commonName": "Acacia amarilla",
+   "heightM": 1.25
+  },
+  {
+   "id": 7495234163,
+   "x": -582.61,
+   "z": -106.16,
+   "commonName": "Acacia amarilla",
+   "heightM": 1
+  },
+  {
+   "id": 7495234182,
+   "x": -588.45,
+   "z": -118.47,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 11.74,
+   "crownM": 12.06
+  },
+  {
+   "id": 7495234183,
+   "x": -580.76,
+   "z": -115.16,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 15.02,
+   "crownM": 9.04
+  },
+  {
+   "id": 7495234184,
+   "x": -570.43,
+   "z": -117.47,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 8.54,
+   "crownM": 6.08
+  },
+  {
+   "id": 7495253785,
+   "x": -591.69,
+   "z": -104.42,
+   "species": "Familia",
+   "commonName": "Faltante"
+  },
+  {
+   "id": 7495253786,
+   "x": -586.15,
+   "z": -104.72,
+   "species": "Familia",
+   "commonName": "Faltante"
+  },
+  {
+   "id": 7495253787,
+   "x": -572.66,
+   "z": -104.12,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 11.18,
+   "crownM": 8.02
+  },
+  {
+   "id": 7495253788,
+   "x": -566.53,
+   "z": -102.04,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 7.79,
+   "crownM": 6.08
+  },
+  {
+   "id": 7495253789,
+   "x": -557.91,
+   "z": -102.79,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 9.54,
+   "crownM": 8.06
+  },
+  {
+   "id": 7495253790,
+   "x": -556.92,
+   "z": -103.57,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 5.92,
+   "crownM": 6.04
+  },
+  {
+   "id": 7495253791,
+   "x": -549.29,
+   "z": -103.53,
+   "species": "Familia",
+   "commonName": "Faltante"
+  },
+  {
+   "id": 7495253792,
+   "x": -536.14,
+   "z": -101.09,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 8.32,
+   "crownM": 7.08
+  },
+  {
+   "id": 7495253793,
+   "x": -528.12,
+   "z": -100.41,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 15.02,
+   "crownM": 11.25
+  },
+  {
+   "id": 7495253794,
+   "x": -529.95,
+   "z": -110.66,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 14.91,
+   "crownM": 7.08
+  },
+  {
+   "id": 7495253795,
+   "x": -522.44,
+   "z": -110.04,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 13.81,
+   "crownM": 7.09
+  },
+  {
+   "id": 7495253796,
+   "x": -401.78,
+   "z": -87.71,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 7.93,
+   "crownM": 8.04
+  },
+  {
+   "id": 7495253797,
+   "x": -378.3,
+   "z": -86.22,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 11.25,
+   "crownM": 7.05
+  },
+  {
+   "id": 7495253798,
+   "x": -367.08,
+   "z": -85.89,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 7.46,
+   "crownM": 7.04
+  },
+  {
+   "id": 7495253799,
+   "x": -342.82,
+   "z": -82.21,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 13.82,
+   "crownM": 9.02
+  },
+  {
+   "id": 7495253817,
+   "x": -349.44,
+   "z": 5.35,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 20.29,
+   "crownM": 9
+  },
+  {
+   "id": 7495253818,
+   "x": -350.88,
+   "z": 16.5,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 20.25,
+   "crownM": 13.62
+  },
+  {
+   "id": 7495253819,
+   "x": -362.99,
+   "z": 7.76,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 18.57,
+   "crownM": 13
+  },
+  {
+   "id": 7495253820,
+   "x": -371.5,
+   "z": 10.66,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 13.79,
+   "crownM": 10.45
+  },
+  {
+   "id": 7495253821,
+   "x": -382.87,
+   "z": 11.19,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 8.4,
+   "crownM": 12
+  },
+  {
+   "id": 7495253822,
+   "x": -394.01,
+   "z": 10.22,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 20.99,
+   "crownM": 12
+  },
+  {
+   "id": 7495253823,
+   "x": -406.6,
+   "z": 1.16,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 10.2,
+   "crownM": 10
+  },
+  {
+   "id": 7495253824,
+   "x": -407.38,
+   "z": 6.1,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 4.5,
+   "crownM": 3.2
+  },
+  {
+   "id": 7495253825,
+   "x": -416.04,
+   "z": 2.27,
+   "species": "Bauhinia kalbreyeri Harms.",
+   "commonName": "Casco de vaca",
+   "heightM": 19.76,
+   "crownM": 9
+  },
+  {
+   "id": 7495253834,
+   "x": -432.33,
+   "z": 82.74,
+   "species": "Archontophoenix cunninghamiana H.A. Wendl. & Drude",
+   "commonName": "Palma quency",
+   "heightM": 9,
+   "crownM": 4
+  },
+  {
+   "id": 7495253835,
+   "x": -431.03,
+   "z": 67.33,
+   "species": "Archontophoenix cunninghamiana H.A. Wendl. & Drude",
+   "commonName": "Palma quency",
+   "heightM": 5,
+   "crownM": 4.5
+  },
+  {
+   "id": 7495253836,
+   "x": -430.25,
+   "z": 60.03,
+   "species": "Archontophoenix cunninghamiana H.A. Wendl. & Drude",
+   "commonName": "Palma quency",
+   "heightM": 11,
+   "crownM": 4.5
+  },
+  {
+   "id": 7495253837,
+   "x": -429.39,
+   "z": 47.75,
+   "species": "Archontophoenix cunninghamiana H.A. Wendl. & Drude",
+   "commonName": "Palma quency",
+   "heightM": 6,
+   "crownM": 5
+  },
+  {
+   "id": 7495253838,
+   "x": -428.67,
+   "z": 43.78,
+   "species": "Archontophoenix cunninghamiana H.A. Wendl. & Drude",
+   "commonName": "Palma quency",
+   "heightM": 5.8,
+   "crownM": 5
+  },
+  {
+   "id": 7495253840,
+   "x": -423.32,
+   "z": 23.41,
+   "species": "Tabebuia rosea (Bertol.) DC.",
+   "commonName": "Guayacán rosado",
+   "heightM": 11.14,
+   "crownM": 7
+  },
+  {
+   "id": 7495253841,
+   "x": -420.46,
+   "z": 18.65,
+   "species": "Archontophoenix cunninghamiana H.A. Wendl. & Drude",
+   "commonName": "Palma quency",
+   "heightM": 4.5,
+   "crownM": 4
+  },
+  {
+   "id": 7495253842,
+   "x": -463.19,
+   "z": 1.52,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 9,
+   "crownM": 4.6
+  },
+  {
+   "id": 7495253843,
+   "x": -479.72,
+   "z": -1.33,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 8,
+   "crownM": 4.5
+  },
+  {
+   "id": 7495253844,
+   "x": -505.95,
+   "z": -5.27,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 4.5,
+   "crownM": 3
+  },
+  {
+   "id": 7495253845,
+   "x": -475.22,
+   "z": -71.21,
+   "species": "Adonidia merrillii (Becc.) Becc.",
+   "commonName": "Palma manila",
+   "heightM": 4.31,
+   "crownM": 2.1
+  },
+  {
+   "id": 7495253846,
+   "x": -453.78,
+   "z": -68.13,
+   "species": "Adonidia merrillii (Becc.) Becc.",
+   "commonName": "Palma manila",
+   "heightM": 2.45,
+   "crownM": 4.35
+  },
+  {
+   "id": 7495253847,
+   "x": -443.86,
+   "z": -42.64,
+   "species": "Adonidia merrillii (Becc.) Becc.",
+   "commonName": "Palma manila",
+   "heightM": 6.79,
+   "crownM": 1.9
+  },
+  {
+   "id": 7495253848,
+   "x": -456.91,
+   "z": -28.79,
+   "species": "Adonidia merrillii (Becc.) Becc.",
+   "commonName": "Palma manila",
+   "heightM": 5.39,
+   "crownM": 2.3
+  },
+  {
+   "id": 7495253849,
+   "x": -480.83,
+   "z": -30.42,
+   "species": "Adonidia merrillii (Becc.) Becc.",
+   "commonName": "Palma manila",
+   "heightM": 6.96,
+   "crownM": 2.5
+  },
+  {
+   "id": 7495253850,
+   "x": -488.74,
+   "z": -55.24,
+   "species": "Adonidia merrillii (Becc.) Becc.",
+   "commonName": "Palma manila",
+   "heightM": 4.73,
+   "crownM": 3
+  },
+  {
+   "id": 7495253851,
+   "x": -490.08,
+   "z": -51.42,
+   "species": "Adonidia merrillii (Becc.) Becc.",
+   "commonName": "Palma manila",
+   "heightM": 4.22,
+   "crownM": 2.3
+  },
+  {
+   "id": 7495253852,
+   "x": -494.88,
+   "z": -33.02,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 17.26,
+   "crownM": 10
+  },
+  {
+   "id": 7495253853,
+   "x": -506.25,
+   "z": -26.68,
+   "species": "Fraxinus chinensis Roxb",
+   "commonName": "Urapán",
+   "heightM": 26.76,
+   "crownM": 18
+  },
+  {
+   "id": 7495253854,
+   "x": -504.68,
+   "z": -39.34,
+   "species": "Fraxinus chinensis Roxb",
+   "commonName": "Urapán",
+   "heightM": 21.68,
+   "crownM": 13
+  },
+  {
+   "id": 7495253855,
+   "x": -502.75,
+   "z": -67.24,
+   "species": "Fraxinus chinensis Roxb",
+   "commonName": "Urapán",
+   "heightM": 32.69,
+   "crownM": 21
+  },
+  {
+   "id": 7495253856,
+   "x": -498.67,
+   "z": -75.38,
+   "species": "Roystonea regia (Kunth) O. F. Cook",
+   "commonName": "Palma cubana",
+   "heightM": 23.62,
+   "crownM": 8
+  },
+  {
+   "id": 7495253857,
+   "x": -492.35,
+   "z": -79.32,
+   "species": "Tabebuia rosea (Bertol.) DC.",
+   "commonName": "Guayacán rosado",
+   "heightM": 26.39,
+   "crownM": 13.39
+  },
+  {
+   "id": 7495253858,
+   "x": -501.15,
+   "z": -81.81,
+   "species": "Fraxinus chinensis Roxb",
+   "commonName": "Urapán",
+   "heightM": 23.67,
+   "crownM": 14
+  },
+  {
+   "id": 7495253859,
+   "x": -489.97,
+   "z": -93.25,
+   "species": "Fraxinus chinensis Roxb",
+   "commonName": "Urapán",
+   "heightM": 27.68,
+   "crownM": 15.24
+  },
+  {
+   "id": 7495253860,
+   "x": -476.04,
+   "z": -91.24,
+   "species": "Fraxinus chinensis Roxb",
+   "commonName": "Urapán",
+   "heightM": 27.97,
+   "crownM": 15
+  },
+  {
+   "id": 7495253861,
+   "x": -465.34,
+   "z": -85.08,
+   "species": "Tabebuia rosea (Bertol.) DC.",
+   "commonName": "Guayacán rosado",
+   "heightM": 11.27,
+   "crownM": 6.78
+  },
+  {
+   "id": 7495253862,
+   "x": -456.98,
+   "z": -82.81,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 9,
+   "crownM": 6
+  },
+  {
+   "id": 7495253863,
+   "x": -442.79,
+   "z": -73.48,
+   "species": "Bauhinia variegata L.",
+   "commonName": "Casco de buey",
+   "heightM": 16.91,
+   "crownM": 16.24
+  },
+  {
+   "id": 7495253864,
+   "x": -434.61,
+   "z": -82.65,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 12.25,
+   "crownM": 8.87
+  },
+  {
+   "id": 7495253865,
+   "x": -429.83,
+   "z": -73.41,
+   "species": "Roystonea regia (Kunth) O. F. Cook",
+   "commonName": "Palma cubana",
+   "heightM": 18,
+   "crownM": 7
+  },
+  {
+   "id": 7495253866,
+   "x": -434.55,
+   "z": -61.78,
+   "species": "Cedrela montana",
+   "commonName": "Cedro de montaña",
+   "heightM": 15.93,
+   "crownM": 5
+  },
+  {
+   "id": 7495253867,
+   "x": -432.68,
+   "z": -52.53,
+   "species": "Tabebuia rosea (Bertol.) DC.",
+   "commonName": "Guayacán rosado",
+   "heightM": 10.72,
+   "crownM": 10
+  },
+  {
+   "id": 7495253868,
+   "x": -436.44,
+   "z": -40.01,
+   "species": "Tabebuia rosea (Bertol.) DC.",
+   "commonName": "Guayacán rosado",
+   "heightM": 16,
+   "crownM": 7
+  },
+  {
+   "id": 7495253869,
+   "x": -440.75,
+   "z": -33.02,
+   "species": "Cedrela montana",
+   "commonName": "Cedro de montaña",
+   "heightM": 27.99,
+   "crownM": 19
+  },
+  {
+   "id": 7495253870,
+   "x": -434.03,
+   "z": -19.87,
+   "species": "Roystonea regia (Kunth) O. F. Cook",
+   "commonName": "Palma cubana",
+   "heightM": 15.98,
+   "crownM": 6
+  },
+  {
+   "id": 7495253871,
+   "x": -447.36,
+   "z": -21.92,
+   "species": "Tabebuia rosea (Bertol.) DC.",
+   "commonName": "Guayacán rosado",
+   "heightM": 16.54,
+   "crownM": 18
+  },
+  {
+   "id": 7495253872,
+   "x": -441.45,
+   "z": -12.41,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 15.37,
+   "crownM": 16
+  },
+  {
+   "id": 7495253873,
+   "x": -448.92,
+   "z": -10.47,
+   "species": "Bauhinia variegata L.",
+   "commonName": "Casco de buey",
+   "heightM": 17.69,
+   "crownM": 10
+  },
+  {
+   "id": 7495253874,
+   "x": -451.63,
+   "z": -11.44,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 12.73,
+   "crownM": 5.5
+  },
+  {
+   "id": 7495253875,
+   "x": -465.19,
+   "z": -15.93,
+   "species": "Fraxinus chinensis Roxb",
+   "commonName": "Urapán",
+   "heightM": 19.91,
+   "crownM": 16
+  },
+  {
+   "id": 7495253876,
+   "x": -475.44,
+   "z": -17.71,
+   "species": "Fraxinus chinensis Roxb",
+   "commonName": "Urapán",
+   "heightM": 23.92,
+   "crownM": 9
+  },
+  {
+   "id": 7495253877,
+   "x": -488.04,
+   "z": -15.46,
+   "species": "Bauhinia variegata L.",
+   "commonName": "Casco de buey",
+   "heightM": 17.53,
+   "crownM": 12
+  },
+  {
+   "id": 7495253878,
+   "x": -573.97,
+   "z": -19.65,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 13.26,
+   "crownM": 4.6
+  },
+  {
+   "id": 7495253879,
+   "x": -582.51,
+   "z": -20.54,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 12.73,
+   "crownM": 5
+  },
+  {
+   "id": 7495253880,
+   "x": -593.28,
+   "z": -21.28,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 19.19,
+   "crownM": 6
+  },
+  {
+   "id": 7495253881,
+   "x": -595.02,
+   "z": -16.03,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 6,
+   "crownM": 5
+  },
+  {
+   "id": 7495253882,
+   "x": -585.71,
+   "z": -15.97,
+   "species": "Jacaranda mimosifolia D. Don.",
+   "commonName": "Gualanday",
+   "heightM": 8.62,
+   "crownM": 3.26
+  },
+  {
+   "id": 7495253883,
+   "x": -577.3,
+   "z": -14.6,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 7,
+   "crownM": 6.26
+  },
+  {
+   "id": 7495253884,
+   "x": -575.6,
+   "z": -12.59,
+   "species": "Jacaranda mimosifolia D. Don.",
+   "commonName": "Gualanday",
+   "heightM": 15.16,
+   "crownM": 11
+  },
+  {
+   "id": 7495253885,
+   "x": -563.71,
+   "z": -9.47,
+   "species": "Jacaranda mimosifolia D. Don.",
+   "commonName": "Gualanday",
+   "heightM": 8.03,
+   "crownM": 4.08
+  },
+  {
+   "id": 7495253886,
+   "x": -535.92,
+   "z": -8.25,
+   "species": "Caesalpinia pluviosa DC.",
+   "commonName": "Acacia amarilla",
+   "heightM": 14,
+   "crownM": 8
+  }
+ ],
+ "wasteBaskets": [
+  {
+   "id": 10236171892,
+   "x": -586.81,
+   "z": -123.66
+  },
+  {
+   "id": 10242442772,
+   "x": -568.1,
+   "z": -12.36
+  },
+  {
+   "id": 10259427322,
+   "x": -402.06,
+   "z": -89.41
+  },
+  {
+   "id": 10307420376,
+   "x": -395.06,
+   "z": 7.46
+  },
+  {
+   "id": 10307433041,
+   "x": -525.59,
+   "z": -17.42
+  },
+  {
+   "id": 10307471142,
+   "x": -595.95,
+   "z": -25.23
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+TypeScript: PASS
+ESLint: PASS
+Build de producción: PASS
+Vite conserva los avisos de tamaño de bundle e importaciones mixtas de modelLoader.
+
+Vitest completo:
+ Test Files  113 passed (113)
+      Tests  756 passed (756)
+   Duration  156.15s (transform 6.80s, setup 0ms, collect 74.15s, tests 275.02s, environment 201.82s, prepare 27.44s)

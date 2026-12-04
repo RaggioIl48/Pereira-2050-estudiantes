@@ -1,0 +1,1246 @@
+{
+  "schemaVersion": "1.0",
+  "zoneId": "avenida-circunvalar",
+  "label": "Avenida Circunvalar · Identidad Urbana (Pereira 2050)",
+  "baseCommit": "e4d928d",
+  "coordinateContract": {
+    "units": "m",
+    "upAxis": "+Y",
+    "frontAxis": "+Z",
+    "pivot": "centered X/Z at 0.000 m, min.y = 0.000 m",
+    "materialConvention": "Kind_RRGGBB (compatible with src/scene/materials/surfaceMaterials.ts)",
+    "gltfExtensionsRequired": []
+  },
+  "landmarks": [
+    {
+      "id": "parque-fundadores-prometeo",
+      "displayName": "Parque Fundadores / Monumento a los Fundadores ('El Prometeo')",
+      "kind": "public_space",
+      "osmRef": "area_osm_w554568378 + node_5286390413",
+      "sector": "pilot_fundadores_la_julia",
+      "integrationStatus": "active_pilot_corridor",
+      "glbPath": "models/zones/circunvalar/parque-fundadores-prometeo.glb",
+      "blendPath": "art/zones/circunvalar/blend/parque-fundadores-prometeo.blend",
+      "worldPosition": {
+        "x": 553.745,
+        "z": 661.655
+      },
+      "lowerTerraceM": 3.8,
+      "rotationDeg": 0,
+      "verifiedTraits": [
+        "Poligono OSM exacto area_osm_w554568378 (490.5 m2) en entrada occidental de Circunvalar",
+        "Zocalo de contencion y terraza escalonada adaptada a pendiente W->E (+0.73..+6.77 m)",
+        "Monumento a los Fundadores ('El Prometeo', Rodrigo Arenas Betancourt, 1965) en nodo OSM 5286390413",
+        "Arco parabolico en concreto arquitectonico y figura en bronce patinado alzando la llama"
+      ],
+      "dimensionsGltf": {
+        "width": 27.541,
+        "height": 12.283,
+        "depth": 21.618
+      },
+      "triangleCount": 992,
+      "vertexCount": 912,
+      "sha256": "0ece16c2e21bbb354e5ee58eef2d1af90d262f4e48f56c830cc08a70710dd3da",
+      "sizeBytes": 73208,
+      "nodes": [
+        "ParqueFundadoresPrometeo"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_8b867d",
+        "Paving_b8aea0",
+        "Stone_5f5a52",
+        "Concrete_b5b0a6",
+        "Paving_c47b63",
+        "Stone_c6bfb2",
+        "Stone_8b857b",
+        "Grass_4e7538",
+        "Concrete_d8d4cc",
+        "Wood_8b5e3c",
+        "Concrete_e4dfd5",
+        "Bronze_4b3d2e",
+        "Paint_d97a26",
+        "Emissive_fff2d6",
+        "Metal_3b4249"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "areaId": "area_osm_w554568378",
+      "monumentPosition": {
+        "x": 544.76,
+        "z": 660.63
+      }
+    },
+    {
+      "id": "parque-la-julia",
+      "displayName": "Parque La Julia y Escultura 'La Julia'",
+      "kind": "public_space",
+      "osmRef": "area_osm_w975803778 + node_10287815153",
+      "sector": "pilot_fundadores_la_julia",
+      "integrationStatus": "active_pilot_corridor",
+      "glbPath": "models/zones/circunvalar/parque-la-julia.glb",
+      "blendPath": "art/zones/circunvalar/blend/parque-la-julia.blend",
+      "worldPosition": {
+        "x": 845.77,
+        "z": 713.315
+      },
+      "lowerTerraceM": 5.2,
+      "rotationDeg": 0,
+      "verifiedTraits": [
+        "Poligono OSM exacto de 18 vertices area_osm_w975803778 (1,462.6 m2)",
+        "Tres terrazas longitudinales con escalinatas absorbiendo +4.8 m de pendiente N->S",
+        "Plataforma pavimentada despejada respetando el quiosco existente bld_osm_w1125011355 (Helada)",
+        "Escultura 'La Julia' (Jhon Castles, 2019) en proa norte: tripode retorcido en acero oxidado original"
+      ],
+      "dimensionsGltf": {
+        "width": 47.693,
+        "height": 7.931,
+        "depth": 81.771
+      },
+      "triangleCount": 1056,
+      "vertexCount": 624,
+      "sha256": "376eb3f9cf276f75d79ce872bd71372a7e9e8f37b9734ab91e0acc716c04cee6",
+      "sizeBytes": 76616,
+      "nodes": [
+        "ParqueLaJulia"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_8b867d",
+        "Paving_b8aea0",
+        "Sidewalk_cfc9be",
+        "Paving_c47b63",
+        "Stone_8b857b",
+        "Stone_c6bfb2",
+        "Concrete_d8d4cc",
+        "Wood_8b5e3c",
+        "Grass_4e7538",
+        "Paving_7d7972",
+        "Metal_78442a"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "areaId": "area_osm_w975803778",
+      "monumentPosition": {
+        "x": 828.85,
+        "z": 678.53
+      },
+      "preservedInternalBuilding": {
+        "id": "bld_osm_w1125011355",
+        "x": 858.53,
+        "z": 713.31
+      }
+    },
+    {
+      "id": "edificio-capitol-circunvalar",
+      "displayName": "Edificio Capitol · Frente Comercial y Residencial Circunvalar",
+      "kind": "building_landmark",
+      "osmRef": "bld_osm_w806198864",
+      "sector": "pilot_fundadores_la_julia",
+      "integrationStatus": "active_pilot_corridor",
+      "glbPath": "models/zones/circunvalar/edificio-capitol-circunvalar.glb",
+      "blendPath": "art/zones/circunvalar/blend/edificio-capitol-circunvalar.blend",
+      "worldPosition": {
+        "x": 668.18,
+        "z": 632.29
+      },
+      "lowerTerraceM": 0.0,
+      "rotationDeg": 2.0,
+      "verifiedTraits": [
+        "8 niveles verificados en OSM (24.0 m) sobre bld_osm_w806198864 frente a Av. Circunvalar",
+        "Basamento gastronomico de doble altura con porticos, vitrinas iluminadas, pergola y toldos",
+        "Torre en ladrillo a la vista, losas blancas continuas, balcones de vidrio templado y quiebrasoles"
+      ],
+      "dimensionsGltf": {
+        "width": 18.3,
+        "height": 25.4,
+        "depth": 22.4
+      },
+      "triangleCount": 1128,
+      "vertexCount": 752,
+      "sha256": "0ff7ba98247278c08359a3a03108f5892c47873dd7464252b51aec865fc522dc",
+      "sizeBytes": 92740,
+      "nodes": [
+        "EdificioCapitolCircunvalar"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Stone_8b857b",
+        "Concrete_8b867d",
+        "GlassLit_f4dc9e",
+        "Glass_2c3e4c",
+        "Metal_3b4249",
+        "Concrete_e4dfd5",
+        "Wood_8b5e3c",
+        "Awning_b8432e",
+        "Awning_244c3c",
+        "Brick_9e4f36",
+        "Plaster_efeae0",
+        "Brick_7d3c28",
+        "GlassRail_9db3ba",
+        "Metal_aeb6bd",
+        "Roof_6e7278",
+        "Concrete_b5b0a6"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "buildingId": "bld_osm_w806198864",
+      "landmarkModelSpec": {
+        "referenceWidth": 18.57,
+        "referenceDepth": 21.63,
+        "referenceHeight": 24.0,
+        "rotationDeg": 2.0,
+        "offset": {
+          "x": 0,
+          "z": 0
+        }
+      }
+    },
+    {
+      "id": "parque-la-rebeca",
+      "displayName": "Parque La Rebeca y Fuente Ornamental",
+      "kind": "public_space",
+      "osmRef": "area_osm_r7747943 + node_5351777001",
+      "sector": "eastern_extension_la_rebeca",
+      "integrationStatus": "ready_for_eastern_extension",
+      "glbPath": "models/zones/circunvalar/parque-la-rebeca.glb",
+      "blendPath": "art/zones/circunvalar/blend/parque-la-rebeca.blend",
+      "worldPosition": {
+        "x": 1529.27,
+        "z": 704.59
+      },
+      "lowerTerraceM": 3.4,
+      "rotationDeg": 0,
+      "verifiedTraits": [
+        "Poligono OSM existente area_osm_r7747943 (1,966.5 m2) en confluencia Calle 3 x Cra 13",
+        "Fuente circular escalonada con lamina de agua y escultura 'La Rebeca' (Leonidas Mendez Vera)",
+        "Senderos radiales en adoquin, rampas accesibles y bancas curvas con retiro vial de 1.2 m",
+        "Preparado fuera del tramo piloto actual para la integracion de Circunvalar oriental"
+      ],
+      "dimensionsGltf": {
+        "width": 68.343,
+        "height": 8.12,
+        "depth": 56.03
+      },
+      "triangleCount": 1352,
+      "vertexCount": 1112,
+      "sha256": "fbc309a0a83654979ac6673180412eaa893bdee02a3d034a6e104291199fa149",
+      "sizeBytes": 82160,
+      "nodes": [
+        "ParqueLaRebeca"
+      ],
+      "nodeCount": 1,
+      "materials": [
+        "Concrete_8b867d",
+        "Sidewalk_cfc9be",
+        "Curb_b8b2a8",
+        "Grass_4e7538",
+        "Cobble_9a948a",
+        "Paving_b8aea0",
+        "Paving_c47b63",
+        "Marking_e8b41c",
+        "Stone_c6bfb2",
+        "Stone_8b857b",
+        "Glass_4c7b92",
+        "Concrete_d8d4cc",
+        "Wood_8b5e3c"
+      ],
+      "embeddedImages": 0,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "areaId": "area_osm_r7747943",
+      "monumentPosition": {
+        "x": 1526.88,
+        "z": 689.39
+      }
+    }
+  ],
+  "reusedUrbanElements": [
+    {
+      "id": "roadside-tree-5286373479",
+      "role": "roadside_tree_osm",
+      "osmId": 5286373479,
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 608.21,
+        "z": 666.88
+      },
+      "rotationDeg": 0,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495251949",
+      "role": "roadside_tree_osm",
+      "osmId": 7495251949,
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 689.03,
+        "z": 652.39
+      },
+      "rotationDeg": 37,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495251950",
+      "role": "roadside_tree_osm",
+      "osmId": 7495251950,
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 661.07,
+        "z": 652.34
+      },
+      "rotationDeg": 74,
+      "scale": 0.95,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495254627",
+      "role": "roadside_tree_osm",
+      "osmId": 7495254627,
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 571.42,
+        "z": 644.36
+      },
+      "rotationDeg": 111,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495254628",
+      "role": "roadside_tree_osm",
+      "osmId": 7495254628,
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 586.25,
+        "z": 647.59
+      },
+      "rotationDeg": 148,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495254629",
+      "role": "roadside_tree_osm",
+      "osmId": 7495254629,
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 596.84,
+        "z": 649.35
+      },
+      "rotationDeg": 185,
+      "scale": 0.95,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495254630",
+      "role": "roadside_tree_osm",
+      "osmId": 7495254630,
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 618.94,
+        "z": 669.55
+      },
+      "rotationDeg": 222,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495254631",
+      "role": "roadside_tree_osm",
+      "osmId": 7495254631,
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 615.15,
+        "z": 650.24
+      },
+      "rotationDeg": 259,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495254632",
+      "role": "roadside_tree_osm",
+      "osmId": 7495254632,
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 645.09,
+        "z": 652.73
+      },
+      "rotationDeg": 296,
+      "scale": 0.95,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495254633",
+      "role": "roadside_tree_osm",
+      "osmId": 7495254633,
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 648.66,
+        "z": 651.43
+      },
+      "rotationDeg": 333,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257292",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257292,
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 694.84,
+        "z": 653.02
+      },
+      "rotationDeg": 10,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257293",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257293,
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 742.69,
+        "z": 657.36
+      },
+      "rotationDeg": 47,
+      "scale": 0.95,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257294",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257294,
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 756.73,
+        "z": 658.59
+      },
+      "rotationDeg": 84,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257295",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257295,
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 758.1,
+        "z": 658.7
+      },
+      "rotationDeg": 121,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257296",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257296,
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 775.72,
+        "z": 658.3
+      },
+      "rotationDeg": 158,
+      "scale": 0.95,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257297",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257297,
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 792.95,
+        "z": 657.96
+      },
+      "rotationDeg": 195,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257298",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257298,
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 798.6,
+        "z": 662.04
+      },
+      "rotationDeg": 232,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257299",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257299,
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 816.51,
+        "z": 652.65
+      },
+      "rotationDeg": 269,
+      "scale": 0.95,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257300",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257300,
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 816.65,
+        "z": 653.43
+      },
+      "rotationDeg": 306,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257344",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257344,
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 824.34,
+        "z": 654.17
+      },
+      "rotationDeg": 343,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257345",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257345,
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 837.13,
+        "z": 663.05
+      },
+      "rotationDeg": 20,
+      "scale": 0.95,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257346",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257346,
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 848.01,
+        "z": 669.47
+      },
+      "rotationDeg": 57,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-7495257347",
+      "role": "roadside_tree_osm",
+      "osmId": 7495257347,
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 858.82,
+        "z": 673.75
+      },
+      "rotationDeg": 94,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-10287759992",
+      "role": "roadside_tree_osm",
+      "osmId": 10287759992,
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 590.97,
+        "z": 663.32
+      },
+      "rotationDeg": 131,
+      "scale": 0.95,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-10287815155",
+      "role": "roadside_tree_osm",
+      "osmId": 10287815155,
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 840.89,
+        "z": 675.91
+      },
+      "rotationDeg": 168,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "roadside-tree-14298036967",
+      "role": "roadside_tree_osm",
+      "osmId": 14298036967,
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 564.04,
+        "z": 655.95
+      },
+      "rotationDeg": 205,
+      "scale": 1.05,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "fundadores-tree-1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 564.2,
+        "z": 668.2
+      },
+      "rotationDeg": 126,
+      "scale": 1.0,
+      "localLiftM": 1.15,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "fundadores-tree-2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 562.5,
+        "z": 659.8
+      },
+      "rotationDeg": 211,
+      "scale": 0.95,
+      "localLiftM": 1.15,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "fundadores-tree-3",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 550.2,
+        "z": 669.4
+      },
+      "rotationDeg": 246,
+      "scale": 0.95,
+      "localLiftM": 0.25,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "julia-tree-1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 836.5,
+        "z": 684.5
+      },
+      "rotationDeg": 282,
+      "scale": 1.05,
+      "localLiftM": 0.15,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "julia-tree-2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 844.5,
+        "z": 692.2
+      },
+      "rotationDeg": 78,
+      "scale": 1.0,
+      "localLiftM": 0.35,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "julia-tree-3",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 856.2,
+        "z": 701.5
+      },
+      "rotationDeg": 56,
+      "scale": 1.05,
+      "localLiftM": 0.65,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "julia-tree-4",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 856.8,
+        "z": 725.5
+      },
+      "rotationDeg": 326,
+      "scale": 1.05,
+      "localLiftM": 0.7,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "julia-tree-5",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 858.0,
+        "z": 738.5
+      },
+      "rotationDeg": 258,
+      "scale": 1.1,
+      "localLiftM": 0.85,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "julia-tree-6",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 847.2,
+        "z": 744.2
+      },
+      "rotationDeg": 315,
+      "scale": 1.0,
+      "localLiftM": 0.85,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "julia-tree-7",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 863.2,
+        "z": 733.5
+      },
+      "rotationDeg": 294,
+      "scale": 0.95,
+      "localLiftM": 0.85,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "rebeca-tree-1",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1506.0,
+        "z": 683.0
+      },
+      "rotationDeg": 83,
+      "scale": 1.1,
+      "localLiftM": 0.25,
+      "sector": "eastern_extension_la_rebeca"
+    },
+    {
+      "id": "rebeca-tree-2",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 1546.0,
+        "z": 682.5
+      },
+      "rotationDeg": 114,
+      "scale": 1.05,
+      "localLiftM": 0.25,
+      "sector": "eastern_extension_la_rebeca"
+    },
+    {
+      "id": "rebeca-tree-3",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "worldPosition": {
+        "x": 1515.0,
+        "z": 718.0
+      },
+      "rotationDeg": 121,
+      "scale": 1.05,
+      "localLiftM": 0.25,
+      "sector": "eastern_extension_la_rebeca"
+    },
+    {
+      "id": "rebeca-tree-4",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "worldPosition": {
+        "x": 1536.0,
+        "z": 699.5
+      },
+      "rotationDeg": 225,
+      "scale": 1.0,
+      "localLiftM": 0.25,
+      "sector": "eastern_extension_la_rebeca"
+    },
+    {
+      "id": "rebeca-tree-5",
+      "role": "park_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-rosado.glb",
+      "worldPosition": {
+        "x": 1519.0,
+        "z": 681.5
+      },
+      "rotationDeg": 357,
+      "scale": 1.0,
+      "localLiftM": 0.25,
+      "sector": "eastern_extension_la_rebeca"
+    },
+    {
+      "id": "shop-awning-1",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/acceso-comercial-toldo.glb",
+      "worldPosition": {
+        "x": 620.0,
+        "z": 646.5
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-window-1",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/vitrina-comercial-modular.glb",
+      "worldPosition": {
+        "x": 628.0,
+        "z": 646.5
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-sign-1",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/aviso-bandera-comercial.glb",
+      "worldPosition": {
+        "x": 635.0,
+        "z": 648.0
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-awning-2",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/acceso-comercial-toldo.glb",
+      "worldPosition": {
+        "x": 690.0,
+        "z": 646.8
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-window-2",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/vitrina-comercial-modular.glb",
+      "worldPosition": {
+        "x": 706.0,
+        "z": 646.8
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-lightbox-1",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/aviso-fachada-caja-luz.glb",
+      "worldPosition": {
+        "x": 714.0,
+        "z": 647.2
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-awning-3",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/acceso-comercial-toldo.glb",
+      "worldPosition": {
+        "x": 745.0,
+        "z": 648.0
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-window-3",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/vitrina-comercial-modular.glb",
+      "worldPosition": {
+        "x": 778.0,
+        "z": 648.2
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-sign-2",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/aviso-bandera-comercial.glb",
+      "worldPosition": {
+        "x": 785.0,
+        "z": 649.5
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-awning-4",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/acceso-comercial-toldo.glb",
+      "worldPosition": {
+        "x": 658.0,
+        "z": 672.5
+      },
+      "rotationDeg": 180,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-window-4",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/vitrina-comercial-modular.glb",
+      "worldPosition": {
+        "x": 674.0,
+        "z": 672.5
+      },
+      "rotationDeg": 180,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-awning-5",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/acceso-comercial-toldo.glb",
+      "worldPosition": {
+        "x": 708.0,
+        "z": 673.2
+      },
+      "rotationDeg": 180,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-lightbox-2",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/aviso-fachada-caja-luz.glb",
+      "worldPosition": {
+        "x": 736.0,
+        "z": 673.5
+      },
+      "rotationDeg": 180,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shop-awning-6",
+      "role": "commercial_frontage",
+      "glbPath": "models/urban-elements/acceso-comercial-toldo.glb",
+      "worldPosition": {
+        "x": 770.0,
+        "z": 673.8
+      },
+      "rotationDeg": 180,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "lamp-circ-1",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 575.0,
+        "z": 653.0
+      },
+      "rotationDeg": 2,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "lamp-circ-2",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 630.0,
+        "z": 654.2
+      },
+      "rotationDeg": 2,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "lamp-circ-3",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 685.0,
+        "z": 655.8
+      },
+      "rotationDeg": 2,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "lamp-circ-4",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 740.0,
+        "z": 657.6
+      },
+      "rotationDeg": 2,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "lamp-circ-5",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/luminaria-avenida-doble.glb",
+      "worldPosition": {
+        "x": 795.0,
+        "z": 659.4
+      },
+      "rotationDeg": 2,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "lamp-julia-1",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 833.0,
+        "z": 686.0
+      },
+      "rotationDeg": -70,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "lamp-julia-2",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 854.0,
+        "z": 718.0
+      },
+      "rotationDeg": 110,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "lamp-rebeca-1",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1518.0,
+        "z": 682.0
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "eastern_extension_la_rebeca"
+    },
+    {
+      "id": "lamp-rebeca-2",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "worldPosition": {
+        "x": 1536.0,
+        "z": 692.0
+      },
+      "rotationDeg": 180,
+      "scale": 1.0,
+      "sector": "eastern_extension_la_rebeca"
+    },
+    {
+      "id": "shelter-circ-1",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "worldPosition": {
+        "x": 612.0,
+        "z": 651.5
+      },
+      "rotationDeg": 4,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "shelter-circ-2",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "worldPosition": {
+        "x": 788.0,
+        "z": 669.5
+      },
+      "rotationDeg": 182,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "bikerack-fundadores",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/cicloparqueadero-modular.glb",
+      "worldPosition": {
+        "x": 548.0,
+        "z": 654.0
+      },
+      "rotationDeg": 12,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "bikerack-julia",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/cicloparqueadero-modular.glb",
+      "worldPosition": {
+        "x": 841.0,
+        "z": 681.5
+      },
+      "rotationDeg": -25,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "recycle-fundadores",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "worldPosition": {
+        "x": 560.0,
+        "z": 667.0
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "recycle-julia",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "worldPosition": {
+        "x": 856.0,
+        "z": 706.0
+      },
+      "rotationDeg": 90,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "planter-capitol-1",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 662.0,
+        "z": 647.5
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "planter-capitol-2",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/jardinera-anden-compacta.glb",
+      "worldPosition": {
+        "x": 674.0,
+        "z": 647.5
+      },
+      "rotationDeg": 0,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "rail-fundadores-1",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "worldPosition": {
+        "x": 554.0,
+        "z": 651.2
+      },
+      "rotationDeg": -12,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "signal-fundadores",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/semaforo-avenida-mensula.glb",
+      "worldPosition": {
+        "x": 541.5,
+        "z": 646.5
+      },
+      "rotationDeg": 8,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    },
+    {
+      "id": "ped-signal-julia",
+      "role": "avenue_furniture",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "worldPosition": {
+        "x": 826.5,
+        "z": 670.5
+      },
+      "rotationDeg": 165,
+      "scale": 1.0,
+      "sector": "pilot_fundadores_la_julia"
+    }
+  ],
+  "deferredIntegration": [
+    {
+      "id": "parque-arboleda",
+      "displayName": "Centro Comercial Parque Arboleda",
+      "osmRef": "bld_osm_w131705685",
+      "wgs84": {
+        "lat": 4.80749,
+        "lon": -75.68381
+      },
+      "worldPosition": {
+        "x": 1199.29,
+        "z": 759.96
+      },
+      "terrainElevationM": 18.3,
+      "footprintBoundingBoxM": {
+        "width": 96.25,
+        "depth": 163.84,
+        "areaM2": 10302.0
+      },
+      "osmLevels": 5,
+      "osmHeightM": 15.0,
+      "reasonDeferred": "Ubicado ~350 m al este de La Julia, fuera del tramo piloto actual Fundadores-La Julia (X 537..875 m).",
+      "integrationContract": "Conectar cuando se extienda el corredor Circunvalar hacia Arboleda-Pinares modelando basamento escalonado en ladera, cubierta de luz natural y torre de oficinas."
+    },
+    {
+      "id": "parque-popular-modelo",
+      "displayName": "Parque Popular Modelo",
+      "osmRef": "area_osm_r7747935",
+      "wgs84": {
+        "lat": 4.80879,
+        "lon": -75.68151
+      },
+      "worldPosition": {
+        "x": 1454.33,
+        "z": 614.93
+      },
+      "terrainElevationM": 42.75,
+      "areaM2": 1512.6,
+      "reasonDeferred": "Ubicado en el extremo oriental junto a Parque La Rebeca, fuera del tramo piloto actual.",
+      "integrationContract": "Conectar junto con Parque La Rebeca al habilitar la zona oriental de Avenida Circunvalar."
+    }
+  ]
+}

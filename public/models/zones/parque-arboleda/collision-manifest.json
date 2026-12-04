@@ -1,0 +1,1709 @@
+{
+  "schemaVersion": "1.0",
+  "zoneId": "parque-arboleda-circunvalar",
+  "coveredByProjectBuildings": [
+    "bld_osm_w131705685",
+    "bld_osm_w806206509",
+    "bld_osm_w806206945",
+    "bld_osm_w1576121840"
+  ],
+  "coveredByProjectBuildingsNotes": [
+    {
+      "buildingId": "bld_osm_w131705685",
+      "landmarkId": "parque-arboleda",
+      "handledBy": "buildingObstacles(building, groundAt)",
+      "roadOverlapFlag": {
+        "roadId": "road_osm_1008277612",
+        "roadNodeId": "node_1008277612_0_1",
+        "roadNodePosition": {
+          "x": 1220.73,
+          "z": 732.28
+        },
+        "roadWidthM": 5,
+        "carriagewayClearanceM": -2.5,
+        "note": "OSM east parking ramp road_osm_1008277612 terminates inside bld_osm_w131705685 wall; documented in Codex road handoff while preserving buildingObstacles() contract."
+      }
+    },
+    {
+      "buildingId": "bld_osm_w806206509",
+      "landmarkId": "west-torre-malaga",
+      "handledBy": "buildingObstacles(building, groundAt)",
+      "roadOverlapFlag": null
+    },
+    {
+      "buildingId": "bld_osm_w806206945",
+      "landmarkId": "east-corner-calle5",
+      "handledBy": "buildingObstacles(building, groundAt)",
+      "roadOverlapFlag": null
+    },
+    {
+      "buildingId": "bld_osm_w1576121840",
+      "landmarkId": "south-circunvalar-plaza",
+      "handledBy": "buildingObstacles(building, groundAt)",
+      "roadOverlapFlag": null
+    }
+  ],
+  "structureColliders": {
+    "zoneId": "parque-arboleda-circunvalar",
+    "chunkM": 3,
+    "assets": [
+      {
+        "assetId": "parque-arboleda-entorno",
+        "glbPath": "models/zones/parque-arboleda/parque-arboleda-entorno.glb",
+        "sha256": "3b9225859306ad4265b9eac4e1c6c75f19d80e80abbbd0880d57960745449e15",
+        "bridgeIds": [],
+        "halfThickness": 0.25,
+        "walls": [],
+        "polygons": [
+          {
+            "id": "parque-arboleda-entorno:jardinera-rampa-centro",
+            "label": "Jardinera frontal jardinera-rampa-centro",
+            "kind": "structure",
+            "points": [
+              {
+                "x": 1198.145,
+                "z": 848.055
+              },
+              {
+                "x": 1205.693,
+                "z": 848.935
+              },
+              {
+                "x": 1205.855,
+                "z": 847.545
+              },
+              {
+                "x": 1198.307,
+                "z": 846.665
+              }
+            ],
+            "yMin": 26.62,
+            "yMax": 27.76
+          },
+          {
+            "id": "parque-arboleda-entorno:jardinera-oeste",
+            "label": "Jardinera frontal jardinera-oeste",
+            "kind": "structure",
+            "points": [
+              {
+                "x": 1183.449,
+                "z": 844.674
+              },
+              {
+                "x": 1192.389,
+                "z": 845.716
+              },
+              {
+                "x": 1192.551,
+                "z": 844.326
+              },
+              {
+                "x": 1183.611,
+                "z": 843.284
+              }
+            ],
+            "yMin": 26.62,
+            "yMax": 27.76
+          },
+          {
+            "id": "parque-arboleda-entorno:jardinera-sureste",
+            "label": "Jardinera frontal jardinera-sureste",
+            "kind": "structure",
+            "points": [
+              {
+                "x": 1223.844,
+                "z": 848.012
+              },
+              {
+                "x": 1232.982,
+                "z": 849.078
+              },
+              {
+                "x": 1233.156,
+                "z": 847.588
+              },
+              {
+                "x": 1224.018,
+                "z": 846.522
+              }
+            ],
+            "yMin": 26.62,
+            "yMax": 27.76
+          },
+          {
+            "id": "parque-arboleda-entorno:jardinera-sur-oeste",
+            "label": "Jardinera andén sur jardinera-sur-oeste",
+            "kind": "structure",
+            "points": [
+              {
+                "x": 1178.705,
+                "z": 870.301
+              },
+              {
+                "x": 1189.137,
+                "z": 871.49
+              },
+              {
+                "x": 1189.295,
+                "z": 870.099
+              },
+              {
+                "x": 1178.863,
+                "z": 868.91
+              }
+            ],
+            "yMin": 28.92,
+            "yMax": 29.75
+          },
+          {
+            "id": "parque-arboleda-entorno:jardinera-sur-este",
+            "label": "Jardinera andén sur jardinera-sur-este",
+            "kind": "structure",
+            "points": [
+              {
+                "x": 1210.705,
+                "z": 873.101
+              },
+              {
+                "x": 1221.137,
+                "z": 874.29
+              },
+              {
+                "x": 1221.295,
+                "z": 872.899
+              },
+              {
+                "x": 1210.863,
+                "z": 871.71
+              }
+            ],
+            "yMin": 28.92,
+            "yMax": 29.75
+          },
+          {
+            "id": "parque-arboleda-entorno:zocalo-norte",
+            "label": "Zócalo de contención Carrera 12 Bis",
+            "kind": "structure",
+            "points": [
+              {
+                "x": 1152,
+                "z": 702
+              },
+              {
+                "x": 1239,
+                "z": 708
+              },
+              {
+                "x": 1242.5,
+                "z": 686.2
+              },
+              {
+                "x": 1156,
+                "z": 680.2
+              }
+            ],
+            "yMin": 12.8,
+            "yMax": 17.05
+          }
+        ]
+      }
+    ]
+  },
+  "furnitureObstacles": [
+    {
+      "id": "furniture:arboleda-guayacan-nw",
+      "elementId": "arboleda-guayacan-nw",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1169.85,
+            "z": 847.2
+          },
+          {
+            "x": 1169.747,
+            "z": 847.447
+          },
+          {
+            "x": 1169.5,
+            "z": 847.55
+          },
+          {
+            "x": 1169.253,
+            "z": 847.447
+          },
+          {
+            "x": 1169.15,
+            "z": 847.2
+          },
+          {
+            "x": 1169.253,
+            "z": 846.953
+          },
+          {
+            "x": 1169.5,
+            "z": 846.85
+          },
+          {
+            "x": 1169.747,
+            "z": 846.953
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 33.169,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 3.491,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-alcorque-w1",
+      "elementId": "arboleda-alcorque-w1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1181.85,
+            "z": 849
+          },
+          {
+            "x": 1181.747,
+            "z": 849.247
+          },
+          {
+            "x": 1181.5,
+            "z": 849.35
+          },
+          {
+            "x": 1181.253,
+            "z": 849.247
+          },
+          {
+            "x": 1181.15,
+            "z": 849
+          },
+          {
+            "x": 1181.253,
+            "z": 848.753
+          },
+          {
+            "x": 1181.5,
+            "z": 848.65
+          },
+          {
+            "x": 1181.747,
+            "z": 848.753
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 31.935,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 2.98,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-guayacan-w2",
+      "elementId": "arboleda-guayacan-w2",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1189.85,
+            "z": 850.3
+          },
+          {
+            "x": 1189.747,
+            "z": 850.547
+          },
+          {
+            "x": 1189.5,
+            "z": 850.65
+          },
+          {
+            "x": 1189.253,
+            "z": 850.547
+          },
+          {
+            "x": 1189.15,
+            "z": 850.3
+          },
+          {
+            "x": 1189.253,
+            "z": 850.053
+          },
+          {
+            "x": 1189.5,
+            "z": 849.95
+          },
+          {
+            "x": 1189.747,
+            "z": 850.053
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 33.169,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 2.54,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-alcorque-portal-w",
+      "elementId": "arboleda-alcorque-portal-w",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1206.85,
+            "z": 851.8
+          },
+          {
+            "x": 1206.747,
+            "z": 852.047
+          },
+          {
+            "x": 1206.5,
+            "z": 852.15
+          },
+          {
+            "x": 1206.253,
+            "z": 852.047
+          },
+          {
+            "x": 1206.15,
+            "z": 851.8
+          },
+          {
+            "x": 1206.253,
+            "z": 851.553
+          },
+          {
+            "x": 1206.5,
+            "z": 851.45
+          },
+          {
+            "x": 1206.747,
+            "z": 851.553
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 31.681,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 2.865,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-guayacan-portal-e",
+      "elementId": "arboleda-guayacan-portal-e",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1223.85,
+            "z": 853.2
+          },
+          {
+            "x": 1223.747,
+            "z": 853.447
+          },
+          {
+            "x": 1223.5,
+            "z": 853.55
+          },
+          {
+            "x": 1223.253,
+            "z": 853.447
+          },
+          {
+            "x": 1223.15,
+            "z": 853.2
+          },
+          {
+            "x": 1223.253,
+            "z": 852.953
+          },
+          {
+            "x": 1223.5,
+            "z": 852.85
+          },
+          {
+            "x": 1223.747,
+            "z": 852.953
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 33.35,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 3.292,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-alcorque-se",
+      "elementId": "arboleda-alcorque-se",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1236.35,
+            "z": 854.6
+          },
+          {
+            "x": 1236.247,
+            "z": 854.847
+          },
+          {
+            "x": 1236,
+            "z": 854.95
+          },
+          {
+            "x": 1235.753,
+            "z": 854.847
+          },
+          {
+            "x": 1235.65,
+            "z": 854.6
+          },
+          {
+            "x": 1235.753,
+            "z": 854.353
+          },
+          {
+            "x": 1236,
+            "z": 854.25
+          },
+          {
+            "x": 1236.247,
+            "z": 854.353
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 31.935,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 3.237,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:circunvalar-sur-guayacan-1",
+      "elementId": "circunvalar-sur-guayacan-1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1172.35,
+            "z": 867.2
+          },
+          {
+            "x": 1172.247,
+            "z": 867.447
+          },
+          {
+            "x": 1172,
+            "z": 867.55
+          },
+          {
+            "x": 1171.753,
+            "z": 867.447
+          },
+          {
+            "x": 1171.65,
+            "z": 867.2
+          },
+          {
+            "x": 1171.753,
+            "z": 866.953
+          },
+          {
+            "x": 1172,
+            "z": 866.85
+          },
+          {
+            "x": 1172.247,
+            "z": 866.953
+          }
+        ]
+      },
+      "yMin": 28.95,
+      "yMax": 35.57,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 4.933,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:circunvalar-sur-guayacan-2",
+      "elementId": "circunvalar-sur-guayacan-2",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1196.35,
+            "z": 869.6
+          },
+          {
+            "x": 1196.247,
+            "z": 869.847
+          },
+          {
+            "x": 1196,
+            "z": 869.95
+          },
+          {
+            "x": 1195.753,
+            "z": 869.847
+          },
+          {
+            "x": 1195.65,
+            "z": 869.6
+          },
+          {
+            "x": 1195.753,
+            "z": 869.353
+          },
+          {
+            "x": 1196,
+            "z": 869.25
+          },
+          {
+            "x": 1196.247,
+            "z": 869.353
+          }
+        ]
+      },
+      "yMin": 28.95,
+      "yMax": 35.45,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 4.76,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:circunvalar-sur-alcorque-3",
+      "elementId": "circunvalar-sur-alcorque-3",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1218.35,
+            "z": 871.8
+          },
+          {
+            "x": 1218.247,
+            "z": 872.047
+          },
+          {
+            "x": 1218,
+            "z": 872.15
+          },
+          {
+            "x": 1217.753,
+            "z": 872.047
+          },
+          {
+            "x": 1217.65,
+            "z": 871.8
+          },
+          {
+            "x": 1217.753,
+            "z": 871.553
+          },
+          {
+            "x": 1218,
+            "z": 871.45
+          },
+          {
+            "x": 1218.247,
+            "z": 871.553
+          }
+        ]
+      },
+      "yMin": 28.95,
+      "yMax": 34.035,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 4.594,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:circunvalar-sur-guayacan-4",
+      "elementId": "circunvalar-sur-guayacan-4",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-guayacan-amarillo.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1234.35,
+            "z": 873.4
+          },
+          {
+            "x": 1234.247,
+            "z": 873.647
+          },
+          {
+            "x": 1234,
+            "z": 873.75
+          },
+          {
+            "x": 1233.753,
+            "z": 873.647
+          },
+          {
+            "x": 1233.65,
+            "z": 873.4
+          },
+          {
+            "x": 1233.753,
+            "z": 873.153
+          },
+          {
+            "x": 1234,
+            "z": 873.05
+          },
+          {
+            "x": 1234.247,
+            "z": 873.153
+          }
+        ]
+      },
+      "yMin": 28.95,
+      "yMax": 35.269,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 4.473,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:cra12bis-tree-1",
+      "elementId": "cra12bis-tree-1",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1164.35,
+            "z": 678.5
+          },
+          {
+            "x": 1164.247,
+            "z": 678.747
+          },
+          {
+            "x": 1164,
+            "z": 678.85
+          },
+          {
+            "x": 1163.753,
+            "z": 678.747
+          },
+          {
+            "x": 1163.65,
+            "z": 678.5
+          },
+          {
+            "x": 1163.753,
+            "z": 678.253
+          },
+          {
+            "x": 1164,
+            "z": 678.15
+          },
+          {
+            "x": 1164.247,
+            "z": 678.253
+          }
+        ]
+      },
+      "yMin": 17.615,
+      "yMax": 22.7,
+      "elevationSource": "groundAt+localLiftM",
+      "clearanceToCarriagewayM": 5.153,
+      "nearestRoadId": "road_osm_541943828"
+    },
+    {
+      "id": "furniture:cra12bis-tree-2",
+      "elementId": "cra12bis-tree-2",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1184.35,
+            "z": 679.8
+          },
+          {
+            "x": 1184.247,
+            "z": 680.047
+          },
+          {
+            "x": 1184,
+            "z": 680.15
+          },
+          {
+            "x": 1183.753,
+            "z": 680.047
+          },
+          {
+            "x": 1183.65,
+            "z": 679.8
+          },
+          {
+            "x": 1183.753,
+            "z": 679.553
+          },
+          {
+            "x": 1184,
+            "z": 679.45
+          },
+          {
+            "x": 1184.247,
+            "z": 679.553
+          }
+        ]
+      },
+      "yMin": 17.411,
+      "yMax": 22.496,
+      "elevationSource": "groundAt+localLiftM",
+      "clearanceToCarriagewayM": 4.12,
+      "nearestRoadId": "road_osm_541943828"
+    },
+    {
+      "id": "furniture:cra12bis-tree-3",
+      "elementId": "cra12bis-tree-3",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1205.35,
+            "z": 681.2
+          },
+          {
+            "x": 1205.247,
+            "z": 681.447
+          },
+          {
+            "x": 1205,
+            "z": 681.55
+          },
+          {
+            "x": 1204.753,
+            "z": 681.447
+          },
+          {
+            "x": 1204.65,
+            "z": 681.2
+          },
+          {
+            "x": 1204.753,
+            "z": 680.953
+          },
+          {
+            "x": 1205,
+            "z": 680.85
+          },
+          {
+            "x": 1205.247,
+            "z": 680.953
+          }
+        ]
+      },
+      "yMin": 15.913,
+      "yMax": 20.999,
+      "elevationSource": "groundAt+localLiftM",
+      "clearanceToCarriagewayM": 5.39,
+      "nearestRoadId": "road_osm_541943825"
+    },
+    {
+      "id": "furniture:cra12bis-tree-4",
+      "elementId": "cra12bis-tree-4",
+      "role": "sidewalk_tree",
+      "glbPath": "models/urban-elements/arbol-urbano-alcorque.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1226.35,
+            "z": 682.8
+          },
+          {
+            "x": 1226.247,
+            "z": 683.047
+          },
+          {
+            "x": 1226,
+            "z": 683.15
+          },
+          {
+            "x": 1225.753,
+            "z": 683.047
+          },
+          {
+            "x": 1225.65,
+            "z": 682.8
+          },
+          {
+            "x": 1225.753,
+            "z": 682.553
+          },
+          {
+            "x": 1226,
+            "z": 682.45
+          },
+          {
+            "x": 1226.247,
+            "z": 682.553
+          }
+        ]
+      },
+      "yMin": 14.806,
+      "yMax": 19.892,
+      "elevationSource": "groundAt+localLiftM",
+      "clearanceToCarriagewayM": 7.769,
+      "nearestRoadId": "road_osm_541943825"
+    },
+    {
+      "id": "furniture:arboleda-paradero-1",
+      "elementId": "arboleda-paradero-1",
+      "role": "transit_shelter",
+      "glbPath": "models/urban-elements/paradero-avenida-cubierto.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1187.55,
+            "z": 847.216
+          },
+          {
+            "x": 1187.077,
+            "z": 851.369
+          },
+          {
+            "x": 1185.45,
+            "z": 851.184
+          },
+          {
+            "x": 1185.923,
+            "z": 847.031
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 29.57,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 1.567,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-semaforo-calle5",
+      "elementId": "arboleda-semaforo-calle5",
+      "role": "pedestrian_signal",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1241.15,
+            "z": 855.6
+          },
+          {
+            "x": 1241.106,
+            "z": 855.706
+          },
+          {
+            "x": 1241,
+            "z": 855.75
+          },
+          {
+            "x": 1240.894,
+            "z": 855.706
+          },
+          {
+            "x": 1240.85,
+            "z": 855.6
+          },
+          {
+            "x": 1240.894,
+            "z": 855.494
+          },
+          {
+            "x": 1241,
+            "z": 855.45
+          },
+          {
+            "x": 1241.106,
+            "z": 855.494
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 29.8,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 2.976,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-semaforo-calle6",
+      "elementId": "arboleda-semaforo-calle6",
+      "role": "pedestrian_signal",
+      "glbPath": "models/urban-elements/semaforo-peatonal-cruce.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1166.65,
+            "z": 847.2
+          },
+          {
+            "x": 1166.606,
+            "z": 847.306
+          },
+          {
+            "x": 1166.5,
+            "z": 847.35
+          },
+          {
+            "x": 1166.394,
+            "z": 847.306
+          },
+          {
+            "x": 1166.35,
+            "z": 847.2
+          },
+          {
+            "x": 1166.394,
+            "z": 847.094
+          },
+          {
+            "x": 1166.5,
+            "z": 847.05
+          },
+          {
+            "x": 1166.606,
+            "z": 847.094
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 29.8,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 3.37,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-reciclaje-1",
+      "elementId": "arboleda-reciclaje-1",
+      "role": "recycling_station",
+      "glbPath": "models/urban-elements/punto-ecologico-reciclaje.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1219.036,
+            "z": 847.141
+          },
+          {
+            "x": 1220.625,
+            "z": 847.322
+          },
+          {
+            "x": 1220.564,
+            "z": 847.859
+          },
+          {
+            "x": 1218.975,
+            "z": 847.678
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 28.232,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 8.636,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-lamp-1",
+      "elementId": "arboleda-lamp-1",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1176.18,
+            "z": 848.4
+          },
+          {
+            "x": 1176.127,
+            "z": 848.527
+          },
+          {
+            "x": 1176,
+            "z": 848.58
+          },
+          {
+            "x": 1175.873,
+            "z": 848.527
+          },
+          {
+            "x": 1175.82,
+            "z": 848.4
+          },
+          {
+            "x": 1175.873,
+            "z": 848.273
+          },
+          {
+            "x": 1176,
+            "z": 848.22
+          },
+          {
+            "x": 1176.127,
+            "z": 848.273
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 36.336,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 3.16,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-lamp-2",
+      "elementId": "arboleda-lamp-2",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1201.18,
+            "z": 851
+          },
+          {
+            "x": 1201.127,
+            "z": 851.127
+          },
+          {
+            "x": 1201,
+            "z": 851.18
+          },
+          {
+            "x": 1200.873,
+            "z": 851.127
+          },
+          {
+            "x": 1200.82,
+            "z": 851
+          },
+          {
+            "x": 1200.873,
+            "z": 850.873
+          },
+          {
+            "x": 1201,
+            "z": 850.82
+          },
+          {
+            "x": 1201.127,
+            "z": 850.873
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 36.336,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 3.241,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-lamp-3",
+      "elementId": "arboleda-lamp-3",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1229.18,
+            "z": 853.8
+          },
+          {
+            "x": 1229.127,
+            "z": 853.927
+          },
+          {
+            "x": 1229,
+            "z": 853.98
+          },
+          {
+            "x": 1228.873,
+            "z": 853.927
+          },
+          {
+            "x": 1228.82,
+            "z": 853.8
+          },
+          {
+            "x": 1228.873,
+            "z": 853.673
+          },
+          {
+            "x": 1229,
+            "z": 853.62
+          },
+          {
+            "x": 1229.127,
+            "z": 853.673
+          }
+        ]
+      },
+      "yMin": 26.85,
+      "yMax": 36.336,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 3.452,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-lamp-sur-1",
+      "elementId": "arboleda-lamp-sur-1",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1184.18,
+            "z": 868.4
+          },
+          {
+            "x": 1184.127,
+            "z": 868.527
+          },
+          {
+            "x": 1184,
+            "z": 868.58
+          },
+          {
+            "x": 1183.873,
+            "z": 868.527
+          },
+          {
+            "x": 1183.82,
+            "z": 868.4
+          },
+          {
+            "x": 1183.873,
+            "z": 868.273
+          },
+          {
+            "x": 1184,
+            "z": 868.22
+          },
+          {
+            "x": 1184.127,
+            "z": 868.273
+          }
+        ]
+      },
+      "yMin": 28.95,
+      "yMax": 38.436,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 5.016,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-lamp-sur-2",
+      "elementId": "arboleda-lamp-sur-2",
+      "role": "street_lighting",
+      "glbPath": "models/urban-elements/luminaria-avenida-simple.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "polygon",
+        "points": [
+          {
+            "x": 1212.18,
+            "z": 871.2
+          },
+          {
+            "x": 1212.127,
+            "z": 871.327
+          },
+          {
+            "x": 1212,
+            "z": 871.38
+          },
+          {
+            "x": 1211.873,
+            "z": 871.327
+          },
+          {
+            "x": 1211.82,
+            "z": 871.2
+          },
+          {
+            "x": 1211.873,
+            "z": 871.073
+          },
+          {
+            "x": 1212,
+            "z": 871.02
+          },
+          {
+            "x": 1212.127,
+            "z": 871.073
+          }
+        ]
+      },
+      "yMin": 28.95,
+      "yMax": 38.436,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 4.809,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-baranda-1",
+      "elementId": "arboleda-baranda-1",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "wall",
+        "points": [
+          {
+            "x": 1190.496,
+            "z": 849.686
+          },
+          {
+            "x": 1192.504,
+            "z": 849.914
+          }
+        ],
+        "halfThickness": 0.1
+      },
+      "yMin": 26.85,
+      "yMax": 27.873,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 3.492,
+      "nearestRoadId": "road_osm_375279947"
+    },
+    {
+      "id": "furniture:arboleda-baranda-2",
+      "elementId": "arboleda-baranda-2",
+      "role": "pedestrian_rail",
+      "glbPath": "models/urban-elements/baranda-peatonal-avenida.glb",
+      "source": "parque-arboleda-furniture",
+      "kind": "structure",
+      "shape": {
+        "kind": "wall",
+        "points": [
+          {
+            "x": 1230.496,
+            "z": 853.686
+          },
+          {
+            "x": 1232.504,
+            "z": 853.914
+          }
+        ],
+        "halfThickness": 0.1
+      },
+      "yMin": 26.85,
+      "yMax": 27.873,
+      "elevationSource": "worldY",
+      "clearanceToCarriagewayM": 3.793,
+      "nearestRoadId": "road_osm_375279947"
+    }
+  ],
+  "walkableSurfaces": [
+    {
+      "id": "parque-arboleda-plazoleta-circunvalar",
+      "assetId": "parque-arboleda-entorno",
+      "label": "Plazoleta Norte Av. Circunvalar — Parque Arboleda",
+      "kind": "promenade",
+      "polygon": [
+        {
+          "x": 1166.5,
+          "z": 848.8
+        },
+        {
+          "x": 1195,
+          "z": 851.8
+        },
+        {
+          "x": 1214.5,
+          "z": 853.2
+        },
+        {
+          "x": 1241.5,
+          "z": 855.8
+        },
+        {
+          "x": 1240,
+          "z": 839.8
+        },
+        {
+          "x": 1222.2,
+          "z": 838
+        },
+        {
+          "x": 1220.2,
+          "z": 844.2
+        },
+        {
+          "x": 1210,
+          "z": 843.8
+        },
+        {
+          "x": 1209.5,
+          "z": 840.2
+        },
+        {
+          "x": 1180.5,
+          "z": 837.5
+        },
+        {
+          "x": 1179.5,
+          "z": 833
+        },
+        {
+          "x": 1167,
+          "z": 832
+        }
+      ],
+      "yMin": 26.85,
+      "yMax": 26.9
+    },
+    {
+      "id": "parque-arboleda-terraza-locales",
+      "assetId": "parque-arboleda-entorno",
+      "label": "Terraza Frontal Nivel 1 — Parque Arboleda",
+      "kind": "terrace",
+      "polygon": [
+        {
+          "x": 1171.8,
+          "z": 842
+        },
+        {
+          "x": 1209,
+          "z": 846.4
+        },
+        {
+          "x": 1221.5,
+          "z": 846.8
+        },
+        {
+          "x": 1239.5,
+          "z": 847.2
+        },
+        {
+          "x": 1239.5,
+          "z": 839.8
+        },
+        {
+          "x": 1222.2,
+          "z": 838.2
+        },
+        {
+          "x": 1220.2,
+          "z": 844.4
+        },
+        {
+          "x": 1210,
+          "z": 844.2
+        },
+        {
+          "x": 1209.5,
+          "z": 840
+        },
+        {
+          "x": 1180.5,
+          "z": 837.5
+        },
+        {
+          "x": 1180,
+          "z": 833.2
+        },
+        {
+          "x": 1172,
+          "z": 832.5
+        }
+      ],
+      "yMin": 27.1,
+      "yMax": 27.15
+    },
+    {
+      "id": "parque-arboleda-escalinata-principal",
+      "assetId": "parque-arboleda-entorno",
+      "label": "Escalinata Acceso Principal Circunvalar",
+      "kind": "ramp",
+      "polygon": [
+        {
+          "x": 1218.5,
+          "z": 852.2
+        },
+        {
+          "x": 1218.5,
+          "z": 844.5
+        },
+        {
+          "x": 1211.1,
+          "z": 844.5
+        },
+        {
+          "x": 1211.1,
+          "z": 852.2
+        }
+      ],
+      "yMin": 26.85,
+      "yMax": 27.12,
+      "slope": {
+        "start": {
+          "x": 1214.8,
+          "y": 26.85,
+          "z": 852.2
+        },
+        "end": {
+          "x": 1214.8,
+          "y": 27.12,
+          "z": 844.5
+        }
+      }
+    },
+    {
+      "id": "parque-arboleda-rampa-accesible",
+      "assetId": "parque-arboleda-entorno",
+      "label": "Rampa Accesible Occidental",
+      "kind": "ramp",
+      "polygon": [
+        {
+          "x": 1196.327,
+          "z": 850.303
+        },
+        {
+          "x": 1209.827,
+          "z": 846.303
+        },
+        {
+          "x": 1209.173,
+          "z": 844.097
+        },
+        {
+          "x": 1195.673,
+          "z": 848.097
+        }
+      ],
+      "yMin": 26.85,
+      "yMax": 27.12,
+      "slope": {
+        "start": {
+          "x": 1196,
+          "y": 26.85,
+          "z": 849.2
+        },
+        "end": {
+          "x": 1209.5,
+          "y": 27.12,
+          "z": 845.2
+        }
+      }
+    },
+    {
+      "id": "parque-arboleda-escalinata-crepes",
+      "assetId": "parque-arboleda-entorno",
+      "label": "Escalinata Terraza Sur-Este",
+      "kind": "ramp",
+      "polygon": [
+        {
+          "x": 1233.6,
+          "z": 853.2
+        },
+        {
+          "x": 1233.6,
+          "z": 846.8
+        },
+        {
+          "x": 1228.4,
+          "z": 846.8
+        },
+        {
+          "x": 1228.4,
+          "z": 853.2
+        }
+      ],
+      "yMin": 26.85,
+      "yMax": 27.12,
+      "slope": {
+        "start": {
+          "x": 1231,
+          "y": 26.85,
+          "z": 853.2
+        },
+        "end": {
+          "x": 1231,
+          "y": 27.12,
+          "z": 846.8
+        }
+      }
+    },
+    {
+      "id": "parque-arboleda-andenes-sur",
+      "assetId": "parque-arboleda-entorno",
+      "label": "Andén Sur Av. Circunvalar frente a Parque Arboleda",
+      "kind": "promenade",
+      "polygon": [
+        {
+          "x": 1165.5,
+          "z": 869
+        },
+        {
+          "x": 1239.5,
+          "z": 876
+        },
+        {
+          "x": 1240,
+          "z": 871.5
+        },
+        {
+          "x": 1166,
+          "z": 864.5
+        }
+      ],
+      "yMin": 28.95,
+      "yMax": 29
+    },
+    {
+      "id": "parque-arboleda-anden-norte",
+      "assetId": "parque-arboleda-entorno",
+      "label": "Andén Carrera 12 Bis (costado norte)",
+      "kind": "promenade",
+      "polygon": [
+        {
+          "x": 1152.5,
+          "z": 680.4
+        },
+        {
+          "x": 1241.5,
+          "z": 686.4
+        },
+        {
+          "x": 1242,
+          "z": 683.8
+        },
+        {
+          "x": 1153,
+          "z": 677.6
+        }
+      ],
+      "yMin": 16.72,
+      "yMax": 16.77
+    },
+    {
+      "id": "parque-arboleda-anden-calle5",
+      "assetId": "parque-arboleda-entorno",
+      "label": "Andén Calle 5 (costado oriental)",
+      "kind": "promenade",
+      "polygon": [
+        {
+          "x": 1239.8,
+          "z": 855
+        },
+        {
+          "x": 1242.6,
+          "z": 855
+        },
+        {
+          "x": 1243.2,
+          "z": 747.5
+        },
+        {
+          "x": 1240,
+          "z": 747.5
+        }
+      ],
+      "yMin": 27.05,
+      "yMax": 27.1
+    }
+  ],
+  "verification": {
+    "requiredMinClearanceM": 0.85,
+    "measuredMinClearanceM": 1.567,
+    "worstEntity": "furniture:arboleda-paradero-1 vs road_osm_375279947",
+    "passed": true,
+    "counts": {
+      "structureAssets": 1,
+      "wallSegments": 0,
+      "structurePolygons": 6,
+      "furnitureObstacles": 25,
+      "walkableSurfaces": 8
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "sidewalks": 398,
+  "Ground": 976,
+  "Cathedral": 17058,
+  "Props_Hard": 4052,
+  "Props_Smooth": 12100,
+  "Vegetation": 36132,
+  "Vehicles": 82488,
+  "People": 39776,
+  "Buildings_Plaza": 102638,
+  "Buildings_Q0": 58099,
+  "Buildings_Q1": 48208,
+  "Buildings_Q3": 35150,
+  "Buildings_Q2": 36891,
+  "buildings": {
+    "full": 53,
+    "lite": 142,
+    "flat": 172
+  },
+  "streetTrees": 34,
+  "streetLamps": 39,
+  "streetPeople": 53,
+  "plazaPeople": 60,
+  "vehicles": 104,
+  "materials": 159,
+  "sidewalkBooleanOk": true,
+  "fbxBytes": 18120764,
+  "seconds": 22.6,
+  "blender": "5.2.2 LTS"
+}

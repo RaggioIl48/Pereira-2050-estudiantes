@@ -1,0 +1,598 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "Pereira 2050",
+  "generatedWith": "Blender 5.2.2 LTS",
+  "threeJsCompatibility": {
+    "threeVersion": "0.160.0",
+    "loader": "GLTFLoader",
+    "compression": "none",
+    "embeddedImages": 0,
+    "materialConvention": "Kind_RRGGBB",
+    "maxModelBytes": 10485760
+  },
+  "families": [
+    {
+      "id": "vivienda_ladrillo",
+      "name": "Vivienda de ladrillo (2–4 pisos)",
+      "description": "Vivienda tradicional pereirana en ladrillo a la vista o pañete, zócalo de piedra, balcón metálico, carpintería de madera y cubierta inclinada en teja de barro.",
+      "compatibleBuildingTypes": [
+        "residencial",
+        "otro"
+      ],
+      "floorsRange": [
+        2,
+        4
+      ],
+      "heightRangeM": [
+        7.0,
+        14.5
+      ],
+      "typicalFootprintM": {
+        "width": 10.0,
+        "depth": 12.0
+      },
+      "variationAxes": [
+        "material_muro",
+        "color_carpinteria",
+        "tono_teja",
+        "balcon_piso"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "comercial_locales",
+      "name": "Edificio comercial con locales en planta baja",
+      "description": "Edificio mixto de centro urbano con vitrinas comerciales, zócalo pétreo, banda de rótulo y toldos en primer piso, más niveles superiores modulados.",
+      "compatibleBuildingTypes": [
+        "comercial",
+        "residencial"
+      ],
+      "floorsRange": [
+        2,
+        4
+      ],
+      "heightRangeM": [
+        8.0,
+        15.0
+      ],
+      "typicalFootprintM": {
+        "width": 14.0,
+        "depth": 12.0
+      },
+      "variationAxes": [
+        "color_toldo_rotulo",
+        "material_fachada_alta",
+        "vitrina_iluminada"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "concreto_moderno",
+      "name": "Edificio de concreto moderno",
+      "description": "Edificación contemporánea de concreto visto, pórtico de acceso acristalado, losas proyectadas por piso, quiebrasoles verticales y balcones con vidrio templado.",
+      "compatibleBuildingTypes": [
+        "comercial",
+        "institucional",
+        "residencial"
+      ],
+      "floorsRange": [
+        4,
+        6
+      ],
+      "heightRangeM": [
+        14.0,
+        22.0
+      ],
+      "typicalFootprintM": {
+        "width": 16.0,
+        "depth": 14.0
+      },
+      "variationAxes": [
+        "tono_concreto",
+        "vidrio_fachada",
+        "quiebrasoles"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "residencial_altura",
+      "name": "Edificio residencial de mayor altura",
+      "description": "Torre residencial de 7 a 12 pisos con basamento peatonal, cuerpo repetitivo con balcones apilados y remate técnico en cubierta plana.",
+      "compatibleBuildingTypes": [
+        "residencial"
+      ],
+      "floorsRange": [
+        7,
+        12
+      ],
+      "heightRangeM": [
+        22.0,
+        40.0
+      ],
+      "typicalFootprintM": {
+        "width": 18.0,
+        "depth": 16.0
+      },
+      "variationAxes": [
+        "numero_pisos",
+        "tono_muro",
+        "ritmo_balcones"
+      ],
+      "status": "template_ready"
+    },
+    {
+      "id": "institucional_moderna",
+      "name": "Fachada institucional moderna",
+      "description": "Equipamiento cívico o educativo con basamento en piedra, pórtico de doble altura, retícula estructural continua y remate de cubierta plana.",
+      "compatibleBuildingTypes": [
+        "institucional"
+      ],
+      "floorsRange": [
+        3,
+        6
+      ],
+      "heightRangeM": [
+        11.0,
+        22.0
+      ],
+      "typicalFootprintM": {
+        "width": 20.0,
+        "depth": 15.0
+      },
+      "variationAxes": [
+        "modulo_portico",
+        "material_piedra_concreto",
+        "proteccion_solar"
+      ],
+      "status": "template_ready"
+    }
+  ],
+  "componentsKit": {
+    "id": "mod_components_kit",
+    "name": "Kit de Componentes Arquitectónicos Modulares",
+    "glbPath": "models/modular-buildings/components-kit.glb",
+    "blendPath": "art/modular-buildings/blend/pereira_modular_kit.blend",
+    "sha256": "80e8b930b57944f93490755c25638e56fd456bcd9d232b6c6e6de3b38618ba3b",
+    "sizeBytes": 81800,
+    "triangleCount": 780,
+    "components": [
+      "comp_window_vertical",
+      "comp_window_horizontal",
+      "comp_access_door",
+      "comp_commercial_shopfront",
+      "comp_balcony_iron",
+      "comp_balcony_glass",
+      "comp_cornice_module",
+      "comp_pitched_roof_cap"
+    ],
+    "geometryNodesGroup": "GN_Pereira_BayArray"
+  },
+  "materialLibraryPath": "models/modular-buildings/materials-library.json",
+  "assets": [
+    {
+      "id": "mod_vivienda_ladrillo_3p",
+      "slug": "vivienda-ladrillo-3p",
+      "name": "Vivienda en Ladrillo 3 Pisos",
+      "family": "vivienda_ladrillo",
+      "compatibleBuildingTypes": [
+        "residencial",
+        "otro"
+      ],
+      "description": "Casa multifamiliar pereirana de 3 niveles con fachada de ladrillo, zócalo de piedra, puerta de madera con marquesina, ventanas verticales con postigos, balcones en hierro forjado y cubierta inclinada en teja de barro.",
+      "dimensions": {
+        "width": 11.08,
+        "depth": 13.49,
+        "height": 11.38,
+        "nominalFootprintWidth": 10.0,
+        "nominalFootprintDepth": 12.0,
+        "floors": 3,
+        "units": "m",
+        "footprintType": "rectangular",
+        "pivot": "base-center",
+        "frontAxis": "+Z"
+      },
+      "editableMaterials": [
+        {
+          "slot": "wall",
+          "label": "Muro principal",
+          "defaultMaterial": "Brick_b4583d",
+          "allowedMaterials": [
+            "Brick_b4583d",
+            "Brick_9e4934",
+            "Brick_c46c4b",
+            "Plaster_d9c7a3",
+            "Plaster_e9dfc8"
+          ]
+        },
+        {
+          "slot": "roof",
+          "label": "Cubierta inclinada",
+          "defaultMaterial": "RoofTile_b5653c",
+          "allowedMaterials": [
+            "RoofTile_b5653c",
+            "RoofTile_a45330"
+          ]
+        },
+        {
+          "slot": "trim",
+          "label": "Cornisas y losas",
+          "defaultMaterial": "Concrete_dad6cc",
+          "allowedMaterials": [
+            "Concrete_dad6cc",
+            "Stone_d6cfc0",
+            "Concrete_c6c0b2"
+          ]
+        },
+        {
+          "slot": "shutter",
+          "label": "Postigos y acento",
+          "defaultMaterial": "Wood_2f5d50",
+          "allowedMaterials": [
+            "Wood_2f5d50",
+            "Wood_6b3d26",
+            "Paint_1f4e79",
+            "Paint_a8322d"
+          ]
+        },
+        {
+          "slot": "wood",
+          "label": "Carpintería de madera",
+          "defaultMaterial": "Wood_6b3d26",
+          "allowedMaterials": [
+            "Wood_6b3d26",
+            "Wood_4a2c1d"
+          ]
+        },
+        {
+          "slot": "plinth",
+          "label": "Zócalo basal",
+          "defaultMaterial": "Stone_8f887b",
+          "allowedMaterials": [
+            "Stone_8f887b",
+            "Stone_d6cfc0",
+            "Stone_b5b7bb"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "terracota_clasica",
+          "name": "Terracota clásica",
+          "description": "Ladrillo terracota pereirano con postigos verde café y teja tradicional.",
+          "materialOverrides": {}
+        },
+        {
+          "id": "ladrillo_tostado",
+          "name": "Ladrillo tostado",
+          "description": "Variante oscura en ladrillo tostado, piedra bogotana y teja envejecida.",
+          "materialOverrides": {
+            "Brick_b4583d": "Brick_9e4934",
+            "Wood_2f5d50": "Wood_4a2c1d",
+            "RoofTile_b5653c": "RoofTile_a45330",
+            "Concrete_dad6cc": "Stone_d6cfc0"
+          }
+        },
+        {
+          "id": "panete_republicano",
+          "name": "Pañete republicano",
+          "description": "Acabado tradicional en pañete arena, carpintería azul cívico y piedra clara.",
+          "materialOverrides": {
+            "Brick_b4583d": "Plaster_d9c7a3",
+            "Wood_2f5d50": "Paint_1f4e79",
+            "Stone_8f887b": "Stone_d6cfc0"
+          }
+        }
+      ],
+      "file": {
+        "glbPath": "models/modular-buildings/vivienda-ladrillo-3p.glb",
+        "blendPath": "art/modular-buildings/blend/vivienda-ladrillo-3p.blend",
+        "sha256": "ba14650eef8c0f773426e50014423853d015621d66c05dd1d4e9babf9f6c46b7"
+      },
+      "sizeBytes": 228228,
+      "triangleCount": 3136,
+      "vertexCount": 6272,
+      "materialCount": 9,
+      "materialsUsed": [
+        "Stone_8f887b",
+        "Brick_b4583d",
+        "Concrete_dad6cc",
+        "Wood_6b3d26",
+        "GlassLit_ebd090",
+        "Metal_2a2d30",
+        "Glass_26333d",
+        "Wood_2f5d50",
+        "RoofTile_b5653c"
+      ],
+      "origin": {
+        "author": "Pereira 2050 — Gemini 4 Argon (Blender 5.2 LTS procedural)",
+        "methodology": "Modular facade component assembly (meshkit.py + components.py)",
+        "sourceScript": "art/modular-buildings/families.py",
+        "license": "Original project asset (Pereira 2050); runtime PBR maps Poly Haven CC0 1.0",
+        "geoAccuracy": "Context typology prototype (not parcel-specific survey)"
+      },
+      "renders": {
+        "threeQuarterDefault": "docs/evidence/G1/MODULAR-BUILDINGS-1/vivienda-ladrillo-3p-34-default.png",
+        "front": "docs/evidence/G1/MODULAR-BUILDINGS-1/vivienda-ladrillo-3p-frontal.png",
+        "rearThreeQuarter": "docs/evidence/G1/MODULAR-BUILDINGS-1/vivienda-ladrillo-3p-trasera-34.png",
+        "threeQuarterVariant": "docs/evidence/G1/MODULAR-BUILDINGS-1/vivienda-ladrillo-3p-34-variante.png"
+      }
+    },
+    {
+      "id": "mod_comercial_locales_3p",
+      "slug": "comercial-locales-3p",
+      "name": "Edificio Comercial con Locales 3 Pisos",
+      "family": "comercial_locales",
+      "compatibleBuildingTypes": [
+        "comercial",
+        "residencial"
+      ],
+      "description": "Edificio comercial de corredor céntrico con tres locales en planta baja, vitrinas rehundidas, bandas de rótulo, toldos inclinados, acceso independiente a pisos altos en pañete y azotea técnica.",
+      "dimensions": {
+        "width": 14.578,
+        "depth": 13.569,
+        "height": 12.93,
+        "nominalFootprintWidth": 14.0,
+        "nominalFootprintDepth": 12.0,
+        "floors": 3,
+        "units": "m",
+        "footprintType": "rectangular",
+        "pivot": "base-center",
+        "frontAxis": "+Z"
+      },
+      "editableMaterials": [
+        {
+          "slot": "upper_wall",
+          "label": "Fachada niveles altos",
+          "defaultMaterial": "Plaster_e9dfc8",
+          "allowedMaterials": [
+            "Plaster_e9dfc8",
+            "Plaster_cfd6d9",
+            "Plaster_d9c7a3",
+            "Brick_c46c4b"
+          ]
+        },
+        {
+          "slot": "ground_wall",
+          "label": "Basamento comercial",
+          "defaultMaterial": "Concrete_c6c0b2",
+          "allowedMaterials": [
+            "Concrete_c6c0b2",
+            "Concrete_b0aca4",
+            "Stone_8f887b"
+          ]
+        },
+        {
+          "slot": "awning",
+          "label": "Toldos de locales",
+          "defaultMaterial": "Awning_a8322d",
+          "allowedMaterials": [
+            "Awning_a8322d",
+            "Awning_1f4e79",
+            "Awning_2e6b4f"
+          ]
+        },
+        {
+          "slot": "sign",
+          "label": "Banda de rótulo",
+          "defaultMaterial": "Paint_a8322d",
+          "allowedMaterials": [
+            "Paint_a8322d",
+            "Paint_1f4e79",
+            "Paint_2e6b4f"
+          ]
+        },
+        {
+          "slot": "glass",
+          "label": "Vidrio vitrinas",
+          "defaultMaterial": "Glass_2f4654",
+          "allowedMaterials": [
+            "Glass_2f4654",
+            "Glass_26333d"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "centro_vino",
+          "name": "Corredor comercial vino",
+          "description": "Toldos y rótulos en rojo vino con fachada superior marfil cálido.",
+          "materialOverrides": {}
+        },
+        {
+          "id": "carrera7_azul",
+          "name": "Galería Carrera 7 azul",
+          "description": "Pañete gris azulado, toldos y rótulos azul cívico con zócalo gris frío.",
+          "materialOverrides": {
+            "Plaster_e9dfc8": "Plaster_cfd6d9",
+            "Concrete_c6c0b2": "Concrete_9aa0a3",
+            "Awning_a8322d": "Awning_1f4e79",
+            "Paint_a8322d": "Paint_1f4e79"
+          }
+        },
+        {
+          "id": "galeria_verde",
+          "name": "Pasaje ladrillo y verde",
+          "description": "Niveles superiores en ladrillo ocre claro y locales con toldos verde galería.",
+          "materialOverrides": {
+            "Plaster_e9dfc8": "Brick_c46c4b",
+            "Awning_a8322d": "Awning_2e6b4f",
+            "Paint_a8322d": "Paint_2e6b4f"
+          }
+        }
+      ],
+      "file": {
+        "glbPath": "models/modular-buildings/comercial-locales-3p.glb",
+        "blendPath": "art/modular-buildings/blend/comercial-locales-3p.blend",
+        "sha256": "6ca4610cb3342e9f08cca9229670e089cc3c8ffa7b37060973a7cdd4cec0e8ad"
+      },
+      "sizeBytes": 203848,
+      "triangleCount": 2772,
+      "vertexCount": 5550,
+      "materialCount": 12,
+      "materialsUsed": [
+        "Stone_8f887b",
+        "Concrete_c6c0b2",
+        "Plaster_e9dfc8",
+        "Concrete_dad6cc",
+        "Glass_2f4654",
+        "Metal_3a3f44",
+        "Paint_a8322d",
+        "Awning_a8322d",
+        "GlassLit_ebd090",
+        "Metal_2a2d30",
+        "Wood_4a2c1d",
+        "Roof_86837c"
+      ],
+      "origin": {
+        "author": "Pereira 2050 — Gemini 4 Argon (Blender 5.2 LTS procedural)",
+        "methodology": "Modular facade component assembly (meshkit.py + components.py)",
+        "sourceScript": "art/modular-buildings/families.py",
+        "license": "Original project asset (Pereira 2050); runtime PBR maps Poly Haven CC0 1.0",
+        "geoAccuracy": "Context typology prototype (not parcel-specific survey)"
+      },
+      "renders": {
+        "threeQuarterDefault": "docs/evidence/G1/MODULAR-BUILDINGS-1/comercial-locales-3p-34-default.png",
+        "front": "docs/evidence/G1/MODULAR-BUILDINGS-1/comercial-locales-3p-frontal.png",
+        "rearThreeQuarter": "docs/evidence/G1/MODULAR-BUILDINGS-1/comercial-locales-3p-trasera-34.png",
+        "threeQuarterVariant": "docs/evidence/G1/MODULAR-BUILDINGS-1/comercial-locales-3p-34-variante.png"
+      }
+    },
+    {
+      "id": "mod_concreto_moderno_5p",
+      "slug": "concreto-moderno-5p",
+      "name": "Edificio de Concreto Moderno 5 Pisos",
+      "family": "concreto_moderno",
+      "compatibleBuildingTypes": [
+        "comercial",
+        "institucional",
+        "residencial"
+      ],
+      "description": "Edificación contemporánea de 5 niveles con pórtico de columnas estructurales, marquesina de acceso, bandas de losa expuestas, ventanería corrida, quiebrasoles verticales y balcones con vidrio templado.",
+      "dimensions": {
+        "width": 16.88,
+        "depth": 16.422,
+        "height": 19.53,
+        "nominalFootprintWidth": 16.0,
+        "nominalFootprintDepth": 14.0,
+        "floors": 5,
+        "units": "m",
+        "footprintType": "rectangular",
+        "pivot": "base-center",
+        "frontAxis": "+Z"
+      },
+      "editableMaterials": [
+        {
+          "slot": "wall",
+          "label": "Muro concreto",
+          "defaultMaterial": "Concrete_c6c0b2",
+          "allowedMaterials": [
+            "Concrete_c6c0b2",
+            "Concrete_9aa0a3",
+            "Concrete_dad6cc",
+            "Brick_9e4934"
+          ]
+        },
+        {
+          "slot": "fins",
+          "label": "Columnas y quiebrasoles",
+          "defaultMaterial": "Concrete_b0aca4",
+          "allowedMaterials": [
+            "Concrete_b0aca4",
+            "Stone_d6cfc0",
+            "Metal_3a3f44"
+          ]
+        },
+        {
+          "slot": "trim",
+          "label": "Losas y remates",
+          "defaultMaterial": "Concrete_dad6cc",
+          "allowedMaterials": [
+            "Concrete_dad6cc",
+            "Stone_b5b7bb",
+            "Concrete_c6c0b2"
+          ]
+        },
+        {
+          "slot": "glass",
+          "label": "Vidrio fachada",
+          "defaultMaterial": "Glass_26333d",
+          "allowedMaterials": [
+            "Glass_26333d",
+            "Glass_2f4654"
+          ]
+        },
+        {
+          "slot": "frame",
+          "label": "Perfilería metálica",
+          "defaultMaterial": "Metal_3a3f44",
+          "allowedMaterials": [
+            "Metal_3a3f44",
+            "Metal_7d858c",
+            "Metal_2a2d30"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "concreto_calido",
+          "name": "Concreto visto cálido",
+          "description": "Concreto cálido con losas claras y carpintería grafito.",
+          "materialOverrides": {}
+        },
+        {
+          "id": "corporativo_gris",
+          "name": "Corporativo gris y acero",
+          "description": "Concreto gris frío, vidrio azulado y perfilería metálica clara.",
+          "materialOverrides": {
+            "Concrete_c6c0b2": "Concrete_9aa0a3",
+            "Concrete_b0aca4": "Stone_b5b7bb",
+            "Glass_26333d": "Glass_2f4654",
+            "Metal_3a3f44": "Metal_7d858c"
+          }
+        },
+        {
+          "id": "moderno_ladrillo",
+          "name": "Híbrido ladrillo y concreto",
+          "description": "Cuerpo en ladrillo tostado conservando estructura de losas y quiebrasoles en concreto.",
+          "materialOverrides": {
+            "Concrete_c6c0b2": "Brick_9e4934",
+            "Concrete_b0aca4": "Concrete_c6c0b2"
+          }
+        }
+      ],
+      "file": {
+        "glbPath": "models/modular-buildings/concreto-moderno-5p.glb",
+        "blendPath": "art/modular-buildings/blend/concreto-moderno-5p.blend",
+        "sha256": "2081b9c9f884bef22d6e1095136a7f893dea71ccbd432176ec2c18b7c062c496"
+      },
+      "sizeBytes": 327800,
+      "triangleCount": 4558,
+      "vertexCount": 9116,
+      "materialCount": 9,
+      "materialsUsed": [
+        "Stone_8f887b",
+        "Concrete_c6c0b2",
+        "Concrete_b0aca4",
+        "Concrete_dad6cc",
+        "Glass_26333d",
+        "Metal_3a3f44",
+        "GlassRail_9db3ba",
+        "GlassLit_ebd090",
+        "Roof_86837c"
+      ],
+      "origin": {
+        "author": "Pereira 2050 — Gemini 4 Argon (Blender 5.2 LTS procedural)",
+        "methodology": "Modular facade component assembly (meshkit.py + components.py)",
+        "sourceScript": "art/modular-buildings/families.py",
+        "license": "Original project asset (Pereira 2050); runtime PBR maps Poly Haven CC0 1.0",
+        "geoAccuracy": "Context typology prototype (not parcel-specific survey)"
+      },
+      "renders": {
+        "threeQuarterDefault": "docs/evidence/G1/MODULAR-BUILDINGS-1/concreto-moderno-5p-34-default.png",
+        "front": "docs/evidence/G1/MODULAR-BUILDINGS-1/concreto-moderno-5p-frontal.png",
+        "rearThreeQuarter": "docs/evidence/G1/MODULAR-BUILDINGS-1/concreto-moderno-5p-trasera-34.png",
+        "threeQuarterVariant": "docs/evidence/G1/MODULAR-BUILDINGS-1/concreto-moderno-5p-34-variante.png"
+      }
+    }
+  ]
+}

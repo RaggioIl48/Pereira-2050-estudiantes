@@ -1,0 +1,59 @@
+{
+  "capturedAt": "2026-11-20T00:06:05.352Z",
+  "zone": "plaza-bolivar",
+  "rounds": 3,
+  "runSeconds": 30,
+  "summary": {
+    "antes": {
+      "roundMedianFrameMs": [
+        6.1,
+        19.8,
+        10.9
+      ],
+      "roundP95FrameMs": [
+        10.9,
+        51,
+        32.7
+      ],
+      "medianFrameMs": 10.9,
+      "p95FrameMs": 32.7,
+      "drawCalls": 934,
+      "triangles": 8713856,
+      "transferredMB": 46.21
+    },
+    "despues": {
+      "roundMedianFrameMs": [
+        8.2,
+        8.9,
+        9.3
+      ],
+      "roundP95FrameMs": [
+        21.5,
+        29,
+        32.6
+      ],
+      "medianFrameMs": 8.9,
+      "p95FrameMs": 29,
+      "drawCalls": 934,
+      "triangles": 8808544,
+      "transferredMB": 46.47
+    },
+    "despues-calidad-baja": {
+      "roundMedianFrameMs": [
+        3.5,
+        3.7,
+        4.7
+      ],
+      "roundP95FrameMs": [
+        49.2,
+        91.4,
+        45.2
+      ],
+      "medianFrameMs": 3.7,
+      "p95FrameMs": 49.2,
+      "drawCalls": 98,
+      "triangles": 5787180,
+      "transferredMB": 43.35
+    }
+  }
+}

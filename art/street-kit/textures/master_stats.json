@@ -1,0 +1,57 @@
+{
+  "pereira_asphalt_urban": {
+    "id": "pereira_asphalt_urban",
+    "labelEs": "Asfalto urbano estándar",
+    "usage": "Arterias y avenidas principales (Circunvalar, Av. 30 de Agosto)",
+    "tileSizeM": 6.0,
+    "surfaceMaterialsKind": "Asphalt",
+    "recommendedTintMix": 0.35,
+    "recommendedAlbedo": 0.08,
+    "masterMeanLuminanceLinear": 0.054645,
+    "seamErrorMaxDiff": 0.2513
+  },
+  "pereira_asphalt_aged": {
+    "id": "pereira_asphalt_aged",
+    "labelEs": "Asfalto envejecido con fisuras selladas",
+    "usage": "Tramos de tráfico pesado e intersecciones (Centro, ejes antiguos)",
+    "tileSizeM": 8.0,
+    "surfaceMaterialsKind": "AsphaltAged",
+    "recommendedTintMix": 0.35,
+    "recommendedAlbedo": 0.095,
+    "masterMeanLuminanceLinear": 0.089646,
+    "seamErrorMaxDiff": 0.2614
+  },
+  "pereira_pavement_residential": {
+    "id": "pereira_pavement_residential",
+    "labelEs": "Pavimento rígido residencial",
+    "usage": "Calles locales y barriales en losas de concreto (Pinares, Álamos)",
+    "tileSizeM": 6.0,
+    "surfaceMaterialsKind": "PavingResidential",
+    "recommendedTintMix": 0.4,
+    "recommendedAlbedo": 0.26,
+    "masterMeanLuminanceLinear": 0.275839,
+    "seamErrorMaxDiff": 0.5856
+  },
+  "pereira_sidewalk_concrete": {
+    "id": "pereira_sidewalk_concrete",
+    "labelEs": "Concreto modular para aceras (losetas 40x40 cm)",
+    "usage": "Andenes urbanos (Circunvalar, Centro, Ciudad Victoria)",
+    "tileSizeM": 2.4,
+    "surfaceMaterialsKind": "Sidewalk",
+    "recommendedTintMix": 0.45,
+    "recommendedAlbedo": 0.4,
+    "masterMeanLuminanceLinear": 0.42456,
+    "seamErrorMaxDiff": 0.7347
+  },
+  "pereira_curb_gutter": {
+    "id": "pereira_curb_gutter",
+    "labelEs": "Concreto prefabricado para bordillos y cunetas",
+    "usage": "Sardineles y cunetas de escorrentía cada 1.0 m",
+    "tileSizeM": 2.0,
+    "surfaceMaterialsKind": "Curb",
+    "recommendedTintMix": 0.55,
+    "recommendedAlbedo": 0.42,
+    "masterMeanLuminanceLinear": 0.445559,
+    "seamErrorMaxDiff": 0.3711
+  }
+}

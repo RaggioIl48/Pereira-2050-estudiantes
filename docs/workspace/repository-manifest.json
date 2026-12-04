@@ -1,0 +1,1146 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T05:05:06.153Z",
+  "generator": "registro de migracion del 2026-12-03 (solo lectura sobre repo/)",
+  "workspace": "C:/Users/Usuario Admin/Documents/Pereira2050",
+  "pointers": {
+    "approvedBase": {
+      "commit": "967b5735e4af26a8d4cf544c0bfd22b1663f0e7e",
+      "status": "approved-base",
+      "source": "docs/consolidation-manifest.json en 656c11d: approvedBase = 967b573"
+    },
+    "candidate": {
+      "commit": "656c11da52adaeade91bcdca1935a7cffa2758b4",
+      "branch": "codex/pereira-2050-sectores-validacion",
+      "status": "pending-user-visual-review",
+      "source": "docs/consolidation-manifest.json en 656c11d: approval = pending-user-visual-review"
+    }
+  },
+  "canonicalRepo": {
+    "path": "C:/Users/Usuario Admin/Documents/Pereira2050/repo",
+    "workspaceBranch": "claude/workspace-canonical",
+    "workspaceBranchBase": "656c11da52adaeade91bcdca1935a7cffa2758b4",
+    "config": {
+      "core.logallrefupdates": "always",
+      "core.longpaths": "true",
+      "gc.reflogexpire": "never",
+      "gc.reflogexpireunreachable": "never",
+      "gc.pruneexpire": "never",
+      "gc.worktreepruneexpire": "never",
+      "fetch.prune": "false",
+      "fetch.prunetags": "false",
+      "pereira2050.canonical": "true"
+    },
+    "alternates": false
+  },
+  "legacyStores": [
+    {
+      "id": "main",
+      "remote": "legacy-main",
+      "path": "C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.git",
+      "role": "almacen principal: checkout Pereira 3D y 53 worktrees",
+      "alternates": false,
+      "refs": 52,
+      "recovered": 24
+    },
+    {
+      "id": "final",
+      "remote": "legacy-final",
+      "path": "C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/integracion-circunvalar-final-repo",
+      "role": "bare moderno de la integracion Circunvalar final (cadena 1213dca -> 656c11d)",
+      "alternates": true,
+      "refs": 14,
+      "recovered": 3
+    },
+    {
+      "id": "camclip",
+      "remote": "legacy-camclip",
+      "path": "C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/camera-clipping-repo",
+      "role": "bare de la entrega camera-clipping",
+      "alternates": true,
+      "refs": 1,
+      "recovered": 0
+    },
+    {
+      "id": "cuatro",
+      "remote": "legacy-cuatro",
+      "path": "C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-cuatro-entregas-repo",
+      "role": "bare de las cuatro entregas 2050",
+      "alternates": true,
+      "refs": 4,
+      "recovered": 0
+    },
+    {
+      "id": "g1124",
+      "remote": "legacy-g1124",
+      "path": "C:/Users/Usuario Admin/Documents/Claude projects/Pereira 3D/.worktrees/pereira-2050-git-2026-11-24",
+      "role": "clon de respaldo del 2026-11-24 (origin = bundle)",
+      "alternates": false,
+      "refs": 5,
+      "recovered": 0
+    }
+  ],
+  "branches": [
+    {
+      "name": "antigravity/circunvalar-facades-expansion",
+      "sha": "595996969eb411c2a559c5d071481de176c963ad",
+      "date": "2026-12-02T09:20:59-05:00",
+      "subject": "docs(evidence): add Circunvalar facade expansion comparisons, benchmarks, and Codex handoff",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "antigravity/circunvalar-facades-wave2",
+      "sha": "e703f10249cb99b35edb55b00e158e05454f8545",
+      "date": "2026-12-02T19:41:54-05:00",
+      "subject": "docs(evidence): add Wave 2 comparisons, benchmarks, and Codex integration handoff",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "antigravity/ciudad-victoria-1",
+      "sha": "4c7b9c15607f17ebf5f76fbdbbdb05154b068a6b",
+      "date": "2026-11-17T10:37:08-05:00",
+      "subject": "feat(ciudad-victoria): add landmarks, zone spec, evidence and tests (CIUDAD-VICTORIA-1)",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "antigravity/edit-ui",
+      "sha": "10fabf887d63fe97ccb8ce75782340707acdac97",
+      "date": "2026-11-19T20:59:10-05:00",
+      "subject": "docs(salto-1): add PowerShell dev server script and next batches for Codex and Antigravity",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "antigravity/gobernacion-puentes",
+      "sha": "8119cda639bab764e2ee34afc8df5aaf8d10a231",
+      "date": "2026-11-24T22:36:28-05:00",
+      "subject": "test(gobernacion): add Phase 5 verification suite, before/after evidence, and grade polish",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "antigravity/la-rebeca-comfamiliar",
+      "sha": "4e0b1e9d35ac85bda497131e2770cbd600dc085d",
+      "date": "2026-11-29T15:26:51-05:00",
+      "subject": "test(la-rebeca): update E2E, Box3 verification, A/B metrics, captures, and Codex handoff",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "antigravity/la-rebeca-corridor-facades",
+      "sha": "7406ee21b476a05c0a99cc40c034328d1af53a39",
+      "date": "2026-12-01T23:23:48-05:00",
+      "subject": "docs(evidence): update visual comparisons, benchmarks, and Codex handoff",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "antigravity/la-rebeca-densificacion",
+      "sha": "68bb0e59f8d219f46939edd74e619f757d4e9c6d",
+      "date": "2026-12-03T14:13:04-05:00",
+      "subject": "docs(la-rebeca): add visual evidence, benchmarks and integration handoff",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "antigravity/parque-arboleda-circunvalar",
+      "sha": "0a1d9d84a99aaeca3a423ce3c70b7d99969db182",
+      "date": "2026-12-01T12:17:01-05:00",
+      "subject": "docs(parque-arboleda): add comparison evidence and Codex road handoff",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "antigravity/parque-libertad-expansion",
+      "sha": "d1a9c298f262c0988599770ac86745986b8f8152",
+      "date": "2026-12-03T00:19:53-05:00",
+      "subject": "test(parque-libertad): add integration tests, Chromium E2E captures, and verification report",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "antigravity/pinares-alamos-utp",
+      "sha": "385f3f26848b879250db2351b886ae432c093c94",
+      "date": "2026-12-03T22:32:41-05:00",
+      "subject": "docs(pinares-alamos-utp): add E2E tests, visual evidence, benchmarks, and handoff",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "antigravity/victoria-investigacion",
+      "sha": "457e12527a903e58f9883c1d01f0f84086925fb8",
+      "date": "2026-11-17T08:29:35-05:00",
+      "subject": "docs(ciudad-victoria): add Paso 1b verified references and OSM inventory",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "claude/circunvalar-vial-rebeca-arboleda",
+      "sha": "76142a2fdbd5ff6028a1aba4459baf85db44335a",
+      "date": "2026-12-02T01:31:20-05:00",
+      "subject": "feat(roads): grade Avenida Circunvalar between Parque Arboleda and Parque La Rebeca",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "claude/editor-educativo",
+      "sha": "dda2db75cb9b52e6c76cb4f7c70fc2b9e9f80605",
+      "date": "2026-11-22T19:15:52-05:00",
+      "subject": "docs: educational editor guide, road contract for the next phase and usability protocol",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "claude/parque-el-lago",
+      "sha": "8b4aff31bad9c2a5db370b59a17b929ffa1e5e5e",
+      "date": "2026-12-03T09:02:51-05:00",
+      "subject": "docs(parque-el-lago): record draw-call diagnosis, measurements and integration handoff",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "claude/pereira-2050-colisiones",
+      "sha": "f879989c3403fd2cb29a882f5e10af7ac7e26af1",
+      "date": "2026-11-29T01:47:52-05:00",
+      "subject": "test(collision): validate both pilots in the browser and hand the work over",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "claude/pereira-2050-corredor-terminal",
+      "sha": "656c11da52adaeade91bcdca1935a7cffa2758b4",
+      "date": "2026-12-03T19:36:10-05:00",
+      "subject": "test(e2e): read the facade inventory without a Vite loader",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "claude/pereira-2050-perf-motor",
+      "sha": "9e4ae041f1d44f64b69fbaa0348ae1b4ff908e28",
+      "date": "2026-11-24T22:55:35-05:00",
+      "subject": "test(e2e): select, drag, re-height, demolish and restore an instanced catalog building",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "claude/pereira-2050-san-jose-circunvalar",
+      "sha": "3e8a0a047eef16dc4d1d41ed957da564709d3d2c",
+      "date": "2026-12-03T13:49:16-05:00",
+      "subject": "feat(san-jose): model the McDonald's corner and dress the surrounding Circunvalar buildings",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "claude/pereira-2050-sectores",
+      "sha": "de0286956ce95df515a268fe968f42d0a61bce12",
+      "date": "2026-11-25T19:50:25-05:00",
+      "subject": "docs(odd): track the sector rendering work and its evidence",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "claude/prompt4",
+      "sha": "c4425acc07afe4d2b04fcf0a10a213e7c37093d6",
+      "date": "2026-11-22T13:29:34-05:00",
+      "subject": "feat(driving): free driving with chase, cabin and aerial cameras",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "claude/prompt4-vehicles",
+      "sha": "4d8d5d70f3a4611b6208961ac55c6865d382e63f",
+      "date": "2026-11-22T14:27:19-05:00",
+      "subject": "feat(vehicles): drive traffic and the player car with the Gemini vehicle library",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "claude/proyectos-grupos",
+      "sha": "df467a474e4ba88da4b5907365966023c133b81f",
+      "date": "2026-11-24T08:54:32-05:00",
+      "subject": "feat(ui): create, deliver, open, compare and present group proposals",
+      "sources": [
+        "main",
+        "g1124"
+      ]
+    },
+    {
+      "name": "claude/unity-visual-port",
+      "sha": "892f9cb6f298ff2ec9040da522298a3c3414ee22",
+      "date": "2026-11-22T01:15:48-05:00",
+      "subject": "chore(integration): verify Pereira 2050 first stage end to end",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "claude/workspace-canonical",
+      "sha": "bef6facc6480ba1f083cab8b0ab1c4fa3fbf2b9b",
+      "date": "2026-12-03T23:55:29-05:00",
+      "subject": "feat(workspace): adopt an existing branch as an agent task",
+      "sources": []
+    },
+    {
+      "name": "codex/calle-3e-este",
+      "sha": "f01529c399e8673b503dea8bf9a96742791398db",
+      "date": "2026-11-22T12:47:51-05:00",
+      "subject": "feat(gis): extend eastern Pereira along Calle 8",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/circunvalar",
+      "sha": "56101414f8601014a54c168157b7d875da894286",
+      "date": "2026-11-22T13:04:27-05:00",
+      "subject": "feat(gis): organize Circunvalar from Fundadores to La Julia",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/circunvalar-2",
+      "sha": "6b034f52dcc69145ea102b6f666279a3e7268d7b",
+      "date": "2026-11-24T22:22:40-05:00",
+      "subject": "docs(roads): record Calle 8 driving and performance evidence",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/circunvalar-continua",
+      "sha": "cd56ad2dc32132203525ac41d6b3bf6b096456ee",
+      "date": "2026-11-22T18:51:33-05:00",
+      "subject": "docs(roads): record verification for the Circunvalar pilot",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/circunvalar-la-rebeca",
+      "sha": "468e3c334dca0117a1c98a890a858759dffd9c58",
+      "date": "2026-11-24T19:51:35-05:00",
+      "subject": "docs(roads): record Circunvalar segment verification",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/circunvalar-road-pilot",
+      "sha": "b5f48332cd71a9cafeb5c0aaed274393e6eb32aa",
+      "date": "2026-11-22T17:05:39-05:00",
+      "subject": "fix(roads): smooth the Circunvalar pilot corridor",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/expanded-pereira",
+      "sha": "77b69eddd56cf8c2ac218537ec1534f4fa0b8962",
+      "date": "2026-11-11T07:19:11-05:00",
+      "subject": "docs(plan): record authorized expanded city integration",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/gis-sprint-1",
+      "sha": "3a1b4b60cd392bbcac5fa6745e9e8b7b9433e031",
+      "date": "2026-11-21T13:10:05-05:00",
+      "subject": "test(gis): capture sector views and verify offline save reload",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-arboleda-pinares",
+      "sha": "2b010c6d539a1f86e3f5c802ee463a5550dbbf1f",
+      "date": "2026-12-02T19:12:58-05:00",
+      "subject": "feat(pinares): reconstruct the Circunvalar frontage",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-arboleda-pinares-perf",
+      "sha": "a3ae1e74e3982099378425033ad33b1b3a129965",
+      "date": "2026-12-02T23:55:32-05:00",
+      "subject": "docs(perf): reproduce Arboleda Pinares frame timings",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-camera-clipping",
+      "sha": "17c4901f2b7e6874e65d55f74ff7d8e96694eed5",
+      "date": "2026-12-01T14:00:32-05:00",
+      "subject": "fix(camera): keep navigation cameras outside facades",
+      "sources": [
+        "final",
+        "camclip"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-circunvalar-final",
+      "sha": "1213dcae21d4e0d32e778f7d162ed6bd8acaee65",
+      "date": "2026-12-02T06:32:29-05:00",
+      "subject": "docs(integration): include the verification logs referenced by the report",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-colisiones-la-rebeca",
+      "sha": "ae385446b91ef0ecf16695e36330ad9cad092de4",
+      "date": "2026-11-29T18:48:18-05:00",
+      "subject": "docs(integration): record the verified Pereira consolidation candidate",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-consolidacion",
+      "sha": "57cd1b0765793f3982b64d296615db712560749f",
+      "date": "2026-11-24T19:03:09-05:00",
+      "subject": "chore(integration): finalize the verified Pereira 2050 consolidation",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-cuatro-entregas",
+      "sha": "bd654a514abe56c3c9b47c8be06eec9ef4cf66aa",
+      "date": "2026-12-02T05:46:53-05:00",
+      "subject": "merge: preserve camera clipping correction in the consolidated corridor",
+      "sources": [
+        "cuatro"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-educativo",
+      "sha": "e4d928de79c1781cf33b3eb4772ea0e387d1a543",
+      "date": "2026-11-22T20:11:10-05:00",
+      "subject": "test(integration): verify the Pereira 2050 educational release",
+      "sources": [
+        "main",
+        "g1124"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-final",
+      "sha": "a62435236a70d6a7a22c501abb21ffc95e8c4f7b",
+      "date": "2026-11-22T16:18:31-05:00",
+      "subject": "feat(integration): register Gemini urban assets in test views",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-gran-consolidacion",
+      "sha": "967b5735e4af26a8d4cf544c0bfd22b1663f0e7e",
+      "date": "2026-12-03T12:53:36-05:00",
+      "subject": "test(consolidation): require traceable build and visual sector evidence",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-integracion-2026-11-24",
+      "sha": "3c83e8857de76266e33f236221f2e96b7c60283a",
+      "date": "2026-11-24T10:19:25-05:00",
+      "subject": "Merge Claude group proposals delivery",
+      "sources": [
+        "g1124"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-perf-render",
+      "sha": "845c7c9f2ff370d6b9fcdc2287e049847f10d0a9",
+      "date": "2026-12-02T11:20:58-05:00",
+      "subject": "docs(perf): record Radeon 760M profiling and integration handoff",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-pinares-integracion",
+      "sha": "091cfe636f7019bda19d264618fcbb580fe292e3",
+      "date": "2026-11-24T13:11:55-05:00",
+      "subject": "chore(integration): integrate the Pinares-Alamos pilot",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-sectores-integracion",
+      "sha": "d0f48e32b0dfd9ff5c00c961204d1d692029067c",
+      "date": "2026-11-25T21:24:48-05:00",
+      "subject": "docs(perf): record matched Pereira road sector verification",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-sectores-validacion",
+      "sha": "656c11da52adaeade91bcdca1935a7cffa2758b4",
+      "date": "2026-12-03T19:36:10-05:00",
+      "subject": "test(e2e): read the facade inventory without a Vite loader",
+      "sources": [
+        "final"
+      ]
+    },
+    {
+      "name": "codex/pereira-2050-vial-incremental",
+      "sha": "16d274124ead5ac3ff182092edc5cf96e20a62a2",
+      "date": "2026-11-25T07:45:19-05:00",
+      "subject": "chore(integration): consolidate Circunvalar and Gobernacion",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/pereira-road-junctions",
+      "sha": "3f14fe40b378c419521db782b55d26fc81111c04",
+      "date": "2026-11-24T09:14:07-05:00",
+      "subject": "test(roads): record the matched Pereira junction comparisons",
+      "sources": [
+        "main",
+        "g1124"
+      ]
+    },
+    {
+      "name": "codex/pinares-alamos",
+      "sha": "ea53c083a9296d4ee982a149857474b6c9bc62e2",
+      "date": "2026-11-24T12:41:33-05:00",
+      "subject": "feat(gis): integrate Pinares-Alamos into v3 projects",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/plaza-bolivar-pilot",
+      "sha": "ed5cd3f328c45438c56a589a2b04c493ecbae322",
+      "date": "2026-11-12T20:27:08-05:00",
+      "subject": "feat(plaza-bolivar): improve the editable visual pilot",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/plaza-salto",
+      "sha": "c1d3fad949c1893d742e7288b6411bc9301884f0",
+      "date": "2026-11-21T10:29:56-05:00",
+      "subject": "docs(plaza): hand off the verified PS-B candidate",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "codex/zonas-0",
+      "sha": "55d8abf614364180c2b8ecdae3c0e77ea98488b5",
+      "date": "2026-11-17T09:08:10-05:00",
+      "subject": "docs(viaduct): record verified corridor revision",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "docs/simulator-roadmap",
+      "sha": "2c22efae67f5e9059fc5f96fdafcb3b84d7f4df8",
+      "date": "2026-11-06T17:51:43-05:00",
+      "subject": "docs: adopt batch workflow and integrate OpenCode as implementer",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "feat/g1-prototipo-pereira",
+      "sha": "28f54301a315e5aea53c0c8235ddd0546f0563ab",
+      "date": "2026-11-12T18:22:53-05:00",
+      "subject": "feat(plaza-bolivar): detail monument, cathedral, fronts and public space (AG-PLAZA-1)",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "fix/t1-remediation-01",
+      "sha": "d36c9b4c1c024c0d787d3e200f0f32e6a26546e7",
+      "date": "2026-11-06T19:11:58-05:00",
+      "subject": "docs(handoff): record F1-A adjustment round and pass turn to Claude Code",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "gemini/circunvalar-identidad",
+      "sha": "77b5d5081d2b3222ad9d9b7c685e6c63f13ca969",
+      "date": "2026-11-24T08:59:16-05:00",
+      "subject": "test(circunvalar): add Three.js r160 validator, comparative demo, visual evidence and handoff",
+      "sources": [
+        "main",
+        "g1124"
+      ]
+    },
+    {
+      "name": "gemini/ciudad-victoria-identidad",
+      "sha": "060133f5040f154255abca06f8938206eaaa41fa",
+      "date": "2026-11-22T19:08:16-05:00",
+      "subject": "test(ciudad-victoria): add Three.js r160 validator, comparative demo, visual evidence and handoff",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "gemini/modular-buildings",
+      "sha": "e55ab5247766aa507ab977129973d1d7fe4295fd",
+      "date": "2026-11-21T13:22:56-05:00",
+      "subject": "docs(handoffs): add modular building library compatibility report and handoff summary",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "gemini/street-visual-kit",
+      "sha": "76062ae191b30ede91681651db1a2acd197536f8",
+      "date": "2026-11-22T17:10:40-05:00",
+      "subject": "feat(street-kit): add Circunvalar Fundadores-La Julia comparative demonstration and Three.js r160 QA",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "gemini/urban-elements",
+      "sha": "4127f2ec4f76cf80813398415b9a71eab4d33b4f",
+      "date": "2026-11-22T13:04:24-05:00",
+      "subject": "docs(urban-elements): add showcase lineup, Three.js r160 load validator, and integrator handoff",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "gemini/vehicle-library",
+      "sha": "b7650649bd675fbd478c9a6e512e5144f3f45d52",
+      "date": "2026-11-21T14:31:32-05:00",
+      "subject": "docs(vehicles): add urban vehicle library specification and integrator handoff",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "integration/pereira-2050",
+      "sha": "892f9cb6f298ff2ec9040da522298a3c3414ee22",
+      "date": "2026-11-22T01:15:48-05:00",
+      "subject": "chore(integration): verify Pereira 2050 first stage end to end",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "main",
+      "sha": "2c22efae67f5e9059fc5f96fdafcb3b84d7f4df8",
+      "date": "2026-11-06T17:51:43-05:00",
+      "subject": "docs: adopt batch workflow and integrate OpenCode as implementer",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "opencode/pinares-alamos",
+      "sha": "e4d928de79c1781cf33b3eb4772ea0e387d1a543",
+      "date": "2026-11-22T20:11:10-05:00",
+      "subject": "test(integration): verify the Pereira 2050 educational release",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "perf/pereira-2050",
+      "sha": "57cd1b0765793f3982b64d296615db712560749f",
+      "date": "2026-11-24T19:03:09-05:00",
+      "subject": "chore(integration): finalize the verified Pereira 2050 consolidation",
+      "sources": [
+        "main"
+      ]
+    },
+    {
+      "name": "perf/pereira-2050-opt",
+      "sha": "77eacb6a12abf1c3014974d38b989caf2cce1b3b",
+      "date": "2026-11-24T21:43:09-05:00",
+      "subject": "docs(perf): record before/after frame metrics for dressed-building instancing",
+      "sources": [
+        "main"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "name": "checkpoint/1213dca-circunvalar-consolidation",
+      "sha": "1213dcae21d4e0d32e778f7d162ed6bd8acaee65",
+      "kind": "checkpoint",
+      "subject": "Checkpoint: earlier Circunvalar consolidation (codex/pereira-2050-circunvalar-final)."
+    },
+    {
+      "name": "checkpoint/656c11d-candidate-la-rebeca",
+      "sha": "656c11da52adaeade91bcdca1935a7cffa2758b4",
+      "kind": "checkpoint",
+      "subject": "Checkpoint: consolidation candidate with La Rebeca-Comfamiliar densification. Manifest status: pending-user-visual-review."
+    },
+    {
+      "name": "checkpoint/967b573-consolidation-contract",
+      "sha": "967b5735e4af26a8d4cf544c0bfd22b1663f0e7e",
+      "kind": "checkpoint",
+      "subject": "Checkpoint: permanent consolidation contract. approvedBase in docs/consolidation-manifest.json at 656c11d."
+    },
+    {
+      "name": "checkpoint/bbe3529-gran-consolidacion",
+      "sha": "bbe35292b10d3fae5ceb817c4b26409cdde072ba",
+      "kind": "checkpoint",
+      "subject": "Checkpoint: large Pereira 2050 consolidation with optimized Parque El Lago."
+    },
+    {
+      "name": "delivery/385f3f2-pinares-alamos-utp",
+      "sha": "385f3f26848b879250db2351b886ae432c093c94",
+      "kind": "delivery",
+      "subject": "Delivery: reported final Pinares-Alamos-UTP (antigravity/pinares-alamos-utp). Not consolidated yet."
+    },
+    {
+      "name": "delivery/68bb0e5-la-rebeca-densificacion",
+      "sha": "68bb0e59f8d219f46939edd74e619f757d4e9c6d",
+      "kind": "delivery",
+      "subject": "Delivery: La Rebeca-Comfamiliar densification (antigravity/la-rebeca-densificacion). Cherry-picked into 654a723."
+    },
+    {
+      "name": "delivery/845c7c9-renderer-optimization",
+      "sha": "845c7c9f2ff370d6b9fcdc2287e049847f10d0a9",
+      "kind": "delivery",
+      "subject": "Delivery: renderer optimization (codex/pereira-2050-perf-render)."
+    },
+    {
+      "name": "delivery/8b4aff3-parque-el-lago",
+      "sha": "8b4aff31bad9c2a5db370b59a17b929ffa1e5e5e",
+      "kind": "delivery",
+      "subject": "Delivery: Parque El Lago including optimization (claude/parque-el-lago). Selective port in bbe3529."
+    },
+    {
+      "name": "delivery/a3ae1e7-arboleda-pinares",
+      "sha": "a3ae1e74e3982099378425033ad33b1b3a129965",
+      "kind": "delivery",
+      "subject": "Delivery: Arboleda-Pinares (codex/pereira-2050-arboleda-pinares-perf)."
+    },
+    {
+      "name": "delivery/d1a9c29-parque-libertad",
+      "sha": "d1a9c298f262c0988599770ac86745986b8f8152",
+      "kind": "delivery",
+      "subject": "Delivery: Parque de la Libertad (antigravity/parque-libertad-expansion)."
+    },
+    {
+      "name": "delivery/e703f10-neon-facades-wave2",
+      "sha": "e703f10249cb99b35edb55b00e158e05454f8545",
+      "kind": "delivery",
+      "subject": "Delivery: second wave of Neon facades (antigravity/circunvalar-facades-wave2)."
+    }
+  ],
+  "recoveredCommits": [
+    {
+      "store": "final",
+      "sha": "489a402c9bcebee79dd1af77218e96b14eb420ce",
+      "subject": "test(consolidation): require traceable build and visual sector evidence",
+      "ref": "refs/sources/final/recovered/489a402c9bcebee79dd1af77218e96b14eb420ce"
+    },
+    {
+      "store": "final",
+      "sha": "c6212e3b9a7422bf12c06be976c3359525d68df0",
+      "subject": "test(consolidation): require traceable build and visual sector evidence",
+      "ref": "refs/sources/final/recovered/c6212e3b9a7422bf12c06be976c3359525d68df0"
+    },
+    {
+      "store": "final",
+      "sha": "d83aff9e46d68deb85d501599bad4c3f3cc335f5",
+      "subject": "test(consolidation): require traceable build and visual sector evidence",
+      "ref": "refs/sources/final/recovered/d83aff9e46d68deb85d501599bad4c3f3cc335f5"
+    },
+    {
+      "store": "main",
+      "sha": "014f351b8f6b2ce3d1eb9c42d6f5a37ba8b30a67",
+      "subject": "WIP on claude/unity-visual-port: 5519491 docs(centro-a-pie): schedule CAP-C5 before CAP-X2",
+      "ref": "refs/sources/main/recovered/014f351b8f6b2ce3d1eb9c42d6f5a37ba8b30a67"
+    },
+    {
+      "store": "main",
+      "sha": "070505766a61fa563b5a0568480ebf6f0a743e88",
+      "subject": "index on claude/unity-visual-port: d00a2d2 docs(state): record CIUDAD-VICTORIA-1 handoff to Claude Code",
+      "ref": "refs/sources/main/recovered/070505766a61fa563b5a0568480ebf6f0a743e88"
+    },
+    {
+      "store": "main",
+      "sha": "1f48188f7ed40f88a7ceb9808aefad4803eb3a89",
+      "subject": "WIP on claude/unity-visual-port: cbac100 docs(centro-a-pie): add CAP-C5 diagnosis, grade audit, captures and A/B",
+      "ref": "refs/sources/main/recovered/1f48188f7ed40f88a7ceb9808aefad4803eb3a89"
+    },
+    {
+      "store": "main",
+      "sha": "2957ed919f2e55fe94ca5f3d779e192ee617f52e",
+      "subject": "WIP on claude/unity-visual-port: cbac100 docs(centro-a-pie): add CAP-C5 diagnosis, grade audit, captures and A/B",
+      "ref": "refs/sources/main/recovered/2957ed919f2e55fe94ca5f3d779e192ee617f52e"
+    },
+    {
+      "store": "main",
+      "sha": "30d2576bb39cbd9a399a2a49bcc17c6156b4e8fd",
+      "subject": "WIP on claude/unity-visual-port: d00a2d2 docs(state): record CIUDAD-VICTORIA-1 handoff to Claude Code",
+      "ref": "refs/sources/main/recovered/30d2576bb39cbd9a399a2a49bcc17c6156b4e8fd"
+    },
+    {
+      "store": "main",
+      "sha": "580c0d505fcdc7ae5fe4802f0148a44f8da413a4",
+      "subject": "WIP on claude/unity-visual-port: 8c5ba43 feat(plaza): replace the Bolivar monument with a Blender model (PLAZA-1)",
+      "ref": "refs/sources/main/recovered/580c0d505fcdc7ae5fe4802f0148a44f8da413a4"
+    },
+    {
+      "store": "main",
+      "sha": "59f4a4a77837e10714cdd59cf0560571b8bfd043",
+      "subject": "index on claude/unity-visual-port: 8c5ba43 feat(plaza): replace the Bolivar monument with a Blender model (PLAZA-1)",
+      "ref": "refs/sources/main/recovered/59f4a4a77837e10714cdd59cf0560571b8bfd043"
+    },
+    {
+      "store": "main",
+      "sha": "651b1060d16ae8d99490653446f33b2a2316d9dd",
+      "subject": "index on claude/unity-visual-port: 5519491 docs(centro-a-pie): schedule CAP-C5 before CAP-X2",
+      "ref": "refs/sources/main/recovered/651b1060d16ae8d99490653446f33b2a2316d9dd"
+    },
+    {
+      "store": "main",
+      "sha": "662bae6a3b7004217f8a9aff99196d2303401472",
+      "subject": "index on claude/unity-visual-port: d00a2d2 docs(state): record CIUDAD-VICTORIA-1 handoff to Claude Code",
+      "ref": "refs/sources/main/recovered/662bae6a3b7004217f8a9aff99196d2303401472"
+    },
+    {
+      "store": "main",
+      "sha": "6c4055b2b33a31ab2d8919a584f64fe9ae043f68",
+      "subject": "WIP on claude/unity-visual-port: 5519491 docs(centro-a-pie): schedule CAP-C5 before CAP-X2",
+      "ref": "refs/sources/main/recovered/6c4055b2b33a31ab2d8919a584f64fe9ae043f68"
+    },
+    {
+      "store": "main",
+      "sha": "79f62e067c966fe46968a57b653d4b38459ba251",
+      "subject": "test(gobernacion): add Phase 5 verification suite, before/after evidence, and grade polish",
+      "ref": "refs/sources/main/recovered/79f62e067c966fe46968a57b653d4b38459ba251"
+    },
+    {
+      "store": "main",
+      "sha": "7e71e0506e2578b443f7ced26028c3dc632bcafb",
+      "subject": "WIP on claude/circunvalar-vial-rebeca-arboleda: 0a1d9d8 docs(parque-arboleda): add comparison evidence and Codex road handoff",
+      "ref": "refs/sources/main/recovered/7e71e0506e2578b443f7ced26028c3dc632bcafb"
+    },
+    {
+      "store": "main",
+      "sha": "880964227affd467e1713e5d5181812cb967ba66",
+      "subject": "WIP on claude/circunvalar-vial-rebeca-arboleda: 0a1d9d8 docs(parque-arboleda): add comparison evidence and Codex road handoff",
+      "ref": "refs/sources/main/recovered/880964227affd467e1713e5d5181812cb967ba66"
+    },
+    {
+      "store": "main",
+      "sha": "8d40b841b8b92fa2d2091bdd0a3e42fa884db08c",
+      "subject": "docs(centro-a-pie): add phase 1 corridor survey and per-agent cards",
+      "ref": "refs/sources/main/recovered/8d40b841b8b92fa2d2091bdd0a3e42fa884db08c"
+    },
+    {
+      "store": "main",
+      "sha": "95859e931d1cfa80594638d21642331ca1ef25b1",
+      "subject": "WIP on claude/circunvalar-vial-rebeca-arboleda: 0a1d9d8 docs(parque-arboleda): add comparison evidence and Codex road handoff",
+      "ref": "refs/sources/main/recovered/95859e931d1cfa80594638d21642331ca1ef25b1"
+    },
+    {
+      "store": "main",
+      "sha": "a1799edd2c082d93a1bebdfd424594732e9524f4",
+      "subject": "index on claude/prompt4-vehicles: c4425ac feat(driving): free driving with chase, cabin and aerial cameras",
+      "ref": "refs/sources/main/recovered/a1799edd2c082d93a1bebdfd424594732e9524f4"
+    },
+    {
+      "store": "main",
+      "sha": "ae0c005cdcd4ef4cc9442a16800762cb69619799",
+      "subject": "WIP on claude/unity-visual-port: d00a2d2 docs(state): record CIUDAD-VICTORIA-1 handoff to Claude Code",
+      "ref": "refs/sources/main/recovered/ae0c005cdcd4ef4cc9442a16800762cb69619799"
+    },
+    {
+      "store": "main",
+      "sha": "c5eeb5ab04a8091468e0aa40b82ad37e8767a372",
+      "subject": "index on claude/unity-visual-port: 5519491 docs(centro-a-pie): schedule CAP-C5 before CAP-X2",
+      "ref": "refs/sources/main/recovered/c5eeb5ab04a8091468e0aa40b82ad37e8767a372"
+    },
+    {
+      "store": "main",
+      "sha": "c9ca9958a3e7ee0fe33a705a8c38657bac5cab95",
+      "subject": "index on claude/circunvalar-vial-rebeca-arboleda: 0a1d9d8 docs(parque-arboleda): add comparison evidence and Codex road handoff",
+      "ref": "refs/sources/main/recovered/c9ca9958a3e7ee0fe33a705a8c38657bac5cab95"
+    },
+    {
+      "store": "main",
+      "sha": "cfc4b1ddcd8963982bd6f5e803caf1907f79e103",
+      "subject": "WIP on claude/prompt4-vehicles: c4425ac feat(driving): free driving with chase, cabin and aerial cameras",
+      "ref": "refs/sources/main/recovered/cfc4b1ddcd8963982bd6f5e803caf1907f79e103"
+    },
+    {
+      "store": "main",
+      "sha": "d66eadf095375ec6e737d4e5ae7e2d65d3b12015",
+      "subject": "index on claude/unity-visual-port: cbac100 docs(centro-a-pie): add CAP-C5 diagnosis, grade audit, captures and A/B",
+      "ref": "refs/sources/main/recovered/d66eadf095375ec6e737d4e5ae7e2d65d3b12015"
+    },
+    {
+      "store": "main",
+      "sha": "d835b9d83d0ad63fce7199fa10c731047e862694",
+      "subject": "index on claude/circunvalar-vial-rebeca-arboleda: 0a1d9d8 docs(parque-arboleda): add comparison evidence and Codex road handoff",
+      "ref": "refs/sources/main/recovered/d835b9d83d0ad63fce7199fa10c731047e862694"
+    },
+    {
+      "store": "main",
+      "sha": "fb84e1a3cd7ec5224b29c5d4951eb438b109b449",
+      "subject": "index on claude/unity-visual-port: cbac100 docs(centro-a-pie): add CAP-C5 diagnosis, grade audit, captures and A/B",
+      "ref": "refs/sources/main/recovered/fb84e1a3cd7ec5224b29c5d4951eb438b109b449"
+    },
+    {
+      "store": "main",
+      "sha": "fbe996ec818a369f1ed7868bb82f1a183d6330c4",
+      "subject": "index on claude/circunvalar-vial-rebeca-arboleda: 0a1d9d8 docs(parque-arboleda): add comparison evidence and Codex road handoff",
+      "ref": "refs/sources/main/recovered/fbe996ec818a369f1ed7868bb82f1a183d6330c4"
+    }
+  ],
+  "candidateDeliveries": [
+    {
+      "id": "base-consolidada",
+      "method": "inherited",
+      "integrationCommit": "1213dca",
+      "sourceCommits": [
+        "d0f48e3",
+        "ae38544"
+      ]
+    },
+    {
+      "id": "parque-arboleda",
+      "method": "inherited",
+      "integrationCommit": "1213dca",
+      "sourceCommits": [
+        "dd1d40b",
+        "7e50f15",
+        "92fba23",
+        "0a1d9d8",
+        "1c5dd5e"
+      ]
+    },
+    {
+      "id": "corredor-rebeca-comfamiliar",
+      "method": "inherited",
+      "integrationCommit": "1213dca",
+      "sourceCommits": [
+        "abad47b",
+        "b6b54e2",
+        "1abe0ab",
+        "1090cd7",
+        "7406ee2"
+      ]
+    },
+    {
+      "id": "rasante-y-camaras",
+      "method": "inherited",
+      "integrationCommit": "1213dca",
+      "sourceCommits": [
+        "76142a2",
+        "17c4901",
+        "f3a4428"
+      ]
+    },
+    {
+      "id": "rendimiento",
+      "method": "fast-forward",
+      "integrationCommit": "845c7c9",
+      "sourceCommits": [
+        "fcb0664",
+        "845c7c9"
+      ]
+    },
+    {
+      "id": "neon-ola-1",
+      "method": "merge",
+      "integrationCommit": "a29b051",
+      "sourceCommits": [
+        "61a004f",
+        "b037787",
+        "5959969"
+      ]
+    },
+    {
+      "id": "neon-ola-2",
+      "method": "merge",
+      "integrationCommit": "a29b051",
+      "sourceCommits": [
+        "20654ad",
+        "98476dd",
+        "ae2030c",
+        "e703f10"
+      ]
+    },
+    {
+      "id": "parque-libertad",
+      "method": "merge",
+      "integrationCommit": "a29b051",
+      "sourceCommits": [
+        "75d1e9b",
+        "f2dfbde",
+        "d1a9c29"
+      ]
+    },
+    {
+      "id": "arboleda-pinares",
+      "method": "merge",
+      "integrationCommit": "804774c",
+      "sourceCommits": [
+        "2b010c6",
+        "a3ae1e7"
+      ]
+    },
+    {
+      "id": "parque-el-lago",
+      "method": "selective-port",
+      "integrationCommit": "bbe3529",
+      "sourceCommits": [
+        "1ef9c22",
+        "7342c81",
+        "8b4aff3"
+      ]
+    },
+    {
+      "id": "neon-la-rebeca-densificacion",
+      "method": "cherry-pick",
+      "integrationCommit": "654a723",
+      "sourceCommits": [
+        "b382a7f",
+        "68bb0e5"
+      ]
+    }
+  ],
+  "candidatePending": [
+    {
+      "id": "san-jose-pereira-plaza",
+      "reason": "T5 de la tarjeta sigue abierta: evidencia visual, rendimiento y handoff de cierre"
+    },
+    {
+      "id": "parque-olaya-avenida-30-de-agosto",
+      "reason": "Sin rama, HEAD o handoff de cierre verificables en los repositorios locales consultados"
+    }
+  ],
+  "migration": {
+    "date": "2026-12-03",
+    "rule": "Los almacenes antiguos solo se leyeron (fetch, ls-remote, status con GIT_OPTIONAL_LOCKS=0). Sin gc, prune, reset, clean, push ni cambios en main.",
+    "backups": {
+      "gitBundles": {
+        "path": "backups/2026-12-03-pre-canonical/git",
+        "files": [
+          {
+            "file": "camera-clipping-store.bundle",
+            "sha256": "5cdce1df5b62618ad82c027ca855419dd6e92b79d1ccc3d3ab047745617b629c"
+          },
+          {
+            "file": "cuatro-entregas-store.bundle",
+            "sha256": "856f8730f015c608bd6b848c2264447a81279ad3754bff821c8c6d2c2af94092"
+          },
+          {
+            "file": "git-2026-11-24-store.bundle",
+            "sha256": "b4a17b5c304dcea752062e867ca7687a4ea7afb6c4a06353c3e4a2bd86f8c674"
+          },
+          {
+            "file": "integracion-final-store.bundle",
+            "sha256": "d7237851e1c176e24904e4990c84e28763965d74f1436f8caaa979cb1a333570"
+          },
+          {
+            "file": "main-store.bundle",
+            "sha256": "c4f4aa7cc7f55c5fb813645b3b4ea4df9b3f644f0503a90d01adce78a9c984dd"
+          },
+          {
+            "file": "camera-clipping-store.refs.txt",
+            "sha256": "9ab9065c91199eaabc7ce7d690da65c4512d90aa6b2a63d22a3d4d3142295d12"
+          },
+          {
+            "file": "cuatro-entregas-store.refs.txt",
+            "sha256": "27f3432d6eabb9fbd4c6831b388f36f429db25a326cd3f886ebcbff0aa99c5cd"
+          },
+          {
+            "file": "git-2026-11-24-store.refs.txt",
+            "sha256": "2e6307c888ef94c1f9df0d7df1ec0e44a153d4e9c1231f76f4138da1599038ca"
+          },
+          {
+            "file": "integracion-final-store.refs.txt",
+            "sha256": "fef80562cdcdf2196de56de509f5d541d4f76b0eec6e5618fbf7fcdbd7fa35d8"
+          },
+          {
+            "file": "main-store.refs.txt",
+            "sha256": "70125733d42a140ed29ab5ef1eb1b206ba87fa47a4a752062a699fb9035279c9"
+          }
+        ],
+        "restoreTest": "PASS: 76 referencias de 5 almacenes identicas, fsck --full correcto"
+      },
+      "worktreeSnapshots": {
+        "path": "backups/2026-12-03-pre-canonical/worktree-snapshots",
+        "worktrees": 16,
+        "mismatchesVsOriginal": 0
+      },
+      "ignoredValuable": {
+        "path": "backups/2026-12-03-pre-canonical/ignored-valuable",
+        "sources": 42,
+        "files": 23658,
+        "mismatchesVsOriginal": 0
+      },
+      "firstCanonicalBackup": {
+        "path": "backups/2026-12-03_2336-prueba-herramienta",
+        "refs": 184,
+        "restoreTest": "PASS"
+      }
+    },
+    "canonicalBuild": "repo/ creado desde 656c11d; fetch de los 5 almacenes a refs/sources/<id>/*; 27 commits sin referencia rescatados en refs/sources/<id>/recovered/<sha>; 68 ramas con nombre original; 11 etiquetas checkpoint/ y delivery/; fsck --full correcto"
+  },
+  "outsideCandidate": [
+    {
+      "id": "pinares-alamos-utp",
+      "where": "etiqueta delivery/385f3f2-pinares-alamos-utp",
+      "state": "3 commits fuera de la candidata; merge simulado limpio; sin tarjeta de tarea"
+    },
+    {
+      "id": "san-jose-pereira-plaza",
+      "where": "worktree Pereira 3D-worktrees/pereira-2050-san-jose en 3e8a0a0",
+      "state": "trabajo sin confirmar (14 modificados, 5 nuevos) respaldado en backups/2026-12-03-pre-canonical/worktree-snapshots; no cerrado"
+    },
+    {
+      "id": "terminal-calle-17",
+      "where": "worktree Pereira 3D-worktrees/corredor-terminal, rama claude/pereira-2050-corredor-terminal",
+      "state": "agente Claude ACTIVO el 2026-12-03 (cambios sin confirmar, servidor :5287); intocable hasta su entrega"
+    },
+    {
+      "id": "parque-olaya-avenida-30-de-agosto",
+      "where": "ninguno",
+      "state": "sin rama ni commit en ningun almacen local"
+    }
+  ]
+}

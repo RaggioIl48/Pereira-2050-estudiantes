@@ -1,0 +1,50 @@
+[
+  {
+    "out": "comp-01-parque-la-rebeca-interior-peaton.png",
+    "title": "01 · Parque La Rebeca interior peatón (monumento, borde SE escalonado y frentes)",
+    "subtitle": "Terrazas La Rebeca + frentes Nivel B Carrera 13/Circunvalar + árboles e isletas",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-02-parque-la-rebeca-wikimedia.jpg",
+    "realCredit": "Wikimedia Commons (2018)",
+    "sim": "01-parque-la-rebeca-interior-peaton.png"
+  },
+  {
+    "out": "comp-02-circunvalar-hacia-rebeca-auto.png",
+    "title": "02 · Av. Circunvalar hacia Parque La Rebeca (cámara de conductor)",
+    "subtitle": "Continuidad urbana de manzanas Circunvalar, zócalos comerciales, andenes y arbolado",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-05-comfamiliar-entrada-circunvalar.png",
+    "realCredit": "Comfamiliar Risaralda (Ago 2025)",
+    "sim": "02-circunvalar-hacia-rebeca-auto.png"
+  },
+  {
+    "out": "comp-03-circunvalar-este-rebeca-mall-auto.png",
+    "title": "03 · Av. Circunvalar Oriental tramo La Rebeca – Mall Plaza – Sede La Enseñanza",
+    "subtitle": "Relleno catastral AMCO 2026 Nivel B/C sin hueco de cuadras 1500..1700 + andenes y jardines",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-01-comfamiliar-ensenanza.jpg",
+    "realCredit": "Comfamiliar Risaralda oficial (Oct 2025)",
+    "sim": "03-circunvalar-este-rebeca-mall-auto.png"
+  },
+  {
+    "out": "comp-04-comfamiliar-entorno-circunvalar-auto.png",
+    "title": "04 · Entorno Clínica Comfamiliar y Av. Circunvalar (conductores y fachada hospitalaria)",
+    "subtitle": "Modelos emblemáticos Clínica/Urgencias preservados + manzana Edificio Laura y frente NW",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-04-clinica-comfamiliar-circunvalar.png",
+    "realCredit": "Comfamiliar Risaralda (Ago 2025)",
+    "sim": "04-comfamiliar-entorno-circunvalar-auto.png"
+  },
+  {
+    "out": "comp-05-corredor-arboleda-calle4-comfamiliar-auto.png",
+    "title": "05 · Corredor Circunvalar – Calle 4 hacia Clínica Comfamiliar y enlace Parque Arboleda",
+    "subtitle": "Torres residenciales Calle 4/Circunvalar + transición a Parque Arboleda intacto",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-03-smpereira-parques.jpg",
+    "realCredit": "Sociedad de Mejoras de Pereira (Jun 2023)",
+    "sim": "05-corredor-arboleda-calle4-comfamiliar-auto.png"
+  },
+  {
+    "out": "comp-06-corredor-la-rebeca-comfamiliar-aerea.png",
+    "title": "06 · Vista aérea continua del corredor La Rebeca – Comfamiliar – Av. Circunvalar",
+    "subtitle": "82 huellas AMCO + 34 frentes OSM Nivel B/C + parques y ladera natural preservados",
+    "real": "../LA-REBECA-CORREDOR-FACHADAS/referencias-reales/ref-03-smpereira-parques.jpg",
+    "realCredit": "Sociedad de Mejoras de Pereira (Jun 2023)",
+    "sim": "06-corredor-la-rebeca-comfamiliar-aerea.png"
+  }
+]

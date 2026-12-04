@@ -1,0 +1,126 @@
+{
+  "label": "despues",
+  "errors": [],
+  "results": {
+    "general": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -466.55,
+          -5.05,
+          -23.9
+        ]
+      },
+      "info": {
+        "calls": 482,
+        "triangles": 4691826,
+        "points": 0,
+        "lines": 0,
+        "geometries": 470,
+        "textures": 47,
+        "fps": 722.9
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\app\\despues-general.png"
+    },
+    "central": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -447.55,
+          -4.75,
+          -48.55
+        ]
+      },
+      "info": {
+        "calls": 1036,
+        "triangles": 6656290,
+        "points": 0,
+        "lines": 0,
+        "geometries": 790,
+        "textures": 47,
+        "fps": 433.6
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\app\\despues-central.png"
+    },
+    "churchclose": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -483.55,
+          -4.65,
+          -88.9
+        ]
+      },
+      "info": {
+        "calls": 362,
+        "triangles": 4942234,
+        "points": 0,
+        "lines": 0,
+        "geometries": 790,
+        "textures": 47,
+        "fps": 748.1
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\app\\despues-churchclose.png"
+    },
+    "plan": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -469.54,
+          193.65,
+          -50.89
+        ]
+      },
+      "info": {
+        "calls": 602,
+        "triangles": 5296206,
+        "points": 0,
+        "lines": 0,
+        "geometries": 791,
+        "textures": 47,
+        "fps": 308
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\app\\despues-plan.png"
+    },
+    "tower": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -487.55,
+          -4.65,
+          -52.9
+        ]
+      },
+      "info": {
+        "calls": 1038,
+        "triangles": 6767874,
+        "points": 0,
+        "lines": 0,
+        "geometries": 808,
+        "textures": 47,
+        "fps": 383.1
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\app\\despues-tower.png"
+    },
+    "promenade": {
+      "pose": {
+        "ground": -6.35,
+        "position": [
+          -498.55,
+          -4.65,
+          -36.9
+        ]
+      },
+      "info": {
+        "calls": 1998,
+        "triangles": 8490300,
+        "points": 0,
+        "lines": 144,
+        "geometries": 981,
+        "textures": 49,
+        "fps": 291.6
+      },
+      "file": "C:\\Users\\Usuario Admin\\Documents\\Claude projects\\Pereira 3D-worktrees\\parque-el-lago\\docs\\evidence\\parque-el-lago\\app\\despues-promenade.png"
+    }
+  }
+}

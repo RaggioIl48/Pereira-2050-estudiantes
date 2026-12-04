@@ -1,0 +1,205 @@
+{
+  "capturedAt": "2026-11-12",
+  "phase": "antes",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "deviceScaleFactor": 1.5,
+  "browser": "Chromium (130.0.6723.31)",
+  "glArgs": [
+    "--use-gl=angle",
+    "--use-angle=swiftshader",
+    "--no-sandbox"
+  ],
+  "views": {
+    "01-antes-plaza-cenital.png": {
+      "mode": "top",
+      "position": [
+        -10,
+        2500,
+        0
+      ],
+      "target": [
+        -10,
+        -2.6,
+        0
+      ],
+      "zoom": 3.2,
+      "render": {
+        "calls": 91,
+        "triangles": 2962487
+      }
+    },
+    "02-antes-frente-occidental-catedral.png": {
+      "position": [
+        -12,
+        6.65,
+        -16
+      ],
+      "rotation": [
+        0.1205,
+        1.4454,
+        0
+      ],
+      "fov": 70,
+      "render": {
+        "calls": 121,
+        "triangles": 2965617
+      },
+      "walkOrigin": [
+        -12,
+        -16
+      ],
+      "targetLookAt": [
+        -75,
+        -24
+      ]
+    },
+    "03-antes-frente-norte-carrera7.png": {
+      "position": [
+        4,
+        6.65,
+        16
+      ],
+      "rotation": [
+        0.1415,
+        -0.0246,
+        0
+      ],
+      "fov": 70,
+      "render": {
+        "calls": 49,
+        "triangles": 2860259
+      },
+      "walkOrigin": [
+        4,
+        16
+      ],
+      "targetLookAt": [
+        6,
+        -66
+      ]
+    },
+    "04-antes-frente-oriental-calle19.png": {
+      "position": [
+        -14,
+        6.65,
+        14
+      ],
+      "rotation": [
+        0.1205,
+        -1.5716,
+        0
+      ],
+      "fov": 70,
+      "render": {
+        "calls": 96,
+        "triangles": 2932971
+      },
+      "walkOrigin": [
+        -14,
+        14
+      ],
+      "targetLookAt": [
+        62,
+        14
+      ]
+    },
+    "05-antes-frente-sur-carrera8.png": {
+      "position": [
+        -8,
+        6.65,
+        -10
+      ],
+      "rotation": [
+        0.1415,
+        3.1184,
+        0
+      ],
+      "fov": 70,
+      "render": {
+        "calls": 141,
+        "triangles": 2902068
+      },
+      "walkOrigin": [
+        -8,
+        -10
+      ],
+      "targetLookAt": [
+        -10,
+        80
+      ]
+    },
+    "06-antes-monumento-y-catedral.png": {
+      "position": [
+        16,
+        6.65,
+        -8
+      ],
+      "rotation": [
+        0.0995,
+        1.3754,
+        0
+      ],
+      "fov": 70,
+      "render": {
+        "calls": 121,
+        "triangles": 2971130
+      },
+      "walkOrigin": [
+        16,
+        -8
+      ],
+      "targetLookAt": [
+        -75,
+        -26
+      ]
+    }
+  },
+  "benchmark": {
+    "camera": {
+      "position": [
+        55,
+        95,
+        115
+      ],
+      "target": [
+        -8,
+        -2.5,
+        -5
+      ]
+    },
+    "warmupSeconds": 10,
+    "runSeconds": 30,
+    "runs": [
+      {
+        "frames": 57,
+        "medianFrameMs": 531.9,
+        "p95FrameMs": 572.1,
+        "drawCalls": 32,
+        "triangles": 2862214
+      },
+      {
+        "frames": 55,
+        "medianFrameMs": 536.3,
+        "p95FrameMs": 609.2,
+        "drawCalls": 32,
+        "triangles": 2862214
+      },
+      {
+        "frames": 55,
+        "medianFrameMs": 545,
+        "p95FrameMs": 615,
+        "drawCalls": 32,
+        "triangles": 2862214
+      }
+    ],
+    "summary": {
+      "medianFrameMs": 536.3,
+      "p95FrameMs": 609.2,
+      "drawCalls": 32,
+      "triangles": 2862214
+    }
+  }
+}
